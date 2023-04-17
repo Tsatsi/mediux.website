@@ -5,7 +5,7 @@ import Container from "./Container"
 export default function Navbar () {
     return (
         <Container>
-            <div className="h-full flex justify-between items-center">
+            <nav className="h-full flex justify-between items-center">
                 <div className="sm:hidden ml-10">
                     <Image src="/img/mediUX-logo.svg" width={250} height={250} alt="logo"/>
                 </div>
@@ -28,7 +28,7 @@ export default function Navbar () {
                     </li>
                 </ul>
                 
-             </div>
+             </nav>
         </Container>
     )
 }
