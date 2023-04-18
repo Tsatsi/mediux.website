@@ -24,11 +24,11 @@ export default function Navbar () {
                             <Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo"/>
                         </div>
                         <ul className="flex items-center">
-                            <li className="mr-10 hover:text-gray-500"><Link href="/#">Features</Link></li>
-                            <li className="mr-10 hover:text-gray-500"><Link href="/#">How it works</Link></li>
-                            <li className="mr-10 hover:text-gray-500"><Link href="/#">Insights</Link></li>
-                            <li className="mr-10 hover:text-gray-500"><Link href="/#">About Us</Link></li>
-                            <li className="mr-20 hover:text-gray-500"><Link href="/#">Contact Us</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="#">Features</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="#">How it works</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="#">Insights</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="#">About Us</Link></li>
+                            <li className="mr-20 hover:text-gray-500"><Link href="#">Contact Us</Link></li>
                             <li className="border rounded"><button style={{width:"164px", height:"50px"}}>Sign in</button></li>
                         </ul>
                     </div>

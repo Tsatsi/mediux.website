@@ -2,6 +2,7 @@
 import Matter from "components/Matter"
 import Questions from "components/Questions"
 import Navbar from "components/Navbar"
+import Footer from "components/Footer"
 
 export default function AboutUs () {
     return(
@@ -14,6 +15,9 @@ export default function AboutUs () {
             </section>
             <section>
                 <Questions/>
+            </section>
+            <section>
+                <Footer/>
             </section>
         </div>
     )
