@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import useUser from 'lib/useUser'
-import Layout from 'components/Layout'
 import fetchJson, { FetchError } from 'lib/fetchJson'
 import { Button, Group, TextInput } from '@mantine/core'
 import { useForm } from '@mantine/form'
