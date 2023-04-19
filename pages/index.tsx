@@ -1,3 +1,4 @@
+import Help from "components/Help"
 import Navbar from "../components/Navbar"
 
 export default function Home() {
@@ -5,6 +6,9 @@ export default function Home() {
     <>
     <section className="border-b">
       <Navbar/>
+    </section>
+    <section>
+      <Help/>
     </section>
     </>
     
