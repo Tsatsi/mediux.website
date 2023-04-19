@@ -1,5 +1,6 @@
 import Help from "components/Help"
 import Navbar from "../components/Navbar"
+import HowItWorks from "components/HowItWorks"
 
 export default function Home() {
   return (
@@ -10,6 +11,9 @@ export default function Home() {
     <section>
       <Help/>
     </section>
+    <div>
+      <HowItWorks/>
+    </div>
     </>
     
   )
