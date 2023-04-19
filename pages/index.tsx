@@ -1,6 +1,7 @@
 import Help from "components/Help"
 import Navbar from "../components/Navbar"
 import HowItWorks from "components/HowItWorks"
+import Subscribe from "components/Subscribe"
 
 export default function Home() {
   return (
@@ -11,9 +12,12 @@ export default function Home() {
     <section>
       <Help/>
     </section>
-    <div>
+    <section>
       <HowItWorks/>
-    </div>
+    </section> 
+    <section>
+      <Subscribe/>
+    </section>
     </>
     
   )
