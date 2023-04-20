@@ -1,0 +1,17 @@
+[
+    {
+        "title":"What is Medical User Experience", 
+        "text":"Medical User Experience focuses on creating meaningful and positive experiences for users, and it considers the user's needs, wants, goals, and expectations.", 
+        "image":"/img/experience.svg"
+    }, 
+    {
+        "title":"Why it is important", 
+        "text":"Medical User Experience focuses on creating meaningful and positive experiences for users, and it considers the user's needs, wants, goals, and expectations.", 
+        "image":"/img/star.svg"
+    }, 
+    {
+        "title":"How we've applied it", 
+        "text":"As a team of medical professionals we understand the concerns of doctors and patients and have made it our mission to build technology that makes it easier to deliver quality healthcare and to receive quality healthcare.", 
+        "image":"/img/yellow-tick.svg"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "title":"Billing", 
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.", 
+        "image": "/img/billing.svg"
+    }, 
+    {
+        "title":"Switching", 
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.", 
+        "image": "/img/billing.svg"
+    }, 
+    {
+        "title":"Practice Reports", 
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.", 
+        "image": "/img/reports.svg"
+    }, 
+    {
+        "title":"Clinical Notes", 
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.", 
+        "image": "/img/notes.svg"
+    }, 
+    {
+        "title":"Patient Records", 
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.", 
+        "image": "/img/records.svg"
+    }, 
+    {
+        "title":"Online Bookings", 
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.", 
+        "image": "/img/bookings.svg"
+    }
+]

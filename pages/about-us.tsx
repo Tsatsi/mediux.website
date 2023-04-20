@@ -14,7 +14,7 @@ export default function AboutUs () {
             <section>
                 <Header/>
             </section>
-            <section>
+            <section className="flex justify-center">
                 <Matter/>
             </section>
             <section>

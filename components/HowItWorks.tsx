@@ -1,24 +1,20 @@
 import data from "data/how-it-works.json"
-import HowItWorksCard from "./HowItWorksCard"
+import GridContainer from "./GridContainer";
+import Card from "./Card";
 
 interface Data{
     title:string;
-    message: string;
+    text: string;
     image: string;
 }
 export default function HowItWorks(){
     return(
-        <div>
-            <h1 className="font-bold text-2xl w-full sm:text-3xl flex items-center justify-center"style={{height:"87px"}}>How it works</h1>
-            <div className="flex justify-center">
-                <div className="sm:w-9/12 sm:grid sm:grid-cols-3">
-                    {data.map((data: Data)=>{
-                        return(
-                            <HowItWorksCard title={data.title} message={data.message} image={data.image}/>
-                        )
-                    })}
-                </div>
-            </div>   
-        </div>
+        <GridContainer>
+            {data.map((data: Data)=>{
+                return(
+                    <Card title={data.title} text={data.text} image={data.image} flex={true}/>
+                )
+            })}
+        </GridContainer>
     )
 }
