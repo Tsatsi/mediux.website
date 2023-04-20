@@ -9,9 +9,9 @@ interface Data{
 export default function HowItWorks(){
     return(
         <div>
-            <h1 className="font-bold text-2xl pt- w-full sm:text-3xl flex items-center justify-center"style={{height:"87px"}}>How it works</h1>
+            <h1 className="font-bold text-2xl w-full sm:text-3xl flex items-center justify-center"style={{height:"87px"}}>How it works</h1>
             <div className="flex justify-center">
-                <div className="sm:grid sm:grid-cols-3 w-9/12">
+                <div className="sm:w-9/12 sm:grid sm:grid-cols-3">
                     {data.map((data: Data)=>{
                         return(
                             <HowItWorksCard title={data.title} message={data.message} image={data.image}/>

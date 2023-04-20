@@ -10,7 +10,7 @@ export default function Matter(){
             <div className="sm:flex sm:w-9/12">
                 <div className="flex mt-4 px-4">
                     <div>
-                        <Image src="/img/user-icon.svg" width={40} height={60} alt=""/>
+                        <Image src="/img/experience.svg" width={40} height={60} alt=""/>
                     </div>
                     <div className="w-fit px-2">
                         <h1 className="font-bold mb-2">What is Medical User Expererience?</h1>
@@ -22,7 +22,7 @@ export default function Matter(){
                 </div>
                 <div className="flex mt-4 px-4">
                     <div>
-                        <Image src="/img/star-icon.svg" width={40} height={60} alt=""/>
+                        <Image src="/img/star.svg" width={40} height={60} alt=""/>
                     </div>
                     <div className="w-fit px-2">
                         <h1 className="font-bold mb-2">Why it is important?</h1>
@@ -35,7 +35,7 @@ export default function Matter(){
                 </div>
                 <div className="flex mt-4 px-4">
                     <div>
-                        <Image src="/img/check-icon.svg" width={40} height={60} alt=""/>
+                        <Image src="/img/yellow-tick.svg" width={40} height={60} alt=""/>
                     </div>
                     <div className="w-fit px-2">
                         <h1 className="font-bold mb-2">How we've applied it</h1>

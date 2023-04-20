@@ -2,31 +2,31 @@
     {
         "title": "Sign up your medical practice", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/medal-thumbs-up.png"
+        "image":"/img/sign-up.svg"
     }, 
     {
         "title": "Enhance your patient experience", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/briefcase.png"
+        "image":"/img/enhance.svg"
     }, 
     {
         "title": "Get a good performance indication of your practice", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/calender.png"
+        "image":"/img/performance-indication.svg"
     }, 
     {
         "title": "Never lose clinical notes with our notes application", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/user-file.png"
+        "image":"/img/application.svg"
     }, 
     {
         "title": "Manage Patient Bookings", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/file.png"
+        "image":"/img/blue-bookings.svg"
     }, 
     {
         "title": "Generate Medical Documents", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/briefcase-tick.png"
+        "image":"/img/documents.svg"
     }
 ]

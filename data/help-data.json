@@ -2,32 +2,32 @@
     {
         "title": "Easily integrate with Medical Aid Systems", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit", 
-        "image": "/img/blue-check.svg"
+        "image": "/img/blue-tick.svg"
     }, 
     {
         "title": "Enhance your patient experience", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit", 
-        "image": "/img/blue-check.svg" 
+        "image": "/img/blue-tick.svg" 
     }, 
     {
         "title": "Get a good performance indication of your practice", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit", 
-        "image": "/img/blue-check.svg" 
+        "image": "/img/blue-tick.svg" 
     }, 
     {
         "title": "Easily integrate with Medical Aid Systems", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit", 
-        "image": "/img/blue-check.svg" 
+        "image": "/img/blue-tick.svg" 
     }, 
     {
         "title": "Never lose clinical notes with our notes application", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit", 
-        "image": "/img/blue-check.svg" 
+        "image": "/img/blue-tick.svg" 
     }, 
     {
         "title": "Manage Patient Bookings", 
         "message": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit", 
-        "image": "/img/blue-check.svg" 
+        "image": "/img/blue-tick.svg" 
     }
 
 ]
