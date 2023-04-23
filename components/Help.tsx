@@ -19,7 +19,7 @@ export default function Help(){
                         )
                     })}
             </div>
-            <div className="p-4 sm:p-0">
+            <div className="p-4">
                 <Image src="/img/old-man.png" width={500} height={500} alt=""/>
             </div>
        </TwoColumnsContainer>

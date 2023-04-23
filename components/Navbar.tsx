@@ -24,8 +24,8 @@ export default function Navbar () {
                             <Link href="/"><Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo"/></Link>
                         </div>
                         <ul className="flex items-center">
-                            <li className="mr-10 hover:text-gray-500"><Link href="#">Features</Link></li>
-                            <li className="mr-10 hover:text-gray-500"><Link href="#">How it works</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="/#features">Features</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="#">Insights</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="about-us">About Us</Link></li>
                             <li className="mr-20 hover:text-gray-500"><Link href="/contact">Contact Us</Link></li>

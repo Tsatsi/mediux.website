@@ -1,0 +1,7 @@
+.parent-container {
+    position: absolute
+}
+
+.child-container {
+    position: relative;
+}
