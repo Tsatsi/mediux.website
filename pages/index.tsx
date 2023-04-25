@@ -8,6 +8,7 @@ import Title from "components/Title"
 import MainHeader from "components/MainHeader"
 import Swipe from "components/Swipe"
 import Button from "components/Button"
+import Image from "next/image"
 
 export default function Home() {
   return (
@@ -15,8 +16,16 @@ export default function Home() {
     <section className="border-b">
       <Navbar/>
     </section>
-    <section className="flex justify-center">
+    <section className="flex justify-center sm:mb-10">
       <MainHeader/>
+    </section>
+    <section className="hidden relative overflow-hidden sm:flex justify-center"style={{height:"1080px"}}>
+        <div className="h-2/5 sm:h-3/5 absolute w-full bottom-0" style={{backgroundColor:"#0B1B50"}}></div>
+        <img src="/img/help.png" className="rounded-xl absolute w-11/12 sm:w-9/12 object-cover object-top h-4/5"/>
+    </section>
+    <section className="sm:hidden relative overflow-hidden flex justify-center"style={{height:"300px"}}>
+        <div className="h-3/5 sm:h-4/5 absolute w-full bottom-0" style={{backgroundColor:"#0B1B50"}}></div>
+        <img src="/img/help.png" className="rounded-xl absolute w-11/12 sm:w-9/12 object-cover object-top bottom-0 sm:top-0 mb-14"/>
     </section>
     <section id="features">
     <Title text="Features"/>
