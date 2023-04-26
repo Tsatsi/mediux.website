@@ -1,13 +1,13 @@
 import Link from "next/link"
 import Image from "next/image"
-export default function Footer(){
-    return(
+export default function Footer() {
+    return (
         <footer>
             <div className="flex justify-center">
                 <div className="w-11/12 sm:w-9/12 sm:grid sm:grid-cols-4 my-10 sm:my-20">
                     <div>
                         <div>
-                            <Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo"/>
+                            <Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo" />
                         </div>
                         <p className="w-9/12">
                             Lorem Ipsum is simply dummy
@@ -15,9 +15,9 @@ export default function Footer(){
                             Lorem Ipsum has been the
                         </p>
                         <div className="flex mt-5">
-                            <div><Image src="/img/facebook-logo.svg" width={25} height={25} alt=""/></div>
-                            <div className="ml-2"><Image src="/img/twitter-logo.svg" width={25} height={25} alt=""/></div>
-                            <div className="ml-2"><Image src="/img/youtube-logo.svg" width={25} height={25} alt=""/></div>
+                            <div><Image src="/img/facebook-logo.svg" width={25} height={25} alt="" /></div>
+                            <div className="ml-2"><Image src="/img/twitter-logo.svg" width={25} height={25} alt="" /></div>
+                            <div className="ml-2"><Image src="/img/youtube-logo.svg" width={25} height={25} alt="" /></div>
                         </div>
                     </div>
                     <div className="mt-4 sm:mt-0">
@@ -37,7 +37,7 @@ export default function Footer(){
                             <li className="mt-1"><Link href="">Live Chat</Link></li>
                             <li className="mt-1"><Link href="">info@gmail.com</Link></li>
                         </ul>
-                        
+
                     </div>
                     <div className="mt-4 sm:mt-0">
                         <h1 className="text-2xl font-bold">Social Media</h1>
@@ -47,17 +47,17 @@ export default function Footer(){
                             <li className="mt-1"><Link href="">Linkdin</Link></li>
                         </ul>
                     </div>
-                </div> 
-            </div>  
-            <div className="text-white flex justify-center h-fit" style={{backgroundColor:"#0B1B50", height:"110px"}}>
+                </div>
+            </div>
+            <div className="text-white flex justify-center h-fit" style={{ backgroundColor: "#0B1B50", height: "110px" }}>
                 <div className="flex flex-col sm:flex-row-reverse items-center w-9/12 justify-center">
-                    <div className="w-full flex justify-between sm:justify-normal sm:justify-end">
+                    <div className="w-full flex justify-between sm:justify-end">
                         <h1 className="sm:mx-12">Privacy Policy</h1>
                         <h1>Terms & Conditions</h1>
                     </div>
                     <h1 className="pt-2 sm:w-full">Copyright &copy; 2023</h1>
                 </div>
-            </div>      
+            </div>
         </footer>
     )
 }

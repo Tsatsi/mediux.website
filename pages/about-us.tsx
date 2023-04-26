@@ -6,24 +6,24 @@ import Footer from "components/Footer"
 import Header from "components/Header"
 import Title from "components/Title"
 
-export default function AboutUs () {
-    return(
+export default function AboutUs() {
+    return (
         <div>
             <section>
-                <Navbar/>
+                <Navbar />
             </section>
             <section className="flex justify-center">
-                <Header/>
+                <Header />
             </section>
-            <Title text="Why Medical matters to us"/>
+            <Title text="Why Medical matters to us" />
             <section className="flex justify-center">
-                <Matter/>
+                <Matter />
             </section>
             <section>
-                <Questions/>
+                <Questions />
             </section>
             <section>
-                <Footer/>
+                <Footer />
             </section>
         </div>
     )

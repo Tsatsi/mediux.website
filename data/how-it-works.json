@@ -1,32 +1,32 @@
 [
     {
-        "title": "Sign up your medical practice", 
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/sign-up.svg"
-    }, 
+        "title": "Sign up your medical practice",
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "icon": "Signup"
+    },
     {
-        "title": "Enhance your patient experience", 
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/enhance.svg"
-    }, 
+        "title": "Enhance your patient experience",
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "icon": "Enhance"
+    },
     {
-        "title": "Get a good performance indication of your practice", 
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/performance-indication.svg"
-    }, 
+        "title": "Get a good performance indication of your practice",
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "icon": "Performance"
+    },
     {
-        "title": "Never lose clinical notes with our notes application", 
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/application.svg"
-    }, 
+        "title": "Never lose clinical notes with our notes application",
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "icon": "Application"
+    },
     {
-        "title": "Manage Patient Bookings", 
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/blue-bookings.svg"
-    }, 
+        "title": "Manage Patient Bookings",
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "icon": "Bookings"
+    },
     {
-        "title": "Generate Medical Documents", 
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ", 
-        "image":"/img/documents.svg"
+        "title": "Generate Medical Documents",
+        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "icon": "Documents"
     }
 ]
