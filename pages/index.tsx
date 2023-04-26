@@ -33,6 +33,9 @@ export default function Home() {
           <Features />
         </div>
       </section>
+      <section className="flex justify-center mt-10">
+        <Button text="Request a demo" textColor="#ffffff" color="#0B1B50" marginBottom={25} />
+      </section>
       <Title text="MediUX will help you..." />
       <section className="flex justify-center">
         <Help />
@@ -46,7 +49,7 @@ export default function Home() {
       <section className="flex flex-col items-center mt-10">
         <h1 className="font-bold text-xl sm:text-3xl">Running an efficient & profitable</h1>
         <h1 className="my-5 text-xl sm:text-2xl ">practice starts here</h1>
-        <Button text="Join early access" textColor="#fff" color="#0B1B50" />
+        <button type="submit" className="mt-4 rounded text-white" style={{ width: "136px", height: "43px", backgroundColor: "#0B1B50" }}>Join early access</button>
       </section>
       <section className="flex justify-center">
         <Slider />

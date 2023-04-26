@@ -7,7 +7,7 @@ export default function Footer() {
                 <div className="w-11/12 sm:w-9/12 sm:grid sm:grid-cols-4 my-10 sm:my-20">
                     <div>
                         <div>
-                            <Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo" />
+                            <Link href="/"><Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo" /></Link>
                         </div>
                         <p className="w-9/12">
                             Lorem Ipsum is simply dummy
@@ -58,6 +58,6 @@ export default function Footer() {
                     <h1 className="pt-2 sm:w-full">Copyright &copy; 2023</h1>
                 </div>
             </div>
-        </footer>
+        </footer >
     )
 }
