@@ -46,7 +46,7 @@ export default function Home() {
       <section className="flex flex-col items-center mt-10">
         <h1 className="font-bold text-xl sm:text-3xl">Running an efficient & profitable</h1>
         <h1 className="my-5 text-xl sm:text-2xl ">practice starts here</h1>
-        <Button text="Join early access" textColor="#fff" color="#0B1B50" marginBottom={20} />
+        <Button text="Join early access" textColor="#fff" color="#0B1B50" />
       </section>
       <section className="flex justify-center">
         <Slider />
