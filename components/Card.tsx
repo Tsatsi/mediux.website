@@ -11,6 +11,10 @@ import RecordsIcon from "./icons/RecordsIcon";
 import ReportIcon from "./icons/ReportsIcon";
 import BookingsIcon from "./icons/BookingsIcon";
 import BluetickIcon from "./icons/BlueTickIcon";
+import StarIcon from "./icons/StarIcon";
+import YellowTick from "./icons/YellowTick";
+import DoctorIcon from "./icons/DoctorIcon";
+import SwitchingIcon from "./icons/SwitchingIcon";
 
 
 interface Props {
@@ -44,10 +48,16 @@ const DisplayIcon = ({ icon }: { icon: string }) => {
             return <RecordsIcon />
         case Icon.Reports:
             return <ReportIcon />
-        case Icon.Switching:
-            return <BillingIcon />
         case Icon.Bluetick:
             return <BluetickIcon />
+        case Icon.Star:
+            return <StarIcon />
+        case Icon.Tick:
+            return <YellowTick />
+        case Icon.Doctor:
+            return <DoctorIcon />
+        case Icon.Switching:
+            return <SwitchingIcon />
         default:
             return <>{icon}</>;
     }

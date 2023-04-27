@@ -11,7 +11,7 @@ export default function Features() {
         <GridContainer>
             {data.map((data: Data) => {
                 return (
-                    <Card title={data.title} text={data.text} icon={data.icon} flex={true} />
+                    <Card title={data.title} text={data.text} icon={data.icon} />
                 )
             })}
         </GridContainer>

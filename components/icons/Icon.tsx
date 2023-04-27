@@ -11,7 +11,11 @@ enum Icon {
     Records = "Records",
     FeatureBookings = "FeatureBookings",
     Switching = "Switching",
-    Bluetick = "Bluetick"
+    Bluetick = "Bluetick",
+    Star = "Star",
+    Tick = "Tick",
+    Doctor = "Doctor",
+
 }
 
 export default Icon
