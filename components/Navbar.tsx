@@ -5,7 +5,7 @@ import Container from "./Container"
 export default function Navbar() {
     return (
         <nav className="border-b" style={{ height: "70px" }}>
-            <div className="sm:hidden flex flex-col justify-center h-full">
+            <div className="lg:hidden flex flex-col justify-center h-full">
                 <div className="flex justify-center">
                     <div className="flex justify-between w-11/12">
                         <div>
@@ -17,7 +17,7 @@ export default function Navbar() {
                     </div>
                 </div>
             </div>
-            <div className="hidden sm:flex justify-center h-full items-center">
+            <div className="hidden lg:flex justify-center h-full items-center">
                 <div className="w-9/12">
                     <div className="flex justify-between items-center">
                         <div>

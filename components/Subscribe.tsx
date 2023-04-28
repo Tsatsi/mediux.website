@@ -21,7 +21,7 @@ export default function Subscribe() {
                     <h1 className="text-xl text-white text-center sm:text-4xl sm:w-9/12 flex items-center">Subscribe to receive insights on how to grow your practice</h1>
                     <form method="POST" onSubmit={handleSubmit} className="w-full flex justify-center relative">
                         <input value={email} onChange={(e) => { setEmail(e.target.value) }} className="w-9/12 sm:w-7/12 h-10 rounded pl-2 mt-4" placeholder="Enter your email" />
-                        <button type="submit" className="absolute top-0 righ-0 sm:right-48 mt-5 ml-36 rounded w-20 flex justify-center h-8 items-center" style={{ backgroundColor: "#0B1B50" }}>
+                        <button type="submit" className="absolute top-0 righ-0 lg:right-48 mt-5 ml-40 sm:ml-60 rounded w-20 flex justify-center h-8 items-center" style={{ backgroundColor: "#0B1B50" }}>
                             <ArrowIcon />
                         </button>
                     </form>
