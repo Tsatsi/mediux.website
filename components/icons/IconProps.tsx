@@ -1,9 +1,9 @@
-interface IconProps {
+export interface IconProps {
     height?: number
     width?: number
 }
 
-interface Data {
+export interface Data {
     title: string;
     text: string;
     icon: string;

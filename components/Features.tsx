@@ -1,6 +1,7 @@
 import data from "data/features.json"
 import Card from "./Card";
 import GridContainer from "./GridContainer";
+
 interface Data {
     title: string;
     text: string;

@@ -10,11 +10,11 @@ import NotesIcon from "./icons/NotesIcon";
 import RecordsIcon from "./icons/RecordsIcon";
 import ReportIcon from "./icons/ReportsIcon";
 import BookingsIcon from "./icons/BookingsIcon";
-import BluetickIcon from "./icons/BlueTickIcon";
 import StarIcon from "./icons/StarIcon";
 import YellowTick from "./icons/YellowTick";
 import DoctorIcon from "./icons/DoctorIcon";
 import SwitchingIcon from "./icons/SwitchingIcon";
+import BluetickIcon from "./icons/BluetickIcon";
 
 
 interface Props {

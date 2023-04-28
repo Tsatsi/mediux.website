@@ -1,3 +1,5 @@
+import { IconProps } from "./IconProps"
+
 export default function RecordsIcon(props: IconProps) {
     return (
         <svg width={props.width ?? "64"} height={props.height ?? "64"} viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
