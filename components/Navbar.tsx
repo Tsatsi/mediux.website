@@ -6,7 +6,7 @@ import { useState } from "react"
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false)
     return (
-        <nav className="border-b relative" style={{ height: "70px" }}>
+        <nav className="border-b" style={{ height: "70px" }}>
             <div className="lg:hidden flex flex-col justify-center h-full">
                 <div className="flex justify-center">
                     <div className="flex justify-between w-11/12">
@@ -20,7 +20,7 @@ export default function Navbar() {
                 </div>
             </div>
             {isOpen && <div className="absolute right-0 top-0 mt-12 lg:hidden flex justify-end w-11/12">
-                <div className="bg-green-500 w-6/12 mr-4 rounded" style={{ backgroundColor: "#0B0A33" }}>
+                <div className="bg-green-500 w-full h-96 mr-4 rounded absolute" style={{ backgroundColor: "#0B0A33" }}>
                     <ul className="font-bold text-white">
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/#features">Features</Link></li>
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>

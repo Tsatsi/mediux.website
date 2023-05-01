@@ -6,7 +6,7 @@ import Image from "next/image"
 export default function Insights() {
     return (
         <>
-            <section>
+            <section className="border-b sticky top-0 lg:static z-50 bg-white">
                 <Navbar />
             </section>
             <section className="flex flex-col items-center sm:mt-10 mt-6 mb-4">

@@ -10,7 +10,7 @@ import StarIcon from "components/icons/StarIcon"
 export default function AboutUs() {
     return (
         <div>
-            <section>
+            <section className="border-b sticky top-0 lg:static z-50 bg-white">
                 <Navbar />
             </section>
             <section className="flex justify-center h-52 sm:h-80" style={{ backgroundColor: "#F8F9FE" }}>

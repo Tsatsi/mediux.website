@@ -13,7 +13,7 @@ import Image from "next/image"
 export default function Home() {
   return (
     <>
-      <section className="border-b">
+      <section className="border-b sticky top-0 lg:static z-50 bg-white">
         <Navbar />
       </section>
       <section className="flex justify-center">
