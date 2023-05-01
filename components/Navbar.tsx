@@ -11,7 +11,7 @@ export default function Navbar() {
                 <div className="flex justify-center">
                     <div className="flex justify-between w-11/12">
                         <div>
-                            <Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo" />
+                            <Link href="/"><Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo" /></Link>
                         </div>
                         <div onClick={() => { setIsOpen(!isOpen) }}>
                             <Image src="/img/menu.svg" width={30} height={30} alt="burger-menu" />
