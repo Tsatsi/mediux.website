@@ -1,17 +1,36 @@
 import { useState } from "react"
 import ArrowIcon from "./icons/ArrowIcon"
 
+
 export default function Subscribe() {
     const [email, setEmail] = useState("")
+    const [emailErroMessage, setEmailErrorMessage] = useState("")
+
+    function validateEmail() {
+        const regex = /^(([^<>()[\]\.,;:\s@\"]+(\.[^<>()[\]\.,;:\s@\"]+)*)|(\".+\"))@(([^<>()[\]\.,;:\s@\"]+\.)+[^<>()[\]\.,;:\s@\"]{2,})$/i;
+        let isValid = true;
+        if (email.length <= 0) {
+            isValid = false;
+            setEmailErrorMessage("*Please enter your email address")
+        }
+        else if (email.length > 0 && !regex.test(email)) {
+            isValid = false;
+            setEmailErrorMessage("*Please enter a valid email address")
+        }
+        else {
+            setEmailErrorMessage("")
+        }
+        return isValid;
+    }
     function handleSubmit(e: any) {
+        let isValid = validateEmail()
         e.preventDefault()
-        if (email.length > 0) {
+        if (isValid) {
             const data = {
                 email: email
 
             }
-            console.log(data),
-                setEmail("")
+            setEmail("")
         }
     }
     return (
@@ -19,15 +38,15 @@ export default function Subscribe() {
             <div className="rounded w-11/12 sm:w-9/12 flex justify-center h-56 sm:h-56 items-center" style={{ backgroundColor: "#0B1B50" }}>
                 <div className="flex flex-col items-center">
                     <h1 className="text-xl text-white text-center sm:text-4xl sm:w-9/12 flex items-center">Subscribe to receive insights on how to grow your practice</h1>
-                    <form method="POST" onSubmit={handleSubmit} className="w-full flex flex-col  items-center justify-center relative">
-                        <input value={email} onChange={(e) => { setEmail(e.target.value) }} className="w-9/12 sm:w-7/12 h-10 rounded pl-2 mt-4 focus:outline-blue-500" placeholder="Enter your email" />
-                        <div className="flex justify-center mt-2  lg:hidden">
-                            <button type="submit" className="bottom-0 mb-2 mr-2 rounded px-2 border-2xl border-red-50 bg-white text-black" style={{ width: "220px", height: "40px" }}>Subscribe to our newsletter</button>
+                    <form method="POST" onSubmit={handleSubmit} className="w-7/12 rounded mt-4">
+                        <div className="flex items-center h-10 bg-white rounded ">
+                            <input value={email} onChange={(e) => (setEmail(e.target.value))} className="w-10/12 h-4/5 pl-4 rounded focus:outline-blue-500 mr-2" placeholder="Enter email address"></input>
+                            <button className="flex items-center justify-center w-2/12 h-4/5 rounded mr-2" style={{ backgroundColor: "#0B1B50" }}>
+                                <ArrowIcon />
+                            </button>
                         </div>
-                        <button type="submit" className="absolute top-0 righ-0 lg:right-48 mt-5 ml-40 sm:ml-60 rounded w-20 hidden justify-center h-8 items-center lg:flex" style={{ backgroundColor: "#0B1B50" }}>
-                            <ArrowIcon />
-                        </button>
                     </form>
+                    <h1 className="text-red-500">{emailErroMessage}</h1>
                 </div>
             </div>
 
