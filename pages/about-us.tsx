@@ -6,6 +6,7 @@ import Footer from "components/Footer"
 import Header from "components/Header"
 import Title from "components/Title"
 import StarIcon from "components/icons/StarIcon"
+import RequestButton from "components/RequestButton"
 
 export default function AboutUs() {
     return (
@@ -18,6 +19,9 @@ export default function AboutUs() {
             </section>
             <section className="flex lg:h-96 justify-center items-center">
                 <Matter />
+            </section>
+            <section className="flex justify-center h-32 items-center">
+                <RequestButton />
             </section>
             <section>
                 <Questions />

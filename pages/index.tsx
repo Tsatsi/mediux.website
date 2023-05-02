@@ -7,8 +7,9 @@ import Features from "components/Features"
 import Title from "components/Title"
 import MainHeader from "components/MainHeader"
 import Slider from "components/Slider"
-import Button from "components/Button"
+import RequestButton from "components/RequestButton"
 import Image from "next/image"
+import JoinButton from "components/JoinButton"
 
 export default function Home() {
   return (
@@ -37,7 +38,7 @@ export default function Home() {
         <Features />
       </section>
       <section className="flex justify-center mt-10">
-        <Button text="Request a demo" textColor="#ffffff" color="#0B1B50" marginBottom={25} />
+        <RequestButton />
       </section>
       <section className="flex justify-center">
         <Help />
@@ -48,7 +49,7 @@ export default function Home() {
       <section className="flex flex-col items-center mt-10">
         <h1 className="font-bold text-xl sm:text-3xl">Running an efficient & profitable</h1>
         <h1 className="my-5 text-xl sm:text-2xl ">practice starts here</h1>
-        <button type="submit" className="mt-4 rounded text-white" style={{ width: "136px", height: "43px", backgroundColor: "#0B1B50" }}>Join early access</button>
+        <JoinButton />
       </section>
       <section className="flex justify-center">
         <Slider />
