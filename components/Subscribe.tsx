@@ -4,6 +4,7 @@ import ArrowIcon from "./icons/ArrowIcon"
 
 export default function Subscribe() {
     const [email, setEmail] = useState("")
+    const [isSubscribed, setIsSubscribed] = useState(false)
     const [emailErroMessage, setEmailErrorMessage] = useState("")
 
     function validateEmail() {
@@ -26,11 +27,16 @@ export default function Subscribe() {
         let isValid = validateEmail()
         e.preventDefault()
         if (isValid) {
-            const data = {
-                email: email
-
-            }
-            setEmail("")
+            const data = { email }
+            fetch('/api/subscribe', {
+                method: "POST",
+                body: JSON.stringify(data)
+            }).then((res) => {
+                if (res.status === 200) {
+                    setIsSubscribed(true)
+                    setEmail("")
+                }
+            })
         }
     }
     return (

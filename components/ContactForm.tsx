@@ -38,10 +38,24 @@ export default function ContactForm() {
         e.preventDefault();
         const isValid = validateFomInputs();
         if (isValid) {
-            setSent(true);
-            setName("");
-            setPhoneNumber("");
-            setMessage("");
+            const data = {
+                name: name,
+                phoneNumber: phoneNumber,
+                message: message
+            }
+            fetch('/api/contact', {
+                method: "POST",
+                body: JSON.stringify(data)
+            }).then((res) => {
+                if (res.status === 200) {
+                    console.log('here')
+                    setSent(true);
+                    setName("");
+                    setPhoneNumber("");
+                    setMessage("");
+                }
+            })
+
         }
     }
     return (
