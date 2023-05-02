@@ -3,7 +3,7 @@ import Image from "next/image"
 export default function Question() {
     return (
         <div style={{ backgroundImage: `url("/img/blue-background-color.png")`, backgroundSize: "cover" }}>
-            <div className="sm:flex sm:justify-center mt-10">
+            <div className="mt-10 lg:mt-0 sm:flex sm:justify-center">
                 <div className="sm:flex sm:justify-between sm:w-9/12 ">
                     <div className="ml-5">
                         <h1 className="text-white sm:text-4xl sm:w-6/12 font-bold w-6/12 pt-10">Have a question? Our team is happy to assist you</h1>

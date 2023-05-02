@@ -33,24 +33,17 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section id="features">
-        <Title text="Features" />
-        <div className="flex justify-center">
-          <Features />
-        </div>
+      <section id="features" className="flex justify-center">
+        <Features />
       </section>
       <section className="flex justify-center mt-10">
         <Button text="Request a demo" textColor="#ffffff" color="#0B1B50" marginBottom={25} />
       </section>
-      <Title text="MediUX will help you..." />
       <section className="flex justify-center">
         <Help />
       </section>
-      <section id="how-it-works">
-        <Title text="How it Works" />
-        <div className="flex justify-center">
-          <HowItWorks />
-        </div>
+      <section id="how-it-works" className="flex justify-center">
+        <HowItWorks />
       </section>
       <section className="flex flex-col items-center mt-10">
         <h1 className="font-bold text-xl sm:text-3xl">Running an efficient & profitable</h1>

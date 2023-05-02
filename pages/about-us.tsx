@@ -16,8 +16,7 @@ export default function AboutUs() {
             <section className="flex justify-center h-52 sm:h-80" style={{ backgroundColor: "#F8F9FE" }}>
                 <Header />
             </section>
-            <Title text="Why User Experience Medical matters to us" />
-            <section className="flex justify-center">
+            <section className="flex lg:h-96 justify-center items-center">
                 <Matter />
             </section>
             <section>

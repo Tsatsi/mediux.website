@@ -4,6 +4,6 @@ interface Props {
 
 export default function TwoColumnsContainer({ children }: Props) {
     return (
-        <div className="sm:grid sm:grid-cols-2 lg:w-9/12">{children}</div>
+        <div className="sm:grid sm:grid-cols-2">{children}</div>
     )
 }

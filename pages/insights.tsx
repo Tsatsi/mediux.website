@@ -15,7 +15,7 @@ export default function Insights() {
                 </header>
                 <div className="w-11/12 lg:relative lg:w-6/12">
                     <form method="POST">
-                        <input placeholder="Enter your email address" className="border rounded-xl w-full pl-3" style={{ height: "55px" }}></input>
+                        <input placeholder="Enter your email address" className="border rounded-xl w-full pl-3 focus:outline-blue-500" style={{ height: "55px" }}></input>
                         <button type="submit" className="absolute right-0 bottom-0 mb-2 mr-2 hidden lg:block"><Image src="/img/blue-arrow.svg" width={40} height={40} alt="button" /></button>
                         <button type="submit" className="absolute right-0 bottom-0 mb-2 mr-2 text-white rounded hidden lg:block px-2" style={{ backgroundColor: "#0B1B50", width: "220px", height: "40px" }}>Subscribe to our newsletter</button>
                         <div className="flex justify-center mt-2 lg:hidden">
