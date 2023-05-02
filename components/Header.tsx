@@ -1,5 +1,4 @@
 import Image from "next/image"
-import Button from "./Button"
 export default function Header() {
     return (
         <div className="w-11/12 sm:w-9/12 flex items-center">

@@ -4,7 +4,6 @@ import HowItWorks from "components/HowItWorks"
 import Subscribe from "components/Subscribe"
 import Footer from "components/Footer"
 import Features from "components/Features"
-import Title from "components/Title"
 import MainHeader from "components/MainHeader"
 import Slider from "components/Slider"
 import RequestButton from "components/RequestButton"
@@ -47,8 +46,9 @@ export default function Home() {
         <HowItWorks />
       </section>
       <section className="flex flex-col items-center mt-10">
-        <h1 className="font-bold text-xl sm:text-3xl">Running an efficient & profitable</h1>
-        <h1 className="my-5 text-xl sm:text-2xl ">practice starts here</h1>
+        <div className="h-28 mb-3 flex justify-center items-center">
+          <h1 className="text-center font-bold text-xl w-9/12 lg:text-4xl lg:w-8/12">Running an <span style={{ color: "#576CBC" }}>efficient & profitable</span> practice starts here</h1>
+        </div>
         <JoinButton />
       </section>
       <section className="flex justify-center">
