@@ -47,7 +47,7 @@ export default function Home() {
       </section>
       <section className="flex flex-col items-center mt-10">
         <div className="h-28 mb-3 flex justify-center items-center">
-          <h1 className="text-center font-bold text-xl w-9/12 lg:text-4xl lg:w-8/12">Running an <span style={{ color: "#576CBC" }}>efficient & profitable</span> practice starts here</h1>
+          <h1 className="text-center font-bold text-xl w-11/12 lg:text-4xl lg:w-8/12">Running an <span style={{ color: "#576CBC" }}>efficient & profitable</span> practice starts here</h1>
         </div>
         <JoinButton />
       </section>

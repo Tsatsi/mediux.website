@@ -14,10 +14,13 @@ module.exports = {
         '98': '1237px'
       },
       height: {
-        '98': '419px'
+        '98': '419px',
+        'small': '150.4px'
       },
       colors: {
-        'primary-blue': '#0B1B50'
+        'primary-blue': '#0B1B50',
+        'grey': '#7A7A7A',
+        'blue': '#576CBC'
       }
     },
   },

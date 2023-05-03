@@ -1,6 +1,5 @@
 import Image from "next/image"
 import Link from "next/link"
-import Container from "./Container"
 import { useState } from "react"
 
 export default function Navbar() {

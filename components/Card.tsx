@@ -71,7 +71,7 @@ export default function Card({ title, text, icon, flex }: Props) {
             </div>
             <div className="w-fit px-2">
                 <h1 className="font-bold mb-2">{title}</h1>
-                <p className="sm:w-9/12">{text}</p>
+                <p className="sm:w-9/12 text-grey">{text}</p>
             </div>
         </div>
     )
