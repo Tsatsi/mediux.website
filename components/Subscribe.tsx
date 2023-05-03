@@ -40,12 +40,12 @@ export default function Subscribe() {
         }
     }
     return (
-        <div className="flex justify-center mt-10">
-            <div className="rounded w-11/12 sm:w-9/12 flex justify-center h-56 sm:h-56 items-center" style={{ backgroundColor: "#0B1B50" }}>
+        <div className="flex justify-center mt-10 lg:h-98">
+            <div className="rounded w-11/12 sm:w-9/12 flex justify-center items-center bg-primary-blue">
                 <div className="flex flex-col items-center">
-                    <h1 className="text-xl text-white text-center sm:text-4xl sm:w-9/12 flex items-center">Subscribe to receive insights on how to grow your practice</h1>
+                    <h1 className="text-xl font-bold text-white text-center sm:text-4xl sm:w-9/12 flex items-center">Subscribe to receive insights on how to grow your practice</h1>
                     <form method="POST" onSubmit={handleSubmit} className="w-7/12 rounded mt-4">
-                        <div className="flex items-center h-10 bg-white rounded ">
+                        <div className="flex items-center h-14 bg-white rounded ">
                             <input value={email} onChange={(e) => (setEmail(e.target.value))} className="w-10/12 h-4/5 pl-4 rounded focus:outline-blue-500 mr-2" placeholder="Enter email address"></input>
                             <button className="flex items-center justify-center w-2/12 h-4/5 rounded mr-2" style={{ backgroundColor: "#0B1B50" }}>
                                 <ArrowIcon />
