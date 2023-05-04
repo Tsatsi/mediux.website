@@ -21,13 +21,16 @@ export default function Slider() {
 
 
     return (
-        <div className="w-10/12">
-            <div className="flex justify-end mb-4">
-                <div onClick={() => { leftScroll(500) }}>
-                    <LeftArrow width={50} />
-                </div>
-                <div onClick={() => { rightScroll(500) }}>
-                    <RightArrow />
+        <div className="w-10/12 relative">
+            <div className="flex justify-between mb-4">
+                <h1 className="font-bold text-[#0B0A33] text-xl lg:text-4xl">Recent Insights</h1>
+                <div className="flex ">
+                    <div className="mr-4" onClick={() => { leftScroll(500) }}>
+                        <LeftArrow width={50} />
+                    </div>
+                    <div onClick={() => { rightScroll(500) }}>
+                        <RightArrow />
+                    </div>
                 </div>
             </div>
             <div ref={ref} className="overflow-scroll whitespace-nowrap scroll-smooth">

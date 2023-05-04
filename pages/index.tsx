@@ -45,16 +45,16 @@ export default function Home() {
       <section id="how-it-works" className="flex justify-center">
         <HowItWorks />
       </section>
-      <section className="flex flex-col items-center mt-10">
+      <section className="flex flex-col items-center mt-10 lg:mt-28">
         <div className="h-28 mb-3 flex justify-center items-center">
           <h1 className="text-center font-bold text-xl w-11/12 lg:text-4xl lg:w-8/12">Running an <span style={{ color: "#576CBC" }}>efficient & profitable</span> practice starts here</h1>
         </div>
         <JoinButton />
       </section>
-      <section className="flex justify-center">
+      <section className="flex justify-center mt-12 lg:mt-28">
         <Slider />
       </section>
-      <section>
+      <section className="lg:mt-28">
         <Subscribe />
       </section>
       <Footer />

@@ -8,7 +8,7 @@ interface Props {
 }
 export default function SliderCard({ title, image, date, author, index }: Props) {
     return (
-        <div key={index} className="inline-block mr-4 w-[400x]">
+        <div key={index} className="inline-block mr-4">
             <div className="mb-2 overflow-hidden rounded-xl">
                 <Image src={image} width={500} height={500} alt="" />
             </div>
