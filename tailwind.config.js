@@ -11,10 +11,13 @@ module.exports = {
   theme: {
     extend: {
       width: {
+        '97': '406.81px',
         '98': '1237px'
       },
       height: {
         '98': '419px',
+        '407': '407px',
+        '554': '554px',
         'small': '150.4px'
       },
       colors: {

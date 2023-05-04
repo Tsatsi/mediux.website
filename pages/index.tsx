@@ -5,10 +5,10 @@ import Subscribe from "components/Subscribe"
 import Footer from "components/Footer"
 import Features from "components/Features"
 import MainHeader from "components/MainHeader"
-import Slider from "components/Slider"
 import RequestButton from "components/RequestButton"
 import Image from "next/image"
 import JoinButton from "components/JoinButton"
+import Slider from "components/Slider"
 
 export default function Home() {
   return (
