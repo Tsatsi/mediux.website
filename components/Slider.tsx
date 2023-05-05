@@ -37,7 +37,7 @@ export default function Slider() {
                 {
                     slides.map((slide, index) => {
                         return (
-                            <SliderCard title={slide.title} image={slide.icon} date={slide.date} author={slide.author} index={index} />
+                            <SliderCard title={slide.title} description={slide.description} image={slide.image} date={slide.date} author={slide.author} index={index} />
                         )
                     })
                 }

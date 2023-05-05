@@ -1,29 +1,29 @@
 [
     {
         "title": "Get a good performance indication of your practice",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
-        "icon": "/img/doctor-2.png",
+        "description": "The Oncology Gateway offers an innovative alternative to traditional publishing and allows researchers to disseminate their findings quickly and drive their publication from start to finish. All peer-reviewed articles are published following F1000Research’s unique publishing model and are available to read without restrictions.Our post-publication peer review process is formal, invited, and fully open, so your research can start being //read and used while expert reviewers assess it. Once your article has passed peer review, inclusion in Scopus, PubMed, MEDLINE, Google Scholar and other major indexes will help it to reach more readers. Associated data is also available as described in the Data Availability Statement of each article.",
+        "image": "/img/doctor-2.png",
         "date": "4 December 2022",
         "author": "Thabo kofa"
     },
     {
         "title": "Never lose clinical notes with our notes application",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
-        "icon": "/img/lab.png   ",
+        "description": "The Oncology Gateway offers an innovative alternative to traditional publishing and allows researchers to disseminate their findings quickly and drive their publication from start to finish. All peer-reviewed articles are published following F1000Research’s unique publishing model and are available to read without restrictions.Our post-publication peer review process is formal, invited, and fully open, so your research can start being //read and used while expert reviewers assess it. Once your article has passed peer review, inclusion in Scopus, PubMed, MEDLINE, Google Scholar and other major indexes will help it to reach more readers. Associated data is also available as described in the Data Availability Statement of each article.",
+        "image": "/img/lab.png   ",
         "date": "4 December 2022",
         "author": "Thabo kofa"
     },
     {
         "title": "Manage Patient Bookings",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
-        "icon": "/img/macbook.png",
+        "description": "The Oncology Gateway offers an innovative alternative to traditional publishing and allows researchers to disseminate their findings quickly and drive their publication from start to finish. All peer-reviewed articles are published following F1000Research’s unique publishing model and are available to read without restrictions.Our post-publication peer review process is formal, invited, and fully open, so your research can start being //read and used while expert reviewers assess it. Once your article has passed peer review, inclusion in Scopus, PubMed, MEDLINE, Google Scholar and other major indexes will help it to reach more readers. Associated data is also available as described in the Data Availability Statement of each article.",
+        "image": "/img/macbook.png",
         "date": "4 December 2022",
         "author": "Thabo kofa"
     },
     {
         "title": "Generate Medical Documents",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
-        "icon": "/img/old-man.png",
+        "description": "The Oncology Gateway offers an innovative alternative to traditional publishing and allows researchers to disseminate their findings quickly and drive their publication from start to finish. All peer-reviewed articles are published following F1000Research’s unique publishing model and are available to read without restrictions.Our post-publication peer review process is formal, invited, and fully open, so your research can start being //read and used while expert reviewers assess it. Once your article has passed peer review, inclusion in Scopus, PubMed, MEDLINE, Google Scholar and other major indexes will help it to reach more readers. Associated data is also available as described in the Data Availability Statement of each article.",
+        "image": "/img/old-man.png",
         "date": "4 December 2022",
         "author": "Thabo kofa"
     }
