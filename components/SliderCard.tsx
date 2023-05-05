@@ -14,7 +14,7 @@ export default function SliderCard({ title, description, image, date, author, in
             <div key={index} className="mx-5 lg:mx-4">
                 <div className="h-[350px] w-[300px]  lg:h-[400px] lg:w-[450px] lg:bg-cover">
                     <div className="relative">
-                        <div className="text-white hidden lg:block bg-primary-blue lg:w-[450px] lg:h-[395px] opacity-0 hover:opacity-100 scale-y-150 rounded-xl absolute bottom-0 top-0 left-0 right-0">
+                        <div className="text-white hidden lg:block bg-primary-blue lg:w-[450px] lg:h-[395px] opacity-0 hover:opacity-100 transition duration-300 scale-y-150 rounded-xl absolute bottom-0 top-0 left-0 right-0">
                             <h1 className="font-bold mt-28 ml-3 lg:ml-10 scale-y-75">{title}</h1>
                             <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{description.substring(0, 199)}...</p>
                             <h1 className="ml-3 mb-16 scale-y-75 lg:ml-10 w-1/12"><Link href={`/blog#${title}`}>Read more</Link></h1>
