@@ -21,7 +21,7 @@ export default function Footer() {
                         </div>
                     </div>
                     <div className="mt-4 sm:mt-0">
-                        <h1 className="text-2xl font-bold">Useful Links</h1>
+                        <h1 className="text-2xl font-bold text-primary-blue">Useful Links</h1>
                         <ul>
                             <li className="mt-1"><Link href="#">Features</Link></li>
                             <li className="mt-1"><Link href="#">How it works</Link></li>
@@ -31,7 +31,7 @@ export default function Footer() {
                         </ul>
                     </div>
                     <div className="mt-4 sm:mt-0">
-                        <h1 className="text-2xl font-bold">Help</h1>
+                        <h1 className="text-2xl font-bold text-primary-blue">Help</h1>
                         <ul className="">
                             <li className="mt-1"><Link href="">Support</Link></li>
                             <li className="mt-1"><Link href="">Live Chat</Link></li>
@@ -40,7 +40,7 @@ export default function Footer() {
 
                     </div>
                     <div className="mt-4 sm:mt-0">
-                        <h1 className="text-2xl font-bold">Social Media</h1>
+                        <h1 className="text-2xl font-bold text-primary-blue">Social Media</h1>
                         <ul className="">
                             <li className="mt-1"><Link href="">Facebook</Link></li>
                             <li className="mt-1"><Link href="">Instagram</Link></li>
