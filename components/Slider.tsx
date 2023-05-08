@@ -5,7 +5,7 @@ import RightArrow from "./icons/RightArrow"
 import { useRef } from "react"
 
 export default function Slider(data: any) {
-    console.log(data)
+    const slides = data.data.data
     const ref = useRef<HTMLDivElement>(null)
     function leftScroll(scrollOffset: number) {
         if (ref.current)
@@ -33,13 +33,12 @@ export default function Slider(data: any) {
             </div>
 
             <div ref={ref} className="overflow-scroll whitespace-nowrap scroll-smooth">
-                {
-                    slides.map((slide: any) => {
-                        return (
-                            <SliderCard title={slide.title} description={slide.description} image={slide.image} date={slide.date} author={slide.author} id={slide.id} />
-                        )
-                    })
-                }
+                {slides.map((slide: any) => {
+                    return (
+                        <SliderCard title={slide.attributes.title} descriptionSummary={slide.attributes.descriptionSummary} date={slide.attributes.date} author={slide.attributes.author} image={slide.attributes.image} id={slide.id} />
+
+                    )
+                })}
             </div>
         </div>
     )
