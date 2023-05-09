@@ -7,9 +7,9 @@ export default function Footer() {
                 <div className="w-11/12 sm:w-9/12 sm:grid sm:grid-cols-4 my-10 sm:my-20">
                     <div>
                         <div>
-                            <Link href="/"><Image src="/img/mediux-logo.svg" width={120} height={120} alt="logo" /></Link>
+                            <Link href="/"><Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" /></Link>
                         </div>
-                        <p className="w-9/12 text-grey">
+                        <p className="w-9/12 text-grey mt-1">
                             Lorem Ipsum is simply dummy
                             text of the printing and ndustry.
                             Lorem Ipsum has been the
