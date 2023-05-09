@@ -15,4 +15,4 @@ export default function Article(articleData: any) {
         </div>
     )
 
-}
+}   

@@ -6,7 +6,7 @@ export default function Footer() {
             <div className="flex justify-center">
                 <div className="w-11/12 sm:w-9/12 sm:grid sm:grid-cols-4 my-10 sm:my-20">
                     <div>
-                        <div>
+                        <div className="w-4/12 lg:w-4/12">
                             <Link href="/"><Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" /></Link>
                         </div>
                         <p className="w-9/12 text-grey mt-1">
