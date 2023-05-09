@@ -11,7 +11,7 @@ export default function Insights() {
             </section>
             <section className="flex flex-col items-center sm:mt-10 mt-6 mb-4">
                 <header className="flex justify-center">
-                    <h1 className="font-bold text-center text-xl sm:text-3xl sm:w-8/12 mb-4 sm:mb-8">Get the latest medical practice efficiency insights delivered straight to your inbox</h1>
+                    <h1 className="font-bold text-center w-11/12 text-xl sm:text-5xl sm:w-8/12 mb-4 sm:mb-8">Get the latest medical practice <span className="text-[#576CBC]">efficiency insights </span>delivered straight to your inbox</h1>
                 </header>
                 <div className="w-11/12 lg:relative lg:w-6/12">
                     <form method="POST">

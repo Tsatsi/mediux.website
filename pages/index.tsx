@@ -10,7 +10,7 @@ import Image from "next/image"
 import JoinButton from "components/JoinButton"
 import Slider from "components/Slider"
 
-export default function Home() {
+const Home = (data: any) => {
   return (
     <>
       <section className="border-b sticky top-0 lg:static z-50 bg-white">
@@ -52,7 +52,7 @@ export default function Home() {
         <JoinButton />
       </section>
       <section className="flex justify-center mt-12 lg:mt-28">
-        <Slider />
+        <Slider data={data} />
       </section>
       <section className="lg:mt-28">
         <Subscribe />
@@ -62,3 +62,32 @@ export default function Home() {
 
   )
 }
+
+
+export async function getServerSideProps() {
+  try {
+    const response = await fetch('http://127.0.0.1:1337/api/posts?populate=*', {
+      method: 'GET',
+      headers: {
+        "Content-Type": "application/json",
+        // 'Content-Type': 'application/x-www-form-urlencoded',
+      }
+    })
+    const jsonResponse = await response.json()
+    return {
+      props: {
+        data: jsonResponse.data
+      }
+    }
+  }
+  catch (error) {
+    return {
+      props: {
+        data: null
+      }
+    }
+  }
+
+}
+
+export default Home;
