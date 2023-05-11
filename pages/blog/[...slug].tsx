@@ -29,7 +29,7 @@ export async function getServerSideProps(context: any) {
     try {
         const { query } = context;
         const { id } = query
-        const response = await fetch(`http://127.0.0.1:1337/api/posts/${id}`);
+        const response = await fetch(`${process.env.API_URL}/api/posts/${id}`);
         const jsonResponse = await response.json();
         return {
             props: {

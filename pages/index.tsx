@@ -66,7 +66,7 @@ const Home = (data: any) => {
 
 export async function getServerSideProps() {
   try {
-    const response = await fetch('http://127.0.0.1:1337/api/posts?populate=*', {
+    const response = await fetch(`${process.env.API_URL}/api/posts?populate=*`, {
       method: 'GET',
       headers: {
         "Content-Type": "application/json",
