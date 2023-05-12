@@ -2,21 +2,31 @@ import BlogArticle from "components/BlogArticle"
 import Footer from "components/Footer"
 import Navbar from "components/Navbar"
 import Image from "next/image"
-import GridLayout from "react-grid-layout"
+import styles from "styles/Home.module.css"
 
 interface Props {
-    children: JSX.Element | JSX.Element[];
+    children: React.ReactNode
 }
 
-const layout = [
-    { i: "a", x: 0, y: 0, w: 3, h: 2 },
-    { i: "b", x: 0, y: 0, w: 1, h: 2 },
-    { i: "c", x: 0, y: 0, w: 1, h: 2 },
-    // { i: "d", x: 0, y: 0, w: 3, h: 2 },
-    // { i: "e", x: 1, y: 0, w: 2, h: 2 },
-    // { i: "f", x: 4, y: 0, w: 1, h: 2 }
+const BlogPreview = () => {
+    return (
+        <div className="relative">
+            <img src="/img/lab.png" className="object-cover rounded" />
+            <h1 className="font-bold bg-white absolute bottom-0 w-9/12 h-12">The More Important the Work, the More Important the Rest</h1>
+            <span className="absolute mt-2">8 June 2020</span>
+            <span className="absolute mt-2 ml-32">By Nketsi</span>
+        </div>
+    )
+}
 
-];
+const GridLayout = ({ children }: Props) => {
+    return (
+        <div className={styles.gridbox}>
+            {children}
+        </div>
+    )
+
+}
 
 export default function Blog() {
     return (
@@ -38,22 +48,16 @@ export default function Blog() {
                     </form>
                 </div>
             </section >
-            <section>
-                <GridLayout
-                    isResizable={false}
-                    isDraggable={false}
-                    className="layout"
-                    layout={layout}
-                    cols={12}
-                    rowHeight={30}
-                    width={1200}
-                >
-                    <div key="a" className="bg-red-500">a</div>
-                    <div key="b" className="bg-primary-blue">b</div>
-                    <div key="c" className="bg-green-300">c</div>
-                    {/* <div key="d" className="bg-red-500">d</div>
-                    <div key="e" className="bg-primary-blue">e</div>
-                    <div key="f" className="bg-green-300">f</div> */}
+            <section className={styles.container}>
+                <GridLayout>
+                    <BlogPreview />
+                    <BlogPreview />
+                    <BlogPreview />
+                </GridLayout>
+                <GridLayout>
+                    <BlogPreview />
+                    <BlogPreview />
+                    <BlogPreview />
                 </GridLayout>
             </section>
             <section>
