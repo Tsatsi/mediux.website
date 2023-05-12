@@ -42,11 +42,11 @@ export default function Navbar() {
                             <li className="mr-10 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
                             <li className="mr-20 hover:text-gray-500"><Link href="/contact">Contact Us</Link></li>
-                            <li className="border rounded"><button style={{ width: "164px", height: "50px" }}>Sign in</button></li>
+                            <li className="border rounded hover:bg-light-blue transition delay-150 hover:text-white"><button className="" style={{ width: "164px", height: "50px" }}>Sign in</button></li>
                         </ul>
                     </div>
                 </div>
             </div>
-        </nav>
+        </nav >
     )
 }

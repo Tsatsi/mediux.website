@@ -72,7 +72,7 @@ export default function ContactForm() {
                             {formInputs.phoneNumber && <h1 className="text-red-500">*Please enter your phone number</h1>}
                             <textarea value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="border rounded-xl mt-5 p-2 focus:outline-blue-500" style={{ height: "150px" }}></textarea>
                             {formInputs.message && <h1 className="text-red-500">*Please enter leave us a message</h1>}
-                            <button type="submit" className="mt-4 rounded text-white mb-10" style={{ width: "136px", height: "43px", backgroundColor: "#0B1B50" }}>{sent ? "Sent" : "Send message"}</button>
+                            <button type="submit" className="mt-4 rounded text-white mb-10 bg-primary-blue transition hover:bg-light-blue" style={{ width: "136px", height: "43px" }}>{sent ? "Sent" : "Send message"}</button>
                         </form>
                     </div>
                 </div>
