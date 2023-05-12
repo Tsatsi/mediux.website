@@ -11,7 +11,15 @@ interface Props {
 const BlogPreview = () => {
     return (
         <div className="relative">
-            <img src="/img/lab.png" className="object-cover rounded" />
+            <Image src="/img/lab.png" alt="blog-preview"
+                width={500}
+                height={500}
+                sizes="100vw"
+                style={{
+                    width: '100%',
+                    height: 'auto',
+                }}
+            />
             <h1 className="font-bold bg-white absolute bottom-0 w-9/12 h-12">The More Important the Work, the More Important the Rest</h1>
             <span className="absolute mt-2">8 June 2020</span>
             <span className="absolute mt-2 ml-32">By Nketsi</span>
