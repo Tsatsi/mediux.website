@@ -52,8 +52,8 @@ export default function Footer() {
             <div className="text-white flex justify-center h-fit" style={{ backgroundColor: "#0B1B50", height: "110px" }}>
                 <div className="flex flex-col sm:flex-row-reverse items-center w-9/12 justify-center">
                     <div className="w-full flex justify-between sm:justify-end">
-                        <h1 className="sm:mx-12">Privacy Policy</h1>
-                        <h1>Terms & Conditions</h1>
+                        <h1 className="sm:mx-12"><Link href="privacy-policy">Privacy Policy</Link></h1>
+                        <h1><Link href="/terms-and-conditions">Terms & Conditions</Link></h1>
                     </div>
                     <h1 className="pt-2 sm:w-full">Copyright &copy; 2023</h1>
                 </div>
