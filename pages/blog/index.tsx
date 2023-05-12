@@ -20,9 +20,11 @@ const BlogPreview = () => {
                     height: 'auto',
                 }}
             />
-            <h1 className="font-bold bg-white absolute bottom-0 w-9/12 h-12">The More Important the Work, the More Important the Rest</h1>
-            <span className="absolute mt-2">8 June 2020</span>
-            <span className="absolute mt-2 ml-32">By Nketsi</span>
+            <div className="absolute bg-white bottom-0 py-6 w-8/12">
+                <h1 className="font-bold text-primary-blue text-2xl">The More Important the Work, the More Important the Rest</h1>
+                <span>8 June 2020</span>
+                <span>By Nketsi</span>
+            </div>
         </div>
     )
 }
@@ -48,8 +50,8 @@ export default function Blog() {
                 </header>
                 <div className="w-11/12 flex justify-center lg:w-7/12">
                     <form method="POST" className="w-11/12 mt-4 lg:w-11/12 flex justify-center">
-                        <div className="w-full  flex items-center h-12 lg:h-20 lg:w-full bg-white border-2 rounded-xl">
-                            <input className="w-10/12 pl-4 h-full rounded focus:outline-primary-blue mr-2 " placeholder="Enter email address"></input>
+                        <div className="w-full  flex items-center h-12 lg:h-16 lg:w-full bg-white border-2 rounded-xl">
+                            <input className="w-10/12 pl-4 h-full rounded mr-2" placeholder="Enter email address"></input>
                             <button className="hidden lg:flex items-center justify-center h-4/5 rounded mr-2 text-white w-[280px]" style={{ backgroundColor: "#0B1B50" }}>Subscribe to our newsletter</button>
                             <button className="lg:hidden rounded h-5/6 w-12 flex items-center justify-center" style={{ backgroundColor: "#0B1B50" }}><Image src="/img/arrow.svg" width={30} height={30} alt="arrow" /></button>
                         </div>
@@ -57,11 +59,6 @@ export default function Blog() {
                 </div>
             </section >
             <section className={styles.container}>
-                <GridLayout>
-                    <BlogPreview />
-                    <BlogPreview />
-                    <BlogPreview />
-                </GridLayout>
                 <GridLayout>
                     <BlogPreview />
                     <BlogPreview />
