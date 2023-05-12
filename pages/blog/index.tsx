@@ -63,6 +63,9 @@ export default function Blog() {
                     <BlogPreview />
                     <BlogPreview />
                     <BlogPreview />
+                    <BlogPreview />
+                    <BlogPreview />
+                    <BlogPreview />
                 </GridLayout>
             </section>
             <section>
