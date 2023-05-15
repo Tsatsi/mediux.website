@@ -5,21 +5,21 @@ import ArrowIcon from "./icons/ArrowIcon"
 export default function Subscribe() {
     const [email, setEmail] = useState("")
     const [isSubscribed, setIsSubscribed] = useState(false)
-    const [emailErroMessage, setEmailErrorMessage] = useState("")
+    const [emailMessage, setEmailMessage] = useState("")
 
     function validateEmail() {
         const regex = /^(([^<>()[\]\.,;:\s@\"]+(\.[^<>()[\]\.,;:\s@\"]+)*)|(\".+\"))@(([^<>()[\]\.,;:\s@\"]+\.)+[^<>()[\]\.,;:\s@\"]{2,})$/i;
         let isValid = true;
         if (email.length <= 0) {
             isValid = false;
-            setEmailErrorMessage("*Please enter your email address")
+            setEmailMessage("*Please enter your email address")
         }
         else if (email.length > 0 && !regex.test(email)) {
             isValid = false;
-            setEmailErrorMessage("*Please enter a valid email address")
+            setEmailMessage("*Please enter a valid email address")
         }
         else {
-            setEmailErrorMessage("")
+            setEmailMessage("")
         }
         return isValid;
     }
@@ -35,6 +35,7 @@ export default function Subscribe() {
                 if (res.status === 200) {
                     setIsSubscribed(true)
                     setEmail("")
+                    setEmailMessage("Thank you for subscribing to our newsletter")
                 }
             })
         }
@@ -52,7 +53,7 @@ export default function Subscribe() {
                             </button>
                         </div>
                     </form>
-                    <h1 className="text-red-500">{emailErroMessage}</h1>
+                    <h1 className="text-red-500">{emailMessage}</h1>
                 </div>
             </div >
 

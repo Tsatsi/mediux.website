@@ -4,6 +4,7 @@ import Image from "next/image"
 import styles from "styles/Home.module.css"
 import insights from "data/insights.json"
 import Link from "next/link"
+import { useState } from "react"
 
 interface Props {
     children: React.ReactNode
@@ -43,7 +44,45 @@ const GridLayout = ({ children }: Props) => {
 }
 
 export default function Blog(data: any) {
+    const [email, setEmail] = useState("")
+    const [isSubscribed, setIsSubscribed] = useState(false)
+    const [emailMessage, setEmailMessage] = useState("")
     const blogData = data.data
+
+
+    function validateEmail() {
+        const regex = /^(([^<>()[\]\.,;:\s@\"]+(\.[^<>()[\]\.,;:\s@\"]+)*)|(\".+\"))@(([^<>()[\]\.,;:\s@\"]+\.)+[^<>()[\]\.,;:\s@\"]{2,})$/i;
+        let isValid = true;
+        if (email.length <= 0) {
+            isValid = false;
+            setEmailMessage("*Please enter your email address")
+        }
+        else if (email.length > 0 && !regex.test(email)) {
+            isValid = false;
+            setEmailMessage("*Please enter a valid email address")
+        }
+        else {
+            setEmailMessage("")
+        }
+        return isValid;
+    }
+    function handleSubmit(e: any) {
+        let isValid = validateEmail()
+        e.preventDefault()
+        if (isValid) {
+            const data = { email }
+            fetch('/api/subscribe', {
+                method: "POST",
+                body: JSON.stringify(data)
+            }).then((res) => {
+                if (res.status === 200) {
+                    setEmail("")
+                    setIsSubscribed(true)
+                    setEmailMessage("Thank you for subscribing to our newsletter")
+                }
+            })
+        }
+    }
     return (
         <>
             <section className="border-b sticky top-0 lg:static z-50 bg-white">
@@ -53,14 +92,15 @@ export default function Blog(data: any) {
                 <header className="flex justify-center">
                     <h1 className="font-bold text-center w-11/12 text-xl sm:text-5xl sm:w-11/12 mb-4 sm:mb-8 lg:w-8/12">Get the latest medical practice <span className="text-[#576CBC]">efficiency insights </span>delivered straight to your inbox</h1>
                 </header>
-                <div className="w-11/12 flex justify-center lg:w-7/12">
-                    <form method="POST" className="w-11/12 mt-4 lg:w-11/12 flex justify-center">
+                <div className="w-11/12 flex flex-col items-center lg:block lg:w-7/12">
+                    <form method="POST" onSubmit={handleSubmit} className="w-11/12 mt-4 lg:w-11/12 flex justify-center">
                         <div className="w-full  flex items-center h-12 lg:h-16 lg:w-full bg-white border-2 rounded-xl">
-                            <input className="w-10/12 pl-4 h-full rounded mr-2 outline-primary-blue" placeholder="Enter email address"></input>
-                            <button className="hidden lg:flex items-center justify-center h-4/5 rounded mr-2 text-white w-[280px]" style={{ backgroundColor: "#0B1B50" }}>Subscribe to our newsletter</button>
-                            <button className="lg:hidden rounded h-5/6 w-12 flex items-center justify-center" style={{ backgroundColor: "#0B1B50" }}><Image src="/img/arrow.svg" width={30} height={30} alt="arrow" /></button>
+                            <input value={email} onChange={(e) => { setEmail(e.target.value) }} className="w-10/12 pl-4 h-full rounded mr-2 outline-primary-blue" placeholder="Enter email address"></input>
+                            <button type="submit" className="hidden lg:flex items-center justify-center h-4/5 rounded mr-2 text-white w-[280px] bg-primary-blue">{isSubscribed ? "Subscribed" : "Subscribe to our newsletter"}</button>
+                            <button type="submit" className="lg:hidden rounded h-5/6 w-12 flex items-center justify-center" style={{ backgroundColor: "#0B1B50" }}><Image src="/img/arrow.svg" width={30} height={30} alt="arrow" /></button>
                         </div>
                     </form>
+                    <h1 className="lg:hidden text-red-500 text-center mt-4">{emailMessage}</h1>
                 </div>
             </section >
             <section >
