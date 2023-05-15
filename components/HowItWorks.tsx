@@ -14,9 +14,9 @@ export default function HowItWorks() {
                 <h1 className="text-center font-bold text-xl w-9/12 lg:text-4xl lg:w-5/12">How it works</h1>
             </div>
             <GridContainer>
-                {data.map((data: Data) => {
+                {data && data.map((data: Data, index: number) => {
                     return (
-                        <Card title={data.title} text={data.text} icon={data.icon} flex={true} />
+                        <Card key={index} title={data.title} text={data.text} icon={data.icon} flex={true} />
                     )
                 })}
             </GridContainer>

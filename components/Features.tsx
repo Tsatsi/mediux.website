@@ -14,9 +14,9 @@ export default function Features() {
                 <h1 className="text-center font-bold text-xl w-9/12 lg:text-4xl lg:w-5/12">Features</h1>
             </div>
             <GridContainer>
-                {data.map((data: Data) => {
+                {data.map((data: Data, index: number) => {
                     return (
-                        <Card title={data.title} text={data.text} icon={data.icon} />
+                        <Card key={index} title={data.title} text={data.text} icon={data.icon} />
                     )
                 })}
             </GridContainer>

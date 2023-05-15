@@ -33,9 +33,9 @@ export default function Slider(data: any) {
             </div>
 
             <div ref={ref} className="overflow-scroll whitespace-nowrap scroll-smooth">
-                {slides && slides.map((slide: any) => {
+                {slides && slides.map((slide: any, index: number) => {
                     return (
-                        <SliderCard title={slide.attributes.title} descriptionSummary={slide.attributes.descriptionSummary} date={slide.attributes.date} author={slide.attributes.author} image={`http://127.0.0.1:1337${slide.attributes.image.data.attributes.url}`} id={slide.id} />
+                        <SliderCard key={index} title={slide.attributes.title} descriptionSummary={slide.attributes.descriptionSummary} date={slide.attributes.date} author={slide.attributes.author} image={`http://127.0.0.1:1337${slide.attributes.image.data.attributes.url}`} id={slide.id} />
 
                     )
                 })}

@@ -105,9 +105,9 @@ export default function Blog(data: any) {
             </section >
             <section >
                 <div className="sm:grid grid-cols-2 lg:hidden flex flex-col items-center">
-                    {blogData && blogData.map((blogData: any) => {
+                    {blogData && blogData.map((blogData: any, index: number) => {
                         return (
-                            <div className="w-11/12 mt-6">
+                            <div key={index} className="w-11/12 mt-6">
                                 <img src={`http://127.0.0.1:1337${blogData.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
                                 <h1 className="font-bold text-primary-blue mt-2 mb-4"><Link href={`/blog/${blogData.attributes.title}?id=${blogData.id}`}>{blogData.attributes.title}</Link></h1>
                                 <span className="text-grey">{blogData.attributes.date}</span>
@@ -119,9 +119,9 @@ export default function Blog(data: any) {
                 <div className="hidden lg:block">
                     <div className={styles.container}>
                         <GridLayout>
-                            {blogData && blogData.map((blogData: any) => {
+                            {blogData && blogData.map((blogData: any, index: number) => {
                                 return (
-                                    <BlogPreview blogData={blogData} />
+                                    <BlogPreview key={index} blogData={blogData} />
                                 )
                             })}
                         </GridLayout>

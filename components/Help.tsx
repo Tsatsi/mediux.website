@@ -17,9 +17,9 @@ export default function Help() {
             </div>
             <TwoColumnsContainer>
                 <div>
-                    {data.map((data: Data) => {
+                    {data && data.map((data: Data, index: number) => {
                         return (
-                            <Card title={data.title} icon={data.icon} text={data.text} />
+                            <Card key={index} title={data.title} icon={data.icon} text={data.text} />
                         )
                     })}
                 </div>
