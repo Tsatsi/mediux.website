@@ -47,15 +47,15 @@ export default function Subscribe() {
                     <form method="POST" onSubmit={handleSubmit} className="w-11/12 mt-4 lg:w-7/12 flex justify-center">
                         <div className="flex items-center h-12 sm:w-9/12 lg:h-14 lg:w-full bg-white rounded-xl">
                             <input value={email} onChange={(e) => (setEmail(e.target.value))} className="w-10/12 pl-4 h-full rounded-2xl focus:outline-primary-blue mr-2" placeholder="Enter email address"></input>
-                            <button className="flex items-center justify-center w-2/12 h-4/5 rounded-xl mr-2" style={{ backgroundColor: "#0B1B50" }}>
+                            <button type="submit" className="flex items-center justify-center w-2/12 h-4/5 rounded-xl mr-2" style={{ backgroundColor: "#0B1B50" }}>
                                 <ArrowIcon />
                             </button>
                         </div>
                     </form>
                     <h1 className="text-red-500">{emailErroMessage}</h1>
                 </div>
-            </div>
+            </div >
 
-        </div>
+        </div >
     )
 }

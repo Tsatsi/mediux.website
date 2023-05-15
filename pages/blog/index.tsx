@@ -23,7 +23,7 @@ const BlogPreview = (blogData: any) => {
                     </div>
                 </div>
             </div>
-            <img className="w-[200px] h-[200px]" src={`${process.env.API_URL}${blogData.blogData.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
+            <img className="w-[200px] h-[200px]" src={`http://127.0.0.1:1337${blogData.blogData.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
             <div className="absolute bg-white bottom-0 py-6 w-8/12">
                 <h1 className="font-bold text-primary-blue text-2xl">{blogData.blogData.attributes.title}</h1>
                 <span>{blogData.blogData.attributes.date}</span>
@@ -68,7 +68,7 @@ export default function Blog(data: any) {
                     {blogData && blogData.map((blogData: any) => {
                         return (
                             <div className="w-11/12 mt-6">
-                                <img src={`${process.env.API_URL}${blogData.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
+                                <img src={`http://127.0.0.1:1337${blogData.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
                                 <h1 className="font-bold text-primary-blue mt-2 mb-4"><Link href={`/blog/${blogData.attributes.title}?id=${blogData.id}`}>{blogData.attributes.title}</Link></h1>
                                 <span className="text-grey">{blogData.attributes.date}</span>
                                 <span className="text-grey ml-10">{blogData.attributes.author}</span>
