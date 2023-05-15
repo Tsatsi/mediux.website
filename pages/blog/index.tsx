@@ -1,31 +1,35 @@
-import BlogArticle from "components/BlogArticle"
 import Footer from "components/Footer"
 import Navbar from "components/Navbar"
 import Image from "next/image"
 import styles from "styles/Home.module.css"
+import insights from "data/insights.json"
+import Link from "next/link"
 
 interface Props {
     children: React.ReactNode
 }
 
-const BlogPreview = () => {
+
+const BlogPreview = (blogData: any) => {
     return (
-        <div className="relative">
-            <Image src="/img/lab.png" alt="blog-preview"
-                width={500}
-                height={500}
-                sizes="100vw"
-                style={{
-                    width: '100%',
-                    height: 'auto',
-                }}
-            />
-            <div className="absolute bg-white bottom-0 py-6 w-8/12">
-                <h1 className="font-bold text-primary-blue text-2xl">The More Important the Work, the More Important the Rest</h1>
-                <span>8 June 2020</span>
-                <span>By Nketsi</span>
+        <div className="relative overflow-hidden rounded-xl">
+            <div className="h-[78%] text-white hidden bg-primary-blue  opacity-0 hover:opacity-100 transition duration-300 scale-y-150 absolute bottom-16 left-0 right-0 lg:block z-10">
+                <div>
+                    <h1 className="font-bold ml-3 lg:ml-10 scale-y-75 mt-12 w-9/12 whitespace-pre-wrap">{blogData.blogData.attributes.title}</h1>
+                    <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{blogData.blogData.attributes.descriptionSummary.substring(0, 199)}...</p>
+                    <h1 className="ml-3 scale-y-75 lg:ml-10"><Link href={`/blog/${blogData.blogData.attributes.title}?id=${blogData.blogData.id}`}>Read more</Link></h1>
+                    <div className="flex">
+                        <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{blogData.blogData.attributes.date}</h1><h1 className="text-grey ml-10 scale-y-75">By{blogData.blogData.attributes.author}</h1>
+                    </div>
+                </div>
             </div>
-        </div>
+            <img className="w-[200px] h-[200px]" src={`${process.env.API_URL}${blogData.blogData.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
+            <div className="absolute bg-white bottom-0 py-6 w-8/12">
+                <h1 className="font-bold text-primary-blue text-2xl">{blogData.blogData.attributes.title}</h1>
+                <span>{blogData.blogData.attributes.date}</span>
+                <span className="ml-5">By {blogData.blogData.attributes.author}</span>
+            </div>
+        </div >
     )
 }
 
@@ -38,7 +42,8 @@ const GridLayout = ({ children }: Props) => {
 
 }
 
-export default function Blog() {
+export default function Blog(data: any) {
+    const blogData = data.data
     return (
         <>
             <section className="border-b sticky top-0 lg:static z-50 bg-white">
@@ -51,22 +56,37 @@ export default function Blog() {
                 <div className="w-11/12 flex justify-center lg:w-7/12">
                     <form method="POST" className="w-11/12 mt-4 lg:w-11/12 flex justify-center">
                         <div className="w-full  flex items-center h-12 lg:h-16 lg:w-full bg-white border-2 rounded-xl">
-                            <input className="w-10/12 pl-4 h-full rounded mr-2" placeholder="Enter email address"></input>
+                            <input className="w-10/12 pl-4 h-full rounded mr-2 outline-primary-blue" placeholder="Enter email address"></input>
                             <button className="hidden lg:flex items-center justify-center h-4/5 rounded mr-2 text-white w-[280px]" style={{ backgroundColor: "#0B1B50" }}>Subscribe to our newsletter</button>
                             <button className="lg:hidden rounded h-5/6 w-12 flex items-center justify-center" style={{ backgroundColor: "#0B1B50" }}><Image src="/img/arrow.svg" width={30} height={30} alt="arrow" /></button>
                         </div>
                     </form>
                 </div>
             </section >
-            <section className={styles.container}>
-                <GridLayout>
-                    <BlogPreview />
-                    <BlogPreview />
-                    <BlogPreview />
-                    <BlogPreview />
-                    <BlogPreview />
-                    <BlogPreview />
-                </GridLayout>
+            <section >
+                <div className="sm:grid grid-cols-2 lg:hidden flex flex-col items-center">
+                    {blogData && blogData.map((blogData: any) => {
+                        return (
+                            <div className="w-11/12 mt-6">
+                                <img src={`${process.env.API_URL}${blogData.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
+                                <h1 className="font-bold text-primary-blue mt-2 mb-4"><Link href={`/blog/${blogData.attributes.title}?id=${blogData.id}`}>{blogData.attributes.title}</Link></h1>
+                                <span className="text-grey">{blogData.attributes.date}</span>
+                                <span className="text-grey ml-10">{blogData.attributes.author}</span>
+                            </div>
+                        )
+                    })}
+                </div>
+                <div className="hidden lg:block">
+                    <div className={styles.container}>
+                        <GridLayout>
+                            {blogData && blogData.map((blogData: any) => {
+                                return (
+                                    <BlogPreview blogData={blogData} />
+                                )
+                            })}
+                        </GridLayout>
+                    </div>
+                </div>
             </section>
             <section>
                 <Footer />
@@ -77,7 +97,7 @@ export default function Blog() {
 
 export async function getServerSideProps() {
     try {
-        const response = await fetch(`${process.env.API_URL}/api/posts`)
+        const response = await fetch(`${process.env.API_URL}/api/posts?populate=*`)
         const jsonResponse = await response.json()
         return {
             props: {

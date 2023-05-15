@@ -66,11 +66,11 @@ export default function ContactForm() {
                     <div className="w-11/12 p-4">
                         <h1 className="mb-5  text-3xl font-semibold sm:pt-5">Want us to contact you?</h1>
                         <form className="flex flex-col" method="POST" onSubmit={handleSubmit}>
-                            <input value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="border rounded-xl mt-5 pl-2 focus:outline-blue-500" style={{ height: "55px" }}></input>
+                            <input value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="outline-primary-blue border rounded-xl mt-5 pl-2 focus:outline-blue-500" style={{ height: "55px" }}></input>
                             {formInputs.name && <h1 className="text-red-500">*Please enter your name</h1>}
-                            <input value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="border rounded-xl mt-5 pl-2 focus:outline-blue-500" style={{ height: "55px" }}></input>
+                            <input value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="outline-primary-blue border rounded-xl mt-5 pl-2 focus:outline-blue-500" style={{ height: "55px" }}></input>
                             {formInputs.phoneNumber && <h1 className="text-red-500">*Please enter your phone number</h1>}
-                            <textarea value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="border rounded-xl mt-5 p-2 focus:outline-blue-500" style={{ height: "150px" }}></textarea>
+                            <textarea value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="outline-primary-blue border rounded-xl mt-5 p-2 focus:outline-blue-500" style={{ height: "150px" }}></textarea>
                             {formInputs.message && <h1 className="text-red-500">*Please enter leave us a message</h1>}
                             <button type="submit" className="mt-4 rounded text-white mb-10 bg-primary-blue transition hover:bg-light-blue" style={{ width: "136px", height: "43px" }}>{sent ? "Sent" : "Send message"}</button>
                         </form>
