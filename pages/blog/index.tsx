@@ -13,23 +13,26 @@ interface Props {
 
 const BlogPreview = (blogData: any) => {
     return (
+
         <div className="relative overflow-hidden rounded-xl">
-            <div className="h-[78%] text-white hidden bg-primary-blue  opacity-0 hover:opacity-100 transition duration-300 scale-y-150 absolute bottom-16 left-0 right-0 lg:block z-10">
-                <div>
-                    <h1 className="font-bold ml-3 lg:ml-10 scale-y-75 mt-12 w-9/12 whitespace-pre-wrap">{blogData.blogData.attributes.title}</h1>
-                    <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{blogData.blogData.attributes.descriptionSummary.substring(0, 199)}...</p>
-                    <h1 className="ml-3 scale-y-75 lg:ml-10"><Link href={`/blog/${blogData.blogData.attributes.title}?id=${blogData.blogData.id}`}>Read more</Link></h1>
-                    <div className="flex">
-                        <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{blogData.blogData.attributes.date}</h1><h1 className="text-grey ml-10 scale-y-75">By{blogData.blogData.attributes.author}</h1>
+            <Link href={`/blog/${blogData.blogData.attributes.title}?id=${blogData.blogData.id}`}>
+                <div className="h-[78%] text-white hidden bg-primary-blue  opacity-0 hover:opacity-100 transition duration-300 scale-y-150 absolute bottom-16 left-0 right-0 lg:block z-10">
+                    <div>
+                        <h1 className="font-bold ml-3 lg:ml-10 scale-y-75 mt-12 w-9/12 whitespace-pre-wrap">{blogData.blogData.attributes.title}</h1>
+                        <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{blogData.blogData.attributes.descriptionSummary.substring(0, 199)}...</p>
+                        <h1 className="ml-3 scale-y-75 lg:ml-10">Read more</h1>
+                        <div className="flex">
+                            <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{blogData.blogData.attributes.date}</h1><h1 className="text-grey ml-10 scale-y-75">By{blogData.blogData.attributes.author}</h1>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <img className="w-[200px] h-[200px]" src={`http://127.0.0.1:1337${blogData.blogData.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
-            <div className="absolute bg-white bottom-0 py-6 w-8/12">
-                <h1 className="font-bold text-primary-blue text-2xl">{blogData.blogData.attributes.title}</h1>
-                <span>{blogData.blogData.attributes.date}</span>
-                <span className="ml-5">By {blogData.blogData.attributes.author}</span>
-            </div>
+                <img className="w-[200px] h-[200px]" src={`http://127.0.0.1:1337${blogData.blogData.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
+                <div className="absolute bg-white bottom-0 py-6 w-8/12">
+                    <h1 className="font-bold text-primary-blue text-2xl">{blogData.blogData.attributes.title}</h1>
+                    <span>{blogData.blogData.attributes.date}</span>
+                    <span className="ml-5">By {blogData.blogData.attributes.author}</span>
+                </div>
+            </Link>
         </div >
     )
 }
@@ -108,10 +111,12 @@ export default function Blog(data: any) {
                     {blogData && blogData.map((blogData: any, index: number) => {
                         return (
                             <div key={index} className="w-11/12 mt-6">
-                                <img src={`http://127.0.0.1:1337${blogData.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
-                                <h1 className="font-bold text-primary-blue mt-2 mb-4"><Link href={`/blog/${blogData.attributes.title}?id=${blogData.id}`}>{blogData.attributes.title}</Link></h1>
-                                <span className="text-grey">{blogData.attributes.date}</span>
-                                <span className="text-grey ml-10">{blogData.attributes.author}</span>
+                                <Link href={`/blog/${blogData.attributes.title}?id=${blogData.id}`}>
+                                    <img src={`http://127.0.0.1:1337${blogData.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
+                                    <h1 className="font-bold text-primary-blue mt-2 mb-4">{blogData.attributes.title}</h1>
+                                    <span className="text-grey">{blogData.attributes.date}</span>
+                                    <span className="text-grey ml-10">{blogData.attributes.author}</span>
+                                </Link>
                             </div>
                         )
                     })}
