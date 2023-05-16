@@ -10,7 +10,7 @@ import Image from "next/image"
 import JoinButton from "components/JoinButton"
 import Slider from "components/Slider"
 
-const Home = (data: any) => {
+const Home = ({ data, APIURL }: any) => {
   return (
     <>
       <section className="border-b sticky top-0 lg:static z-50 bg-white">
@@ -52,7 +52,7 @@ const Home = (data: any) => {
         <JoinButton />
       </section>
       <section className="flex justify-center mt-12 lg:mt-28">
-        <Slider data={data} />
+        <Slider APIUrl={APIURL} data={data} />
       </section>
       <section className="lg:mt-28">
         <Subscribe />
@@ -67,16 +67,13 @@ const Home = (data: any) => {
 export async function getServerSideProps() {
   try {
     const response = await fetch(`${process.env.API_URL}/api/posts?populate=*`, {
-      method: 'GET',
-      headers: {
-        "Content-Type": "application/json",
-        // 'Content-Type': 'application/x-www-form-urlencoded',
-      }
+      method: 'GET'
     })
     const jsonResponse = await response.json()
     return {
       props: {
-        data: jsonResponse.data
+        data: jsonResponse.data,
+        APIURL: `${process.env.API_URL}`
       }
     }
   }
