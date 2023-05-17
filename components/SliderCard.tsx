@@ -19,7 +19,7 @@ export default function SliderCard({ title, summary, image, date, author, id }: 
                             <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{summary.substring(0, 199)}...</p>
                             <h1 className="ml-3 mb-4 scale-y-75 lg:ml-10 w-1/12"><Link href={`/blog/${title}?id=${id}`}>Read more</Link></h1>
                             <div className="flex">
-                                <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{date}</h1><h1 className="text-grey ml-10 scale-y-75">By{author}</h1>
+                                <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{date}</h1><h1 className="text-grey ml-10 scale-y-75">By {author}</h1>
                             </div>
                         </div>
                         <img src={image} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
