@@ -11,7 +11,7 @@ import JoinButton from "components/JoinButton"
 import Slider from "components/Slider"
 import Head from "next/head"
 
-const Home = ({ data, APIURL }: any) => {
+const Home = ({ data, CMS_API_URL }: any) => {
   return (
     <>
       <Head>
@@ -56,7 +56,7 @@ const Home = ({ data, APIURL }: any) => {
         <JoinButton />
       </section>
       <section className="flex justify-center mt-12 lg:mt-28">
-        <Slider APIUrl={APIURL} data={data} />
+        <Slider APIUrl={CMS_API_URL} data={data} />
       </section>
       <section className="lg:mt-28">
         <Subscribe />
@@ -70,14 +70,14 @@ const Home = ({ data, APIURL }: any) => {
 
 export async function getServerSideProps() {
   try {
-    const response = await fetch(`${process.env.API_URL}/api/blog-posts?populate=*`, {
+    const response = await fetch(`${process.env.CMS_API_URL}/api/blog-posts?populate=*`, {
       method: 'GET'
     })
     const jsonResponse = await response.json()
     return {
       props: {
         data: jsonResponse.data,
-        APIURL: `${process.env.API_URL}`
+        CMS_API_URL: process.env.CMS_API_URL
       }
     }
   }

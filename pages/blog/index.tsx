@@ -11,7 +11,7 @@ interface Props {
 }
 
 
-const BlogPreview = ({ data, APIUrl }: any) => {
+const BlogPreview = ({ data, CMS_API_URL }: any) => {
     return (
 
         <div className="relative overflow-hidden rounded-xl">
@@ -26,7 +26,7 @@ const BlogPreview = ({ data, APIUrl }: any) => {
                         </div>
                     </div>
                 </div>
-                <img className="w-[200px] h-[200px]" src={`${APIUrl}${data.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
+                <img className="w-[200px] h-[200px]" src={`${data.attributes.image.data.attributes.url}`} style={{ width: '100%', height: '100%' }} alt=" blog-preview" />
                 <div className="absolute bg-white bottom-0 py-6 w-8/12">
                     <h1 className="font-bold text-primary-blue text-2xl">{data.attributes.title}</h1>
                     <span>{data.attributes.date}</span>
@@ -46,7 +46,7 @@ const GridLayout = ({ children }: Props) => {
 
 }
 
-export default function Blog({ data, APIURL }: any) {
+export default function Blog({ data, CMS_API_URL }: any) {
     const [email, setEmail] = useState("")
     const [isSubscribed, setIsSubscribed] = useState(false)
     const [emailMessage, setEmailMessage] = useState("")
@@ -114,7 +114,7 @@ export default function Blog({ data, APIURL }: any) {
                         return (
                             <div key={index} className="w-11/12 mt-6">
                                 <Link href={`/blog/${data.attributes.title}?id=${data.id}`}>
-                                    <img src={`${APIURL}${data.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
+                                    <img src={`${data.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
                                     <h1 className="font-bold text-primary-blue mt-2 mb-4">{data.attributes.title}</h1>
                                     <span className="text-grey">{data.attributes.date}</span>
                                     <span className="text-grey ml-10">By {data.attributes.author}</span>
@@ -128,7 +128,7 @@ export default function Blog({ data, APIURL }: any) {
                         <GridLayout>
                             {data && data.map((data: any, index: number) => {
                                 return (
-                                    <BlogPreview key={index} data={data} APIUrl={APIURL} />
+                                    <BlogPreview key={index} data={data} APIUrl={CMS_API_URL} />
                                 )
                             })}
                         </GridLayout>
@@ -144,14 +144,14 @@ export default function Blog({ data, APIURL }: any) {
 
 export async function getServerSideProps() {
     try {
-        const response = await fetch(`${process.env.API_URL}/api/blog-posts?populate=*`, {
+        const response = await fetch(`${process.env.CMS_API_URL}/api/blog-posts?populate=*`, {
             'method': 'GET'
         })
         const jsonResponse = await response.json()
         return {
             props: {
                 data: jsonResponse.data,
-                APIURL: process.env.API_URL
+                CMS_API_URL: process.env.CMS_API_URL
             }
         }
     }
