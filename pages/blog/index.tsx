@@ -16,8 +16,8 @@ const BlogPreview = ({ data, APIUrl }: any) => {
 
         <div className="relative overflow-hidden rounded-xl">
             <Link href={`/blog/${data.attributes.title}?id=${data.id}`}>
-                <div className="h-[78%] text-white hidden bg-primary-blue  opacity-0 hover:opacity-100 transition duration-300 scale-y-150 absolute bottom-16 left-0 right-0 lg:block z-10">
-                    <div>
+                <div className="h-[80%] text-white hidden bg-primary-blue  opacity-0 hover:opacity-100 transition duration-300 scale-y-150 absolute bottom-16 left-0 right-0 lg:block z-10">
+                    <div className="mt-14">
                         <h1 className="font-bold ml-3 lg:ml-10 scale-y-75 mt-12 w-9/12 whitespace-pre-wrap">{data.attributes.title}</h1>
                         <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{data.attributes.summary.substring(0, 199)}...</p>
                         <h1 className="ml-3 scale-y-75 lg:ml-10">Read more</h1>
