@@ -25,7 +25,7 @@ export default function Navbar() {
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/contact">Contact us</Link></li>
+                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/contact-us">Contact us</Link></li>
                         <li className="pl-2 mt-2 mb-2 hover:text-gray-500"><Link href="about-us">Sign in</Link></li>
                     </ul>
                 </div>
@@ -41,7 +41,7 @@ export default function Navbar() {
                             <li className="mr-10 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
-                            <li className="mr-20 hover:text-gray-500"><Link href="/contact">Contact Us</Link></li>
+                            <li className="mr-20 hover:text-gray-500"><Link href="/contact-us">Contact Us</Link></li>
                             <li className="border rounded hover:bg-primary-blue transition delay-150 hover:text-white"><button className="" style={{ width: "164px", height: "50px" }}>Sign in</button></li>
                         </ul>
                     </div>

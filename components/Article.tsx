@@ -8,10 +8,10 @@ interface insightsData {
 }
 
 const articleContent = `<h1>This is the title</><p>This is the body</p>`
-export default function Article(articleData: any) {
+export default function Article({ blogArticle }: any) {
     return (
         <div className="w-11/12 lg:w-[657px] mt-5">
-            <article dangerouslySetInnerHTML={{ __html: articleData.articleData.description }} />
+            <article dangerouslySetInnerHTML={{ __html: blogArticle.attributes.body }} />
         </div>
     )
 

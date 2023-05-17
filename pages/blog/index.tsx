@@ -2,9 +2,9 @@ import Footer from "components/Footer"
 import Navbar from "components/Navbar"
 import Image from "next/image"
 import styles from "styles/home.module.css"
-import insights from "data/insights.json"
 import Link from "next/link"
 import { useState } from "react"
+import Head from "next/head"
 
 interface Props {
     children: React.ReactNode
@@ -19,10 +19,10 @@ const BlogPreview = ({ data, APIUrl }: any) => {
                 <div className="h-[78%] text-white hidden bg-primary-blue  opacity-0 hover:opacity-100 transition duration-300 scale-y-150 absolute bottom-16 left-0 right-0 lg:block z-10">
                     <div>
                         <h1 className="font-bold ml-3 lg:ml-10 scale-y-75 mt-12 w-9/12 whitespace-pre-wrap">{data.attributes.title}</h1>
-                        <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{data.attributes.descriptionSummary.substring(0, 199)}...</p>
+                        <p className="whitespace-pre-wrap text-grey w-9/12 ml-3 lg:ml-10 scale-y-75">{data.attributes.summary.substring(0, 199)}...</p>
                         <h1 className="ml-3 scale-y-75 lg:ml-10">Read more</h1>
                         <div className="flex">
-                            <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{data.attributes.date}</h1><h1 className="text-grey ml-10 scale-y-75">By{data.attributes.author}</h1>
+                            <h1 className="text-grey ml-3 scale-y-75 lg:ml-10">{data.attributes.date}</h1><h1 className="text-grey ml-10 scale-y-75">By {data.attributes.author}</h1>
                         </div>
                     </div>
                 </div>
@@ -87,6 +87,9 @@ export default function Blog({ data, APIURL }: any) {
     }
     return (
         <>
+            <Head>
+                <title>Insights</title>
+            </Head>
             <section className="border-b sticky top-0 lg:static z-50 bg-white">
                 <Navbar />
             </section>
@@ -114,7 +117,7 @@ export default function Blog({ data, APIURL }: any) {
                                     <img src={`${APIURL}${data.attributes.image.data.attributes.url}`} className="h-[350px] w-[400px] rounded-xl lg:w-[450px] lg:h-[400px] " />
                                     <h1 className="font-bold text-primary-blue mt-2 mb-4">{data.attributes.title}</h1>
                                     <span className="text-grey">{data.attributes.date}</span>
-                                    <span className="text-grey ml-10">{data.attributes.author}</span>
+                                    <span className="text-grey ml-10">By {data.attributes.author}</span>
                                 </Link>
                             </div>
                         )
@@ -141,7 +144,7 @@ export default function Blog({ data, APIURL }: any) {
 
 export async function getServerSideProps() {
     try {
-        const response = await fetch(`${process.env.API_URL}/api/posts?populate=*`, {
+        const response = await fetch(`${process.env.API_URL}/api/blog-posts?populate=*`, {
             'method': 'GET'
         })
         const jsonResponse = await response.json()

@@ -28,10 +28,10 @@ export default function Slider({ data, APIUrl }: any) {
                 </div>
             </div>
 
-            <div ref={ref} className="overflow-scroll whitespace-nowrap scroll-smooth">
+            <div ref={ref} className="overflow-scroll whitespace-nowrap scroll-smooth overflow-y-hidden">
                 {data && data.map((blogData: any, index: number) => {
                     return (
-                        <SliderCard key={index} title={blogData.attributes.title} descriptionSummary={blogData.attributes.descriptionSummary} date={blogData.attributes.date} author={blogData.attributes.author} image={`${APIUrl}${blogData.attributes.image.data.attributes.url}`} id={blogData.id} />
+                        <SliderCard key={index} title={blogData.attributes.title} summary={blogData.attributes.summary} date={blogData.attributes.date} author={blogData.attributes.author} image={`${APIUrl}${blogData.attributes.image.data.attributes.url}`} id={blogData.id} />
 
                     )
                 })}

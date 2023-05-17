@@ -9,10 +9,14 @@ import RequestButton from "components/RequestButton"
 import Image from "next/image"
 import JoinButton from "components/JoinButton"
 import Slider from "components/Slider"
+import Head from "next/head"
 
 const Home = ({ data, APIURL }: any) => {
   return (
     <>
+      <Head>
+        <title>Home</title>
+      </Head>
       <section className="border-b sticky top-0 lg:static z-50 bg-white">
         <Navbar />
       </section>
@@ -66,7 +70,7 @@ const Home = ({ data, APIURL }: any) => {
 
 export async function getServerSideProps() {
   try {
-    const response = await fetch(`${process.env.API_URL}/api/posts?populate=*`, {
+    const response = await fetch(`${process.env.API_URL}/api/blog-posts?populate=*`, {
       method: 'GET'
     })
     const jsonResponse = await response.json()

@@ -2,17 +2,19 @@ import Navbar from "components/Navbar";
 import Subscribe from "components/Subscribe";
 import Footer from "components/Footer";
 import Article from "components/Article";
-import { MDXRemote } from 'next-mdx-remote/rsc';
+import Head from "next/head";
 
-export default function Blog(data: any) {
-    const articleData = data.data.attributes
+export default function Blog({ data }: any) {
     return (
         <>
+            <Head>
+                <title>Blog</title>
+            </Head>
             <section>
                 <Navbar />
             </section>
             <section className="flex justify-center">
-                <Article articleData={articleData} />
+                <Article blogArticle={data} />
             </section>
             <section>
                 <Subscribe />
@@ -29,7 +31,7 @@ export async function getServerSideProps(context: any) {
     try {
         const { query } = context;
         const { id } = query
-        const response = await fetch(`${process.env.API_URL}/api/posts/${id}`);
+        const response = await fetch(`${process.env.API_URL}/api/blog-posts/${id}`);
         const jsonResponse = await response.json();
         return {
             props: {

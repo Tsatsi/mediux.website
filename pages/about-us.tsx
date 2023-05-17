@@ -4,13 +4,15 @@ import Questions from "components/Questions"
 import Navbar from "components/Navbar"
 import Footer from "components/Footer"
 import Header from "components/Header"
-import Title from "components/Title"
-import StarIcon from "components/icons/StarIcon"
 import RequestButton from "components/RequestButton"
+import Head from "next/head"
 
 export default function AboutUs() {
     return (
         <div>
+            <Head>
+                <title>About-us</title>
+            </Head>
             <section className="border-b sticky top-0 lg:static z-50 bg-white">
                 <Navbar />
             </section>

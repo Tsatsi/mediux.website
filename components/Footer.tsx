@@ -23,11 +23,11 @@ export default function Footer() {
                     <div className="mt-4 sm:mt-0">
                         <h1 className="text-2xl font-bold text-primary-blue">Useful Links</h1>
                         <ul>
-                            <li className="mt-1"><Link href="#">Features</Link></li>
-                            <li className="mt-1"><Link href="#">How it works</Link></li>
-                            <li className="mt-1"><Link href="#">Insights</Link></li>
-                            <li className="mt-1"><Link href="#">About Us</Link></li>
-                            <li className="mt-1"><Link href="#">Contact Us</Link></li>
+                            <li className="mt-1"><Link href="/#features">Features</Link></li>
+                            <li className="mt-1"><Link href="/#How-it-works">How it works</Link></li>
+                            <li className="mt-1"><Link href="/blog">Insights</Link></li>
+                            <li className="mt-1"><Link href="/about-us">About Us</Link></li>
+                            <li className="mt-1"><Link href="/contact-us">Contact Us</Link></li>
                         </ul>
                     </div>
                     <div className="mt-4 sm:mt-0">
