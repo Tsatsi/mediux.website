@@ -1,7 +1,7 @@
 import Footer from "components/Footer"
 import Navbar from "components/Navbar"
 import Image from "next/image"
-import styles from "styles/Home.module.css"
+import styles from "styles/home.module.css"
 import insights from "data/insights.json"
 import Link from "next/link"
 import { useState } from "react"
