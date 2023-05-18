@@ -17,7 +17,7 @@ export default function Matter() {
             <GridContainer>
                 {data.map((data: Data) => {
                     return (
-                        <Card title={data.title} text={data.text} icon={data.icon} />
+                        <Card key={data.title} title={data.title} text={data.text} icon={data.icon} />
                     )
                 })}
             </GridContainer>
