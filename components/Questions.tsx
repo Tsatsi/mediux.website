@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Link from "next/link"
 
 export default function Question() {
     return (
@@ -7,9 +8,9 @@ export default function Question() {
                 <div className="sm:flex sm:justify-between sm:w-9/12 ">
                     <div className="ml-5">
                         <h1 className="text-white sm:text-4xl sm:w-6/12 font-bold w-6/12 pt-10">Have a question? Our team is happy to assist you</h1>
-                        <button className="bg-white rounded my-8" style={{ width: "169px", height: "50px" }}>
-                            Contact Us
-                        </button>
+                        <Link href="/contact-us">
+                            <h1 className="bg-white rounded my-8 flex items-center justify-center" style={{ width: "169px", height: "50px" }}>Contact Us</h1>
+                        </Link>
                     </div>
                     <div className="flex justify-center sm:w-9/12">
                         <div className="flex flex-col font-bold pt-10">
