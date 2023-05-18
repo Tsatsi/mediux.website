@@ -6,6 +6,7 @@ import Footer from "components/Footer"
 import Header from "components/Header"
 import RequestButton from "components/RequestButton"
 import Head from "next/head"
+import NavigationBar from "components/NavigationBar"
 
 export default function AboutUs() {
     return (
@@ -14,7 +15,7 @@ export default function AboutUs() {
                 <title>About-us</title>
             </Head>
             <section className="border-b sticky top-0 lg:static z-50 bg-white">
-                <Navbar />
+                <NavigationBar />
             </section>
             <section className="flex justify-center bg-[#F8F9FE]">
                 <Header />

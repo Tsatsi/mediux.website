@@ -5,6 +5,7 @@ import styles from "styles/home.module.css"
 import Link from "next/link"
 import { useState } from "react"
 import Head from "next/head"
+import NavigationBar from "components/NavigationBar"
 
 interface Props {
     children: React.ReactNode
@@ -91,7 +92,7 @@ export default function Blog({ data, CMS_API_URL }: any) {
                 <title>Insights</title>
             </Head>
             <section className="border-b sticky top-0 lg:static z-50 bg-white">
-                <Navbar />
+                <NavigationBar />
             </section>
             <section className="flex flex-col items-center mt-6 sm:mt-10 mb-4">
                 <header className="flex justify-center">

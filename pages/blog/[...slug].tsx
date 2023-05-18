@@ -1,4 +1,4 @@
-import Navbar from "components/Navbar";
+import NavigationBar from "components/NavigationBar";
 import Subscribe from "components/Subscribe";
 import Footer from "components/Footer";
 import Article from "components/Article";
@@ -11,7 +11,7 @@ export default function Blog({ data }: any) {
                 <title>Blog</title>
             </Head>
             <section>
-                <Navbar />
+                <NavigationBar />
             </section>
             <section className="flex justify-center">
                 <Article blogArticle={data} />
