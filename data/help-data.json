@@ -1,32 +1,27 @@
 [
     {
         "title": "Easily integrate with Medical Aid Systems",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit",
+        "text": "Seamless integration with Medical Aid Systems: Simplify insurance claims processing and billing for efficient reimbursement.",
         "icon": "Bluetick"
     },
     {
         "title": "Enhance your patient experience",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit",
+        "text": "Provide online appointment booking, secure messaging for communication, access to medical records, and personalized care to improve satisfaction and engagement.",
         "icon": "Bluetick"
     },
     {
         "title": "Get a good performance indication of your practice",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit",
-        "icon": "Bluetick"
-    },
-    {
-        "title": "Easily integrate with Medical Aid Systems",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit",
+        "text": "Analyze key metrics, track financial performance, and monitor patient satisfaction for informed decision-making and practice improvement.",
         "icon": "Bluetick"
     },
     {
         "title": "Never lose clinical notes with our notes application",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit",
+        "text": "Securely store and access comprehensive patient information, ensuring accurate documentation and continuity of care.",
         "icon": "Bluetick"
     },
     {
         "title": "Manage Patient Bookings",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit",
+        "text": "Streamline appointment scheduling, optimize staff and resource allocation, reduce no-shows, and improve patient satisfaction with efficient and user-friendly booking management tools.",
         "icon": "Bluetick"
     }
 ]

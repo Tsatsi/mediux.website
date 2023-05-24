@@ -1,32 +1,32 @@
 [
     {
         "title": "Billing",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "text": "Financial transparency, accurate record-keeping, informed decision-making, compliance with regulations, efficient budgeting, improved financial stability.",
         "icon": "Billing"
     },
     {
         "title": "Switching",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "text": "Streamlined processing, faster reimbursements, reduced errors, enhanced tracking/reporting, cost savings, increased efficiency.",
         "icon": "Switching"
     },
     {
         "title": "Practice Reports",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "text": "Performance insights, data-driven decision-making, improved efficiency, better resource allocation, enhanced patient care, informed practice growth.",
         "icon": "Reports"
     },
     {
         "title": "Clinical Notes",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "text": "Detailed documentation, improved communication, better care coordination, legal protection, continuity of care, enhanced clinical decision-making.",
         "icon": "Notes"
     },
     {
         "title": "Patient Records",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "text": "Comprehensive medical history, improved care coordination, accurate diagnosis/treatment, continuity of care, enhanced patient safety, data-driven research.",
         "icon": "Records"
     },
     {
         "title": "Online Bookings",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+        "text": "Convenience, 24/7 availability, time-saving, instant confirmation, easy rescheduling, reduced wait times, streamlined process.",
         "icon": "FeatureBookings"
     }
 ]
