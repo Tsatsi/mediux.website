@@ -1,32 +1,32 @@
 [
     {
         "title": "Sign up your medical practice",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "text": "Easily signup your medical practice and start using the software in minutes. ",
         "icon": "Signup"
     },
     {
-        "title": "Enhance your patient experience",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "title": "Get Allocated a Dedicated consultant",
+        "text": "Get a consultant that will work closely on your account to help you through the onboarding process.",
         "icon": "Enhance"
     },
     {
-        "title": "Get a good performance indication of your practice",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "title": "Get a free practice analysis",
+        "text": "Get a free practice analysis to help you understand how to get the best out of the platform. ",
         "icon": "Performance"
     },
     {
-        "title": "Never lose clinical notes with our notes application",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "title": "Onboarding",
+        "text": "Get you and your staff easily onboarded on the platform. ",
         "icon": "Application"
     },
     {
-        "title": "Manage Patient Bookings",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "title": "Free support & consultation",
+        "text": "Get free support and consultation from our team of experts.",
         "icon": "Bookings"
     },
     {
-        "title": "Generate Medical Documents",
-        "text": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat ",
+        "title": "Free training for staff",
+        "text": "Get free training for your staff on how to use the platform.",
         "icon": "Documents"
     }
 ]

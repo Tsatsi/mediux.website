@@ -1,7 +1,7 @@
 [
     {
         "title": "Easily integrate with Medical Aid Systems",
-        "text": "Seamless integration with Medical Aid Systems: Simplify insurance claims processing and billing for efficient reimbursement.",
+        "text": "Simplify insurance claims processing and billing for efficient reimbursement.",
         "icon": "Bluetick"
     },
     {
@@ -20,7 +20,7 @@
         "icon": "Bluetick"
     },
     {
-        "title": "Manage Patient Bookings",
+        "title": "Generate Medical Documents",
         "text": "Streamline appointment scheduling, optimize staff and resource allocation, reduce no-shows, and improve patient satisfaction with efficient and user-friendly booking management tools.",
         "icon": "Bluetick"
     }
