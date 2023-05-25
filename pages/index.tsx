@@ -10,7 +10,6 @@ import Image from "next/image"
 import JoinButton from "components/JoinButton"
 import Slider from "components/Slider"
 import Head from "next/head"
-import styles from "styles/home.module.css"
 
 const Home = ({ data, CMS_API_URL }: any) => {
   return (
