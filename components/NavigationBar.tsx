@@ -6,7 +6,7 @@ import { useState } from "react"
 export default function NavigationBar() {
     const [isOpen, setIsOpen] = useState(false)
     return (
-        <nav className="border-b" style={{ height: "70px" }}>
+        <nav className="border-b">
             <div className="lg:hidden flex flex-col justify-center h-full">
                 <div className="flex justify-center">
                     <div className="flex justify-between w-11/12">
