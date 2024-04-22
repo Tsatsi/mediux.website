@@ -614,10 +614,12 @@ export default function PrivacyPolicy() {
                             </div>
                         </div>
                     </div>
-                    <Footer />
+                    <div className="w-full">
+                        <Footer />
+                    </div>
                 </div>
             </div>
-        </div>
+        </div >
     )
 }
 

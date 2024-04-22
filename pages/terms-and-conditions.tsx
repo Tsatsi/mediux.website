@@ -499,7 +499,9 @@ export default function TermsAndConditions() {
                             </div>
                         </div>
                     </div>
-                    <Footer />
+                    <div className="w-full">
+                        <Footer />
+                    </div>
                 </div>
             </div>
         </div>
