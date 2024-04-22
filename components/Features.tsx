@@ -22,7 +22,7 @@ export default function Features() {
                     <div>
                         {
                             features.map((feature, index) => (
-                                <div className="flex items-center h-[100px] border-b py-[20xp]">
+                                <div key={index} className="flex items-center h-[100px] border-b py-[20xp]">
                                     <img src={feature.image} alt="feature" />
                                     <div className="ml-[20px]">
                                         <h1 className="font-semibold">{feature.title}</h1>
