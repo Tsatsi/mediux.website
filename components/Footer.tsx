@@ -2,7 +2,7 @@ import Link from "next/link"
 import Image from "next/image"
 export default function Footer() {
     return (
-        <footer className="flex justify-center items-center h-[398px]" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
+        <footer className="flex flex-col justify-center items-center h-[398px]" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
             <div className="w-[1240px]  h-[230px] flex justify-between">
                 <div className="w-3/4 ">
                     <Link href="/">
@@ -30,6 +30,7 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
+            <h1 className="text-[#D7DEE5] opacity-[0.8]">© 2023 Wisemind. All rights reserved.</h1>
         </footer >
     )
 }
