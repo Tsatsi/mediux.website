@@ -1,32 +1,32 @@
 [
     {
+        "image": "/img/books.svg",
         "title": "Billing",
-        "text": "Financial transparency, accurate record-keeping, informed decision-making, compliance with regulations, efficient budgeting, improved financial stability.",
-        "icon": "Billing"
+        "description": "Financial transparency, accurate record-keeping, informed decision-making, compliance with regulations, efficient budgeting, improved financial stability."
     },
     {
-        "title": "Switching",
-        "text": "Streamlined processing, faster reimbursements, reduced errors, enhanced tracking/reporting, cost savings, increased efficiency.",
-        "icon": "Switching"
-    },
-    {
-        "title": "Practice Reports",
-        "text": "Performance insights, data-driven decision-making, improved efficiency, better resource allocation, enhanced patient care, informed practice growth.",
-        "icon": "Reports"
-    },
-    {
+        "image": "/img/medical-record.svg",
         "title": "Clinical Notes",
-        "text": "Detailed documentation, improved communication, better care coordination, legal protection, continuity of care, enhanced clinical decision-making.",
-        "icon": "Notes"
+        "description": "Detailed documentation, improved communication, better care coordination, legal protection, continuity of care, enhanced clinical decision-making."
     },
     {
-        "title": "Patient Records",
-        "text": "Comprehensive medical history, improved care coordination, accurate diagnosis/treatment, continuity of care, enhanced patient safety, data-driven research.",
-        "icon": "Records"
+        "image": "/img/arrows.svg",
+        "title": "Switching",
+        "description": "Streamlined processing, faster reimbursements, reduced errors, enhanced tracking/reporting, cost savings, increased efficiency."
     },
     {
+        "image": "/img/doctor.svg",
+        "title": "Practice Reports",
+        "description": "Comprehensive medical history, improved care coordination, accurate diagnosis/treatment, continuity of care, enhanced patient safety, data-driven research."
+    },
+    {
+        "image": "/img/hospital.svg",
         "title": "Online Bookings",
-        "text": "Convenience, 24/7 availability, time-saving, instant confirmation, easy rescheduling, reduced wait times, streamlined process.",
-        "icon": "FeatureBookings"
+        "description": "Performance insights, data-driven decision-making, improved efficiency, better resource allocation, enhanced patient care, informed practice growth."
+    },
+    {
+        "image": "/img/young-women.svg",
+        "title": "Online Bookings",
+        "description": "Convenience, 24/7 availability, time-saving, instant confirmation, easy rescheduling, reduced wait times, streamlined process."
     }
 ]

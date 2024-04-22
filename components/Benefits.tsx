@@ -1,6 +1,7 @@
 import Image from "next/image"
 import benefits from "data/benefits.json"
 import BenefitsCard from "./BenefitsCard";
+import Link from "next/link";
 
 
 

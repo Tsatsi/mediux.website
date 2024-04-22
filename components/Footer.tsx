@@ -6,9 +6,9 @@ export default function Footer() {
             <div className="w-[1240px]  h-[230px] flex justify-between">
                 <div className="w-3/4 ">
                     <Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" />
-                    <p className="w-[256px] text-[#F9FAFB] mt-[40px]">Practice management software that drives your practice forward.</p>
+                    <p className="w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your practice forward.</p>
                 </div>
-                <div className="grid grid-cols-2">
+                <div className="grid grid-cols-2 text-[14px]">
                     <div className="text-[#F9FAFB]">
                         <h1 className="font-medium mb-[20px]">Useful links</h1>
                         <ul>

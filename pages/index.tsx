@@ -9,6 +9,7 @@ import Image from "next/image"
 import JoinButton from "components/JoinButton"
 import Slider from "components/Slider"
 import Head from "next/head"
+import Link from "next/link"
 
 const Home = ({ data, CMS_API_URL }: any) => {
   return (
@@ -22,33 +23,22 @@ const Home = ({ data, CMS_API_URL }: any) => {
       <section className="flex justify-center">
         <MainHeader />
       </section>
-      <section className="hidden relative sm:block sm:mt-24" style={{ height: "800px" }}>
-        <div className="w-full absolute bottom-0 flex justify-center" style={{ backgroundColor: "#0B1B50", height: "50%" }}>
-          <div className="w-9/12 absolute bottom-0 flex justify-center mb-32 bg-white">
-            <Image src="/img/laptop.png" width={1080} height={900} alt="phone" />
+      <section className="flex flex-col items-center justify-end relative h-[1400px]">
+        <Image className="absolute top-0" src="/img/macbook-pro.png" width={1064} height={800} alt="macbook" />
+        <div className="w-[1240px] h-[1300px] rounded-xl flex justify-center" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
+          <div className="absolute bottom-[100px] text-white">
+            <Features />
           </div>
         </div>
-      </section>
-      <section className="sm:hidden relative" style={{ height: "450px" }}>
-        <div className="w-full absolute bottom-0 flex justify-center" style={{ backgroundColor: "#0B1B50", height: "200px" }}>
-          <div className="w-7/12 absolute bottom-0 flex justify-center">
-            <Image src="/img/phone.png" width={226} height={450} alt="phone" />
-          </div>
-        </div>
-      </section>
-      <section id="features" className="flex justify-center">
-        <Features />
-      </section>
-      <section className="flex justify-center mt-10">
-        <RequestButton />
-      </section>
+      </section >
       <Benefits />
       <HowItWorks />
       <section className="h-[398px] flex justify-center items-center">
         <div className="w-[1240px] flex justify-center">
-          <div className="text-center">
+          <div className="flex flex-col items-center text-center">
             <h1 className="text-[40px] text-[#19314E] w-[646px] font-bold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
             <h1 className="text-[40px] text-[#19314E] w-[646px] font-bold"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
+            <Link href="/" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center mt-[44px]">Get in touch</h1></Link>
           </div>
         </div>
       </section >
