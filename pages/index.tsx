@@ -1,7 +1,6 @@
-import Help from "components/Help"
+import Benefits from "components/Benefits"
 import Navbar from "../components/Navbar"
 import HowItWorks from "components/HowItWorks"
-import Subscribe from "components/Subscribe"
 import Footer from "components/Footer"
 import Features from "components/Features"
 import MainHeader from "components/MainHeader"
@@ -43,24 +42,16 @@ const Home = ({ data, CMS_API_URL }: any) => {
       <section className="flex justify-center mt-10">
         <RequestButton />
       </section>
-      <section className="flex justify-center">
-        <Help />
-      </section>
-      <section id="how-it-works" className="flex justify-center">
-        <HowItWorks />
-      </section>
-      <section className="flex flex-col items-center mt-10 lg:mt-28">
-        <div className="h-28 mb-3 flex justify-center items-center">
-          <h1 className="text-center font-bold text-xl w-11/12 lg:text-4xl lg:w-8/12">Running an <span style={{ color: "#576CBC" }}>efficient & profitable</span> practice starts here</h1>
+      <Benefits />
+      <HowItWorks />
+      <section className="h-[398px] flex justify-center items-center">
+        <div className="w-[1240px] flex justify-center">
+          <div className="text-center">
+            <h1 className="text-[40px] text-[#19314E] w-[646px] font-bold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
+            <h1 className="text-[40px] text-[#19314E] w-[646px] font-bold"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
+          </div>
         </div>
-        <JoinButton />
-      </section>
-      <section className="flex justify-center mt-12 lg:mt-28">
-        <Slider APIUrl={CMS_API_URL} data={data} />
-      </section>
-      <section className="lg:mt-28">
-        <Subscribe />
-      </section>
+      </section >
       <Footer />
     </>
 
