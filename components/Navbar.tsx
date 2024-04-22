@@ -24,7 +24,6 @@ export default function Navbar() {
                     <ul className="font-bold text-white">
                         <li className="pl-2 mt-2 hover:text-gray-500"><SmoothScroll to="features" spy={true} smooth={true} offset={-50} duration={500}>Features</SmoothScroll></li>
                         <li className="pl-2 mt-2 hover:text-gray-500"><SmoothScroll to="how-it-works" spy={true} smooth={true} offset={-50} duration={500}>How it works</SmoothScroll></li>
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
                         <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/contact-us">Contact us</Link></li>
                         <li className="pl-2 mt-2 mb-2 hover:text-gray-500"><Link href="about-us">Sign in</Link></li>
@@ -37,13 +36,12 @@ export default function Navbar() {
                         <div>
                             <Link href="/"><Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" /></Link>
                         </div>
-                        <ul className="flex items-center">
+                        <ul className="flex items-center text-[14px]">
                             <li className="mr-10 hover:text-gray-500 hover:cursor-pointer"><SmoothScroll to="features" spy={true} smooth={true} offset={0} duration={500}>Features</SmoothScroll></li>
                             <li className="mr-10 hover:text-gray-500 hover:cursor-pointer"><SmoothScroll to="how-it-works" spy={true} smooth={true} offset={0} duration={500}>How it works</SmoothScroll></li>
-                            <li className="mr-10 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
                             <li className="mr-20 hover:text-gray-500"><Link href="/contact-us">Contact Us</Link></li>
-                            <li className="border rounded hover:bg-primary-blue transition delay-150 hover:text-white"><button className="" style={{ width: "164px", height: "50px" }}>Sign in</button></li>
+                            <li><button className="w-[126px] h-[42px] border rounded-full">Get in touch</button></li>
                         </ul>
                     </div>
                 </div>
