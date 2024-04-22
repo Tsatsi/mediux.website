@@ -17,9 +17,7 @@ const Home = ({ data, CMS_API_URL }: any) => {
       <Head>
         <title>Home</title>
       </Head>
-      <section className="border-b sticky top-0 lg:static z-50 bg-white">
-        <Navbar />
-      </section>
+      <Navbar />
       <section className="flex justify-center">
         <MainHeader />
       </section>
@@ -38,7 +36,7 @@ const Home = ({ data, CMS_API_URL }: any) => {
           <div className="flex flex-col items-center text-center">
             <h1 className="text-[40px] text-[#19314E] w-[646px] font-bold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
             <h1 className="text-[40px] text-[#19314E] w-[646px] font-bold"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
-            <Link href="/" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center mt-[44px]">Get in touch</h1></Link>
+            <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center mt-[44px]">Get in touch</h1></Link>
           </div>
         </div>
       </section >

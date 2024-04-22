@@ -11,11 +11,8 @@ export default function ContactForm() {
     const [phoneNumber, setPhoneNumber] = useState("")
     const [message, setMessage] = useState("")
     const [sent, setSent] = useState(false)
-    const [formInputs, setFormInputs] = useState({
-        name: false,
-        phoneNumber: false,
-        message: false
-    })
+    const [email, setEmail] = useState("")
+
     const validateFomInputs = () => {
         let errors = {} as Errors;
         let isValid = true;
@@ -31,7 +28,6 @@ export default function ContactForm() {
             isValid = false;
             errors.message = true;
         }
-        setFormInputs({ ...errors })
         return isValid
     }
     function handleSubmit(e: any) {
@@ -60,19 +56,24 @@ export default function ContactForm() {
     }
     return (
         <div>
-            <div className="flex flex-col items-center">
-                <h1 className="font-bold text-2xl w-full sm:text-3xl flex items-center justify-center" style={{ height: "87px", backgroundColor: "#F0F3FE" }}>Contact Us</h1>
-                <div className="mt-16 border rounded-xl w-11/12 flex items-center justify-center sm:w-9/12">
-                    <div className="w-11/12 p-4">
-                        <h1 className="mb-5  text-3xl font-semibold sm:pt-5">Want us to contact you?</h1>
-                        <form className="flex flex-col" method="POST" onSubmit={handleSubmit}>
-                            <input value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="outline-primary-blue border rounded-xl mt-5 pl-2 focus:outline-blue-500" style={{ height: "55px" }}></input>
-                            {formInputs.name && <h1 className="text-red-500">*Please enter your name</h1>}
-                            <input value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="outline-primary-blue border rounded-xl mt-5 pl-2 focus:outline-blue-500" style={{ height: "55px" }}></input>
-                            {formInputs.phoneNumber && <h1 className="text-red-500">*Please enter your phone number</h1>}
-                            <textarea value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="outline-primary-blue border rounded-xl mt-5 p-2 focus:outline-blue-500" style={{ height: "150px" }}></textarea>
-                            {formInputs.message && <h1 className="text-red-500">*Please enter leave us a message</h1>}
-                            <button type="submit" className="mt-4 rounded text-white mb-10 bg-primary-blue transition hover:bg-light-blue" style={{ width: "136px", height: "43px" }}>{sent ? "Sent" : "Send message"}</button>
+            <div className="flex justify-center mt-[40px] mb-[80px]">
+                <div className="w-[1240px] flex justify-between">
+                    <div className="mt-[50px]">
+                        <h1 className="text-[40px] text-[#19314E] font-semibold mb-[20px]">Get start</h1>
+                        <h1 className="text-[#437C9D] text-[18px] mb-[40px]">Let's digitize your practice</h1>
+                        <ul className="text-[#8597AC] text-[14px]">
+                            <li>+27 10 492 6989</li>
+                            <li className="my-[20px]">hello@wisemind.co.za</li>
+                            <li>Pendoring Office Park 299, Blackheath 2195</li>
+                        </ul>
+                    </div>
+                    <div className="w-[494px] h-[524px] p-[54px] border shadow-xl rounded-xl">
+                        <form className="flex flex-col text-[14px]" method="POST" onSubmit={handleSubmit}>
+                            <input required value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500"></input>
+                            <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 my-[24px] focus:outline-blue-500"></input>
+                            <input required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500"></input>
+                            <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="outline-primary-blue border rounded-xl p-2 focus:outline-blue-500 h-[144px] my-[24px]"></textarea>
+                            <button type="submit" className="text-white mb-10 bg-[#437C9D] transition hover:bg-primary-blue h-[44px] rounded-full">{sent ? "Sent" : "Send message"}</button>
                         </form>
                     </div>
                 </div>

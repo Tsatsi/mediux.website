@@ -5,22 +5,24 @@ export default function Footer() {
         <footer className="flex justify-center items-center h-[398px]" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
             <div className="w-[1240px]  h-[230px] flex justify-between">
                 <div className="w-3/4 ">
-                    <Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" />
+                    <Link href="/">
+                        <Image src="/img/mediux-light-logo.svg" width={120} height={120} alt="logo" />
+                    </Link>
                     <p className="w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your practice forward.</p>
                 </div>
                 <div className="grid grid-cols-2 text-[14px]">
-                    <div className="text-[#F9FAFB]">
+                    <div className="text-[#F9FAFB] text-end">
                         <h1 className="font-medium mb-[20px]">Useful links</h1>
-                        <ul>
+                        <ul className="opacity-[0.8]">
                             <li><Link href="">Company</Link></li>
                             <li className="my-[20px]"><Link href="">Career</Link></li>
                             <li><Link href="">Privacy Policy</Link></li>
                             <li className="my-[20px]"><Link href="">Terms and Conditions</Link></li>
                         </ul>
                     </div>
-                    <div className="text-[#F9FAFB]">
+                    <div className="text-[#F9FAFB] text-end">
                         <h1 className="font-medium">Contact us</h1>
-                        <ul>
+                        <ul className="opacity-[0.8]">
                             <li className="my-[20px]">+27 10 492 6989</li>
                             <li>hello@wisemind.co.za</li>
                             <li className="mt-[20px]">Pendoring Office Park 299, Blackheath 2195</li>

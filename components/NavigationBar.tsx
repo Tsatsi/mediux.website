@@ -6,7 +6,7 @@ import { useState } from "react"
 export default function NavigationBar() {
     const [isOpen, setIsOpen] = useState(false)
     return (
-        <nav className="border-b">
+        <nav className="">
             <div className="lg:hidden flex flex-col justify-center h-full">
                 <div className="flex justify-center">
                     <div className="flex justify-between w-11/12">
@@ -31,19 +31,17 @@ export default function NavigationBar() {
                     </ul>
                 </div>
             </div>}
-            <div className="hidden lg:flex justify-center h-full items-center">
-                <div className="w-9/12">
+            <div className="hidden lg:flex justify-center lg:h-[90px] items-center">
+                <div className="lg:w-[1240px] ">
                     <div className="flex justify-between items-center">
                         <div>
                             <Link href="/"><Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" /></Link>
                         </div>
-                        <ul className="flex items-center">
+                        <ul className="flex items-center text-[14px]">
                             <li className="mr-10 hover:text-gray-500"><Link href="/#features">Features</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>
-                            <li className="mr-10 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
-                            <li className="mr-20 hover:text-gray-500"><Link href="/contact-us">Contact Us</Link></li>
-                            <li className="border rounded hover:bg-primary-blue transition delay-150 hover:text-white"><button className="" style={{ width: "164px", height: "50px" }}>Sign in</button></li>
+                            <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get start</li></Link>
                         </ul>
                     </div>
                 </div>
