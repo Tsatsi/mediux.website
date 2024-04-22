@@ -14,10 +14,10 @@ export default function Footer() {
                     <div className="text-[#F9FAFB] text-end">
                         <h1 className="font-medium mb-[20px]">Useful links</h1>
                         <ul className="opacity-[0.8]">
-                            <li><Link href="">Company</Link></li>
-                            <li className="my-[20px]"><Link href="">Career</Link></li>
-                            <li><Link href="">Privacy Policy</Link></li>
-                            <li className="my-[20px]"><Link href="">Terms and Conditions</Link></li>
+                            {/* <li><Link href="">Company</Link></li>
+                            <li className="my-[20px]"><Link href="">Career</Link></li> */}
+                            <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+                            <li className="my-[20px]"><Link href="/terms-and-conditions">Terms and Conditions</Link></li>
                         </ul>
                     </div>
                     <div className="text-[#F9FAFB] text-end">
