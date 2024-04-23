@@ -4,7 +4,7 @@ import Link from "next/link"
 export default function Header() {
     return (
         <header className="flex justify-center">
-            <div className="w-[1240px] flex justify-between">
+            <div className="md:w-11/12 lg:w-[1240px] flex justify-between">
                 <div className="w-[631px] mt-[50px]">
                     <h1 className="text-[40px] font-semibold text-[#19314E]">Why we exist</h1>
                     <p className="text-[#8597AC] my-[30px]">

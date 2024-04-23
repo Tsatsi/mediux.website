@@ -57,17 +57,17 @@ export default function ContactForm() {
     return (
         <div>
             <div className="flex justify-center mt-[40px] mb-[80px]">
-                <div className="w-[1240px] flex justify-between">
+                <div className="lg:w-[1240px] w-11/12 md:flex md:justify-between">
                     <div className="mt-[50px]">
                         <h1 className="text-[40px] text-[#19314E] font-semibold mb-[20px]">Get start</h1>
                         <h1 className="text-[#437C9D] text-[18px] mb-[40px]">Let's digitize your practice</h1>
                         <ul className="text-[#8597AC] text-[14px]">
                             <li>+27 10 492 6989</li>
                             <li className="my-[20px]">hello@wisemind.co.za</li>
-                            <li>Pendoring Office Park 299, Blackheath 2195</li>
+                            <li className="md:w-11/12 lg:w-full">Pendoring Office Park 299, Blackheath 2195</li>
                         </ul>
                     </div>
-                    <div className="w-[494px] h-[524px] p-[54px] border shadow-xl rounded-xl">
+                    <div className="md:w-[494px] md:h-[524px] p-[54px] border shadow-xl rounded-xl">
                         <form className="flex flex-col text-[14px]" method="POST" onSubmit={handleSubmit}>
                             <input required value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500"></input>
                             <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 my-[24px] focus:outline-blue-500"></input>

@@ -2,8 +2,8 @@ import Link from "next/link"
 import Image from "next/image"
 export default function Footer() {
     return (
-        <footer className="flex flex-col justify-center items-center h-[398px]" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
-            <div className="w-[1240px]  h-[230px] flex justify-between">
+        <footer className="flex flex-col justify-center items-center md:h-[300px] lg:h-[398px]" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
+            <div className="lg:w-[1240px] md:w-11/12 lg:h-[230px] flex justify-between">
                 <div className="w-3/4 ">
                     <Link href="/">
                         <Image src="/img/mediux-light-logo.svg" width={120} height={120} alt="logo" />
