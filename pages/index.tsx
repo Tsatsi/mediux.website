@@ -19,7 +19,7 @@ const Home = ({ data, CMS_API_URL }: any) => {
         <MainHeader />
       </section>
       <section className="flex flex-col items-center justify-end relative h-[1400px]">
-        <Image className="absolute top-0" src="/img/macbook-pro.png" width={1064} height={800} alt="macbook" />
+        <Image className="absolute top-0 w-[1064px]" src="/img/macbook-pro.png" width={500} height={500} alt="macbook" />
         <div className="w-[1240px] h-[1300px] rounded-xl flex justify-center" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
           <div className="absolute bottom-[100px] text-white">
             <Features />
