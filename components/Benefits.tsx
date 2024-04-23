@@ -11,11 +11,9 @@ export default function Benefits() {
     const [step, setStep] = useState<number>();
     return (
         <div className="flex justify-center items-center h-[900px]">
-            <div className="w-[1240px] flex justify-center">
+            <div className="lg:w-[1240px] flex justify-center">
                 <div className="flex justify-between w-11/12">
-                    <div>
-                        <Image src="/img/iphone.png" width={350} height={300} alt="phone" />
-                    </div>
+                    <Image src="/img/iphone.png" width={350} height={300} alt="phone" />
                     <div>
                         <h1 className="text-[28px] font-semibold">You can benefit from <span className="text-[#437C9D]">implementing Mediux</span></h1>
                         <h1 className=" text-[28px] mb-[33px] font-semibold">in your medical practice in many ways</h1>

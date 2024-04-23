@@ -2,16 +2,16 @@ import Link from "next/link"
 import Image from "next/image"
 export default function Footer() {
     return (
-        <footer className="flex flex-col justify-center items-center md:h-[300px] lg:h-[398px]" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
-            <div className="lg:w-[1240px] md:w-11/12 lg:h-[230px] flex justify-between">
-                <div className="w-3/4 ">
+        <footer className="flex flex-col justify-center items-center md:h-[300px] lg:h-[398px] py-[40px] md:py-0" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
+            <div className="lg:w-[1240px] w-11/12 lg:h-[230px] md:flex justify-between">
+                <div className="lg:w-full">
                     <Link href="/">
                         <Image src="/img/mediux-light-logo.svg" width={120} height={120} alt="logo" />
                     </Link>
-                    <p className="w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your practice forward.</p>
+                    <p className="md:w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your practice forward.</p>
                 </div>
-                <div className="grid grid-cols-2 text-[14px]">
-                    <div className="text-[#F9FAFB] text-end">
+                <div className="grid grid-cols-2 text-[14px] mt-[30px] md:mt-0">
+                    <div className="text-[#F9FAFB] md:text-end">
                         <h1 className="font-medium mb-[20px]">Useful links</h1>
                         <ul className="opacity-[0.8]">
                             {/* <li><Link href="">Company</Link></li>
@@ -20,7 +20,7 @@ export default function Footer() {
                             <li className="my-[20px]"><Link href="/terms-and-conditions">Terms and Conditions</Link></li>
                         </ul>
                     </div>
-                    <div className="text-[#F9FAFB] text-end">
+                    <div className="text-[#F9FAFB] md:text-end">
                         <h1 className="font-medium">Contact us</h1>
                         <ul className="opacity-[0.8]">
                             <li className="my-[20px]">+27 10 492 6989</li>
@@ -30,7 +30,7 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
-            <h1 className="text-[#D7DEE5] opacity-[0.8]">© 2023 Wisemind. All rights reserved.</h1>
+            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2023 Wisemind. All rights reserved.</h1>
         </footer >
     )
 }

@@ -11,7 +11,7 @@ export default function Features() {
     return (
         <div id="features" className="flex justify-center">
             <div className="flex justify-center">
-                <div className="w-[1064px] flex justify-between">
+                <div className="lg:w-[1064px] flex justify-between">
                     <div className="mt-[10px]">
                         <h1 className="text-[36px] font-semibold">MediUX</h1>
                         <h1 className="text-[36px] font-semibold">features</h1>

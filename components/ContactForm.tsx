@@ -58,8 +58,8 @@ export default function ContactForm() {
         <div>
             <div className="flex justify-center mt-[40px] mb-[80px]">
                 <div className="lg:w-[1240px] w-11/12 md:flex md:justify-between">
-                    <div className="mt-[50px]">
-                        <h1 className="text-[40px] text-[#19314E] font-semibold mb-[20px]">Get start</h1>
+                    <div className="md:mt-[50px] mb-[24px] md:mb-0">
+                        <h1 className="text-[40px] text-[#19314E] font-semibold mb-[20px]">Get started</h1>
                         <h1 className="text-[#437C9D] text-[18px] mb-[40px]">Let's digitize your practice</h1>
                         <ul className="text-[#8597AC] text-[14px]">
                             <li>+27 10 492 6989</li>
@@ -67,13 +67,13 @@ export default function ContactForm() {
                             <li className="md:w-11/12 lg:w-full">Pendoring Office Park 299, Blackheath 2195</li>
                         </ul>
                     </div>
-                    <div className="md:w-[494px] md:h-[524px] p-[54px] border shadow-xl rounded-xl">
-                        <form className="flex flex-col text-[14px]" method="POST" onSubmit={handleSubmit}>
-                            <input required value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500"></input>
-                            <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 my-[24px] focus:outline-blue-500"></input>
-                            <input required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500"></input>
-                            <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="outline-primary-blue border rounded-xl p-2 focus:outline-blue-500 h-[144px] my-[24px]"></textarea>
-                            <button type="submit" className="text-white mb-10 bg-[#437C9D] transition hover:bg-primary-blue h-[44px] rounded-full">{sent ? "Sent" : "Send message"}</button>
+                    <div>
+                        <form className="md:w-[494px] p-[24px] md:p-[54px] border shadow-xl rounded-xl flex flex-col" method="POST" onSubmit={handleSubmit}>
+                            <input required value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500" />
+                            <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 my-[24px] focus:outline-blue-500" />
+                            <input required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500" />
+                            <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="outline-primary-blue border rounded-xl p-2 focus:outline-blue-500 h-[144px] my-[24px]" />
+                            <button type="submit" className="text-white bg-[#437C9D] transition hover:bg-primary-blue h-[44px] rounded-full">{sent ? "Sent" : "Send message"}</button>
                         </form>
                     </div>
                 </div>
