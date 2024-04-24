@@ -16,7 +16,7 @@ export default function NavigationBar() {
                         </div>
 
                         <div className="flex">
-                            <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get start</li></Link>
+                            <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</li></Link>
                             <div onClick={() => { setIsOpen(!isOpen) }}>
                                 <BurgarMenu />
                             </div>

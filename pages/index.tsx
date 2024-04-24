@@ -14,7 +14,7 @@ const Home = ({ data, CMS_API_URL }: any) => {
       <Head>
         <title>Home</title>
       </Head>
-      {/* <Navbar /> */}
+      <Navbar />
       <section className="flex justify-center">
         <MainHeader />
       </section>
