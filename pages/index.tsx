@@ -1,12 +1,12 @@
 import Benefits from "components/Benefits"
 import Navbar from "../components/Navbar"
 import HowItWorks from "components/HowItWorks"
-import Footer from "components/Footer"
 import Features from "components/Features"
 import MainHeader from "components/MainHeader"
 import Image from "next/image"
 import Head from "next/head"
 import Link from "next/link"
+import Footer2 from "components/Footer2"
 
 const Home = ({ data, CMS_API_URL }: any) => {
   return (
@@ -38,7 +38,7 @@ const Home = ({ data, CMS_API_URL }: any) => {
           </div>
         </div>
       </section >
-      <Footer />
+      <Footer2 />
     </>
 
   )

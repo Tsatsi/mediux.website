@@ -14,10 +14,12 @@ export default function Footer() {
                     <div className="text-[#F9FAFB] md:text-end">
                         <h1 className="font-medium mb-[20px]">Useful links</h1>
                         <ul className="opacity-[0.8]">
-                            {/* <li><Link href="">Company</Link></li>
-                            <li className="my-[20px]"><Link href="">Career</Link></li> */}
-                            <li><Link href="/privacy-policy">Privacy Policy</Link></li>
-                            <li className="my-[20px]"><Link href="/terms-and-conditions">Terms and Conditions</Link></li>
+                            <li className="cursor-pointer"><Link href="/#features">Features</Link></li>
+                            <li className="my-[20px] cursor-pointer" ><Link href="/#how-it-works">How it works</Link></li>
+                            <li><Link href="/about-us">About us</Link></li>
+                            <li className="my-[20px]"><Link href="/contact-us">Contact us</Link></li>
+                            <li className="md:hidden"><Link href="/privacy-policy">Privacy Policy</Link></li>
+                            <li className="mt-[20px] md:hidden"><Link href="/terms-and-conditions">Terms and Conditions</Link></li>
                         </ul>
                     </div>
                     <div className="text-[#F9FAFB] md:text-end">
@@ -30,7 +32,16 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
-            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2023 Wisemind. All rights reserved.</h1>
+            <div className="md:flex justify-center hidden w-full">
+                <div className="md:w-11/12 lg:w-[1240px] flex justify-between">
+                    <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2023 Wisemind. All rights reserved.</h1>
+                    <div className="text-[#D7DEE5] opacity-[0.8]">
+                        <Link className="mr-10" href="/privacy-policy">Privacy Policy</Link>
+                        <Link href="/terms-and-conditions">Terms and Conditions</Link>
+                    </div>
+                </div>
+            </div>
+            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:hidden">© 2023 Wisemind. All rights reserved.</h1>
         </footer >
     )
 }
