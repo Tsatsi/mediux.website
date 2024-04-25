@@ -9,7 +9,7 @@ interface Props {
 
 export default function DisplayCard({ icon, title, description, className }: Props) {
     return (
-        <div className={twMerge("w-[222px] rounded-lg border p-[24px] bg-white", className)}>
+        <div className={twMerge("md:w-[222px] rounded-lg border p-[24px] bg-white", className)}>
             {icon}
             <h1 className="text-[#19314E] font-semibold my-[12px] ">{title}</h1>
             <p className="text-[#8597AC]">{description}</p>

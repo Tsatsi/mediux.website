@@ -10,7 +10,7 @@ import { useState } from "react";
 export default function Benefits() {
     const [step, setStep] = useState<number>();
     return (
-        <div className="flex justify-center items-center h-[900px]">
+        <div className="hidden md:flex justify-center items-center h-[900px]">
             <div className="lg:w-[1240px] flex justify-center">
                 <div className="flex justify-between w-11/12">
                     <Image src="/img/iphone.png" width={350} height={300} alt="phone" />
