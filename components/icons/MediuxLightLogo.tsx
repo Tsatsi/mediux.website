@@ -1,6 +1,6 @@
 export default function MediuxLightLogo() {
     return (
-        <svg width="93" height="24" viewBox="0 0 93 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink">
+        <svg width="100" height="30" viewBox="0 0 93 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink">
             <g >
                 <rect width="92.8421" height="24" fill="url(#pattern0_68_23099)" />
             </g>
