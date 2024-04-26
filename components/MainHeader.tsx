@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function dMainHeader() {
 
     return (
-        <div className="flex justify-center mb-16 md:mb-0">
+        <div className="flex justify-center mt-8 mb-16 md:mb-0 mb:mt-0">
             <header className="flex  w-11/12 lg:w-[1240px] md:h-[508px] md:items-center">
                 <div className="w-11/12 md:w-7/12">
                     <h1 className="text-[28px] md:text-[40px] text-[#19314E] font-semibold">Medical practice management software that drives <span className="text-[#437C9D]">efficient</span></h1>

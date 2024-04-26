@@ -1,12 +1,13 @@
 import Link from "next/link"
 import Image from "next/image"
+import MediuxLightLogo from "./icons/MediuxLightLogo"
 export default function Footer() {
     return (
         <footer className="flex flex-col justify-center items-center md:h-[300px] lg:h-[398px] py-[40px] md:py-0" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
             <div className="lg:w-[1240px] w-11/12 lg:h-[230px] md:flex justify-between">
                 <div className="lg:w-full">
                     <Link href="/">
-                        <Image src="/img/mediux-light-logo.svg" width={120} height={120} alt="logo" />
+                        <MediuxLightLogo />
                     </Link>
                     <p className="md:w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your practice forward.</p>
                 </div>

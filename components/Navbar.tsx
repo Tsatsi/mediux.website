@@ -3,6 +3,7 @@ import { Link as SmoothScroll } from "react-scroll"
 import Link from "next/link"
 import { useState } from "react"
 import BurgarMenu from "./icons/BurgarMenu"
+import MediuxDarkLogo from "./icons/MediuxDarkLogo"
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false)
@@ -11,10 +12,7 @@ export default function Navbar() {
             <div className="lg:hidden flex flex-col justify-center h-full">
                 <div className="flex justify-center items-center h-[80px]">
                     <div className="flex justify-between w-11/12">
-                        <div>
-                            <Link href="/"><Image src="/img/mediux-logo.png" className="h-[40px]" width={120} height={120} alt="logo" /></Link>
-                        </div>
-
+                        <Link href="/"><MediuxDarkLogo /></Link>
                         <div className="flex">
                             <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</li></Link>
                             <div onClick={() => { setIsOpen(!isOpen) }}>
