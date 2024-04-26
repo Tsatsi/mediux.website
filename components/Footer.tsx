@@ -42,7 +42,7 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
-            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:hidden">© 2023 Wisemind. All rights reserved.</h1>
+            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:hidden">© 2024 Wisemind. All rights reserved.</h1>
         </footer >
     )
 }

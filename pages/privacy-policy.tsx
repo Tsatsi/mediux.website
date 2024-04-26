@@ -58,7 +58,7 @@ export default function PrivacyPolicy() {
                                 </div>
                                 <div className="lg:ml-4 lg:w-[890px] flex col-sa justify-center bg-white rounded-xl lg:shadow-lg text-[#475467]">
                                     <div className="lg:w-10/12 text-[14px]">
-                                        <h1 className="my-[48px]"><span className="font-bold text-black">Last update:</span><span> 01 March 2023</span></h1>
+                                        <h1 className="my-[48px]"><span className="font-bold text-black">Last update:</span><span> 01 March 2024</span></h1>
                                         <div>
                                             <h1 className="mb-[24px]" id="/01 Introduction" ><span className="mr-2 font-bold lg:text-[28px] text-[#437C9D]">/01</span><span className="text-[#0D2344] font-bold lg:text-[28px]">Introduction</span></h1>
                                             <p>
