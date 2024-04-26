@@ -53,7 +53,11 @@ const Home = () => {
       </section>
       <Benefits />
       <div className="flex justify-center md:hidden">
-        <div className="w-11/12">
+        <div className="w-11/12 my-[40px]">
+          <div className="text-center mb-8">
+            <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">You can benefit from <span className="text-[#437C9D]">implementing MediUX</span></h1>
+            <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">in your medical practice in many ways</h1>
+          </div>
           {
             benefits.map((benefit: any, index: number) => {
               return (
