@@ -12,7 +12,7 @@ export default function Matter() {
     return (
         <div className="flex justify-center mt-14 md:my-[80px]">
             <div className="lg:w-[1240px] md:h-[800px] lg:h-[604px] flex flex-col justify-center bg-[#EBEEF2] items-center rounded-xl py-[40px] md:py-0">
-                <h1 className="text-[28px] text-center mb-[90px]">Why Medical <span className="text-[#437C9D]">User Experience</span> Matters to us</h1>
+                <h1 className="text-[28px] text-center mb-[20px] md:mb-[90px]">Why Medical <span className="text-[#437C9D]">User Experience</span> Matters to us</h1>
                 <div className="w-11/12 lg:w-full md:px-4 lg:px-0 md:grid md:grid-cols-2 md:gap-[24px] lg:flex lg:gap-x-[24px] justify-center">
                     {data.map((data: Data) => {
                         return (
