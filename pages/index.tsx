@@ -11,16 +11,16 @@ import Accordion from "components/Accordion"
 import benefits from "data/benefits.json"
 import features from "data/features.json"
 
-const Home = ({ data, CMS_API_URL }: any) => {
+const Home = () => {
   return (
     <>
       <Head>
         <title>Home</title>
       </Head>
       <Navbar />
-      {/* <section className="flex justify-center">
+      <section className="flex justify-center">
         <MainHeader />
-      </section> */}
+      </section>
       <section className="hidden md:flex flex-col items-center justify-end relative h-[1400px]">
         <Image className="absolute top-0 w-[1064px] hidden lg:block" src="/img/macbook-pro.png" width={500} height={500} alt="macbook" />
         <Image className="absolute top-0 w-[800px] hidden md:block lg:hidden" src="/img/ipad.png" width={500} height={500} alt="macbook" />
@@ -69,7 +69,7 @@ const Home = ({ data, CMS_API_URL }: any) => {
           <div className="flex flex-col items-center text-center">
             <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
             <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
-            <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center mt-[44px]">Get in touch</h1></Link>
+            <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center mt-[44px]">Get started</h1></Link>
           </div>
         </div>
       </section >
@@ -77,30 +77,6 @@ const Home = ({ data, CMS_API_URL }: any) => {
     </>
 
   )
-}
-
-
-export async function getServerSideProps() {
-  try {
-    const response = await fetch(`${process.env.CMS_API_URL}/api/blog-posts?populate=*`, {
-      method: 'GET'
-    })
-    const jsonResponse = await response.json()
-    return {
-      props: {
-        data: jsonResponse.data,
-        CMS_API_URL: process.env.CMS_API_URL
-      }
-    }
-  }
-  catch (error) {
-    return {
-      props: {
-        data: null
-      }
-    }
-  }
-
 }
 
 export default Home;
