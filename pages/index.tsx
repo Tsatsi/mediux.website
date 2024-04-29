@@ -33,7 +33,7 @@ const Home = () => {
       <section className="md:hidden flex flex-col items-center relative h-[1580px]">
         <div className="w-full h-[1400px] absolute bottom-0" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
         </div>
-        <div className="w-11/12 flex flex-col items-center z-10 text-white">
+        <div className="w-11/12 flex flex-col items-center z-10 text-white" id="features-2">
           <Image src="/img/iphone.png" className="w-[250px]" width={120} height={120} alt="logo" />
           <h1 className="text-[24px] font-semibold mt-12">MediUX features</h1>
           <p className="text-center w-[296px] my-4">Are you keeping track of your medical practice successfully? </p>

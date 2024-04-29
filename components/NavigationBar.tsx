@@ -26,7 +26,7 @@ export default function NavigationBar() {
             {isOpen && <div className="absolute right-0 top-8 mt-12 lg:hidden flex justify-end w-11/12">
                 <div className="w-full px-[24px] mr-4 bg-[#F9FAFB] rounded absolute">
                     <ul className="">
-                        <li className="mt-[28px] mb-[24px]"><Link href="/#features">Features</Link></li>
+                        <li className="mt-[28px] mb-[24px]"><Link href="/#features-2">Features</Link></li>
                         <li className=""><Link href="/#how-it-works">How it works</Link></li>
                         <li className="my-[24px]"><Link href="/about-us">About Us</Link></li>
                         <li className="mb-[24px]"><Link href="/contact-us">Contact us</Link></li>
