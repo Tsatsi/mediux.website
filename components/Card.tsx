@@ -25,7 +25,7 @@ const DisplayIcon = ({ icon }: { icon: string }) => {
 
 export default function Card({ title, text, icon }: Props) {
     return (
-        <div className="flex items-center md:block lg:w-[309px] md:h-[288px] py-[12px] px-[20px] md:p-[24px] bg-white rounded-lg mt-4 md:mt-0">
+        <div className="flex items-center md:block lg:w-[309px]  py-[12px] px-[20px] md:p-[24px] bg-white rounded-lg mt-4 md:mt-0">
             <div className="mr-[19px] md:mr-0">
                 <DisplayIcon icon={icon} />
             </div>

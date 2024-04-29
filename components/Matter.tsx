@@ -19,11 +19,11 @@ export default function Matter() {
                             <Card key={data.title} title={data.title} text={data.text} icon={data.icon} />
                         )
                     })}
-                    <div className="w-full flex justify-center mt-10 md:hidden">
-                        <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] bg-[#437C9D] text-white hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
-                    </div>
                 </div>
 
+                <div className="w-full flex justify-center mt-14">
+                    <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] bg-[#437C9D] text-white hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
+                </div>
             </div>
         </div>
     )
