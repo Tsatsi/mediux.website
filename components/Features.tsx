@@ -17,7 +17,7 @@ export default function Features() {
                         <h1 className="text-[36px] font-semibold">features</h1>
                         <br className="" />
                         <p className="w-[277px] my-[30px]">Are you keeping track of your medical practice successfully? </p>
-                        <Link href="/" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
+                        <Link href="/contact-us" ><h1 className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] hover:border-none rounded-full text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
                     </div>
                     <div>
                         {
