@@ -71,8 +71,8 @@ const Home = () => {
       <section className="h-[398px] flex justify-center items-center">
         <div className="w-11/12 lg:w-[1240px] flex justify-center">
           <div className="flex flex-col items-center text-center">
-            <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
-            <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
+            <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
+            <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
             <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center mt-[44px]">Get started</h1></Link>
           </div>
         </div>

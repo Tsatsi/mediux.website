@@ -34,7 +34,7 @@ export default function Footer2() {
                     </div>
                 </div>
             </div>
-            <div className="md:flex justify-center hidden w-full">
+            <div className="md:flex justify-center hidden w-full text-[14px]">
                 <div className="md:w-11/12 lg:w-[1240px] flex justify-between">
                     <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2023 Wisemind. All rights reserved.</h1>
                     <div className="text-[#D7DEE5] opacity-[0.8]">
