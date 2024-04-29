@@ -4,36 +4,36 @@ import Link from "next/link"
 import { useState } from "react"
 import BurgarMenu from "./icons/BurgarMenu"
 import MediuxDarkLogo from "./icons/MediuxDarkLogo"
+import { X } from "lucide-react"
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false)
     return (
-        <nav className="">
-            <div className="lg:hidden flex flex-col justify-center h-full">
+        <nav className="sticky top-0 z-20 bg-white">
+            <div className="lg:hidden flex flex-col justify-center">
                 <div className="flex justify-center items-center h-[80px]">
                     <div className="flex justify-between w-11/12">
                         <Link href="/"><MediuxDarkLogo /></Link>
                         <div className="flex">
                             <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</li></Link>
                             <div onClick={() => { setIsOpen(!isOpen) }}>
-                                <BurgarMenu />
+                                {!isOpen ? <BurgarMenu /> : <div className="w-[44px] h-[44px] rounded-full border flex justify-center items-center"><X /></div>}
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            {isOpen && <div className="absolute right-0 top-0 mt-12 lg:hidden flex justify-end w-11/12">
-                <div className="bg-green-500 w-full h-96 mr-4 rounded absolute" style={{ backgroundColor: "#0B0A33" }}>
-                    <ul className="font-bold text-white">
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/#features">Features</Link></li>
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/blog">Insights</Link></li>
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
-                        <li className="pl-2 mt-2 hover:text-gray-500"><Link href="/contact-us">Contact us</Link></li>
-                        <li className="pl-2 mt-2 mb-2 hover:text-gray-500"><Link href="about-us">Sign in</Link></li>
-                    </ul>
-                </div>
-            </div>}
+            {isOpen &&
+                <div className="absolute right-0 top-8 mt-12 lg:hidden flex justify-end w-11/12">
+                    <div className="w-full mr-4 rounded-lg absolute px-[24px] bg-[#F9FAFB] border">
+                        <ul className="">
+                            <li className="mt-[28px]"><Link href="/#features">Features</Link></li>
+                            <li className="my-[24px]"><Link href="/#how-it-works">How it works</Link></li>
+                            <li className=""><Link href="/about-us">About Us</Link></li>
+                            <li className="my-[24px]"><Link href="/contact-us">Contact us</Link></li>
+                        </ul>
+                    </div>
+                </div>}
             <div className="hidden lg:flex justify-center lg:h-[90px] items-center">
                 <div className="lg:w-[1240px]">
                     <div className="flex justify-between items-center">
