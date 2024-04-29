@@ -13,7 +13,7 @@ export default function Header() {
                     </p>
                     <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
                 </div>
-                <Image src="/img/health-worker.png" className="hidden lg:block" width={400} height={500} alt="header-image" />
+                <Image src="/img/doctor-1.png" className="hidden lg:block" width={400} height={500} alt="header-image" />
             </div>
         </header >
     )
