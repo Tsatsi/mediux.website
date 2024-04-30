@@ -1,12 +1,25 @@
 import Image from "next/image"
 import Link from "next/link"
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import BurgarMenu from "./icons/BurgarMenu"
 import MediuxDarkLogo from "./icons/MediuxDarkLogo"
 import { X } from "lucide-react"
 
 export default function NavigationBar() {
+    const menuRef = useRef<HTMLInputElement>(null);
     const [isOpen, setIsOpen] = useState(false)
+    useEffect(() => {
+        function handleClickOutside(event: any) {
+            if (!menuRef.current?.contains(event.target)) {
+                setIsOpen(false);
+            }
+        }
+        document.addEventListener("mousedown", handleClickOutside);
+        return () => {
+            document.removeEventListener("mousedown", handleClickOutside);
+        };
+    }, []);
+
     return (
         <nav className="sticky top-0 z-20 bg-white">
             <div className="lg:hidden flex flex-col justify-center h-full">
@@ -24,7 +37,7 @@ export default function NavigationBar() {
                 </div>
             </div>
             {isOpen && <div className="absolute right-0 top-8 mt-12 lg:hidden flex justify-end w-11/12">
-                <div className="w-full px-[24px] mr-4 bg-[#F9FAFB] rounded absolute">
+                <div ref={menuRef} className="w-full px-[24px] mr-4 bg-[#F9FAFB] rounded absolute">
                     <ul className="">
                         <li className="mt-[28px] mb-[24px]"><Link href="/#features-2">Features</Link></li>
                         <li className=""><Link href="/#how-it-works">How it works</Link></li>

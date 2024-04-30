@@ -1,13 +1,26 @@
 import Image from "next/image"
 import { Link as SmoothScroll } from "react-scroll"
 import Link from "next/link"
-import { useState } from "react"
+import { useState, useEffect, useRef } from "react"
 import BurgarMenu from "./icons/BurgarMenu"
 import MediuxDarkLogo from "./icons/MediuxDarkLogo"
 import { X } from "lucide-react"
 
 export default function Navbar() {
+    const menuRef = useRef<HTMLInputElement>(null);
     const [isOpen, setIsOpen] = useState(false)
+    useEffect(() => {
+        function handleClickOutside(event: any) {
+            if (!menuRef.current?.contains(event.target)) {
+                setIsOpen(false);
+            }
+        }
+        document.addEventListener("mousedown", handleClickOutside);
+        return () => {
+            document.removeEventListener("mousedown", handleClickOutside);
+        };
+    }, []);
+
     return (
         <nav className="sticky top-0 z-20 bg-white">
             <div className="lg:hidden flex flex-col justify-center">
@@ -24,10 +37,10 @@ export default function Navbar() {
                 </div>
             </div>
             {isOpen &&
-                <div className="absolute right-0 top-8 mt-12 lg:hidden flex justify-end w-11/12">
+                <div ref={menuRef} className="absolute right-0 top-8 mt-12 lg:hidden flex justify-end w-11/12">
                     <div className="w-full mr-4 rounded-lg absolute px-[24px] bg-[#F9FAFB] border">
                         <ul className="">
-                            <li className="mr-10 mt-[28px]"><SmoothScroll to="features-2" spy={true} smooth={true} offset={300} duration={500}>Features</SmoothScroll></li>
+                            <li className="mr-10 mt-[28px]"><SmoothScroll to="features" spy={true} smooth={true} offset={300} duration={500}>Features</SmoothScroll></li>
                             <li className="mr-10 my-[24px]"><SmoothScroll to="how-it-works" spy={true} smooth={true} offset={0} duration={500}>How it works</SmoothScroll></li>
                             <li className=""><Link href="/about-us">About Us</Link></li>
                             <li className="my-[24px]"><Link href="/contact-us">Contact us</Link></li>

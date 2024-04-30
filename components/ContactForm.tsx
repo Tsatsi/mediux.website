@@ -69,11 +69,11 @@ export default function ContactForm() {
                     </div>
                     <div>
                         <form className="md:w-[494px] p-[24px] md:p-[54px] border shadow-xl rounded-xl flex flex-col" method="POST" onSubmit={handleSubmit}>
-                            <input required value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500" />
-                            <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full pl-2 my-[24px] focus:outline-blue-500" />
-                            <input required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full pl-2 focus:outline-blue-500" />
-                            <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="text-[14px] outline-primary-blue border rounded-xl p-2 focus:outline-blue-500 h-[144px] my-[24px]" />
-                            <button type="submit" className="text-white bg-[#437C9D] transition hover:bg-primary-blue h-[44px] rounded-full">{sent ? "Sent" : "Send message"}</button>
+                            <input required value={name} placeholder="First name" onChange={(e) => setName(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full px-[24px] focus:outline-blue-500" />
+                            <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full px-[24px] my-[24px] focus:outline-blue-500" />
+                            <input required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full px-[24px] focus:outline-blue-500" />
+                            <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="text-[14px] outline-primary-blue border rounded-xl px-[24px] pt-2 focus:outline-blue-500 h-[144px] my-[24px]" />
+                            <button type="submit" className="text-white bg-[#437C9D] transition hover:scale-105 h-[44px] rounded-full">{sent ? "Sent" : "Submit"}</button>
                         </form>
                     </div>
                 </div>

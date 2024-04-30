@@ -11,7 +11,7 @@ export default function dMainHeader() {
                     <h1 className="text-[28px] md:text-[40px] text-[#437C9D] font-semibold"> and profitable practices</h1>
                     <h1 className="text-[#8597AC] my-[39px]">Manage your practice efficiently with software designed to improve the experience of medical professionals</h1>
                     <div>
-                        <Link href="/contact-us" ><h1 className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
+                        <h1 className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center"> <Link href="/contact-us" >Get started</Link></h1>
                     </div>
                 </div>
                 <Image src="/img/main-header-image.png" className="w-[400px] h-[400px] hidden md:block" width={500} height={500} alt="doctor" />

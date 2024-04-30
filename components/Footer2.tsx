@@ -16,7 +16,7 @@ export default function Footer2() {
                     <div className="text-[#F9FAFB] md:text-end">
                         <h1 className="font-medium mb-[20px]">Useful links</h1>
                         <ul className="opacity-[0.8]">
-                            <li className="cursor-pointer"><SmoothScroll to="features" spy={true} smooth={true} offset={-70} duration={500}>Features</SmoothScroll></li>
+                            <li className="cursor-pointer"><SmoothScroll to="features" spy={true} smooth={true} offset={0} duration={500}>Features</SmoothScroll></li>
                             <li className="my-[20px] cursor-pointer" ><SmoothScroll to="how-it-works" spy={true} smooth={true} offset={0} duration={500}>How it works</SmoothScroll></li>
                             <li><Link href="/about-us">About us</Link></li>
                             <li className="my-[20px]"><Link href="/contact-us">Contact us</Link></li>
