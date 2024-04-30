@@ -48,7 +48,7 @@ export default function TermsAndConditions() {
                 <NavigationBar />
                 <div className="flex flex-col w-full items-center">
                     <div className="w-full flex justify-center">
-                        <div className="w-[1240px] flex justify-center lg:mb-[235px]">
+                        <div className="w-11/12 lg:w-[1240px] flex justify-center lg:mb-[235px]">
                             <div className="w-full lg:flex">
                                 <div className="hidden lg:block lg:w-[319px]">
                                     <div className="sticky top-0 mt-[55px] overflow-y-scroll">
