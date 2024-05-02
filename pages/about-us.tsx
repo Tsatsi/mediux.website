@@ -7,6 +7,8 @@ import Header from "components/Header"
 import RequestButton from "components/RequestButton"
 import Head from "next/head"
 import NavigationBar from "components/NavigationBar"
+import Modal from "components/Modal"
+import ModalContactForm from "components/ModalContactForm"
 
 export default function AboutUs() {
     return (
@@ -17,6 +19,9 @@ export default function AboutUs() {
             <NavigationBar />
             <Header />
             <Matter />
+            <Modal>
+                <ModalContactForm />
+            </Modal>
             <Footer />
         </div>
     )

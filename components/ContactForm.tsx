@@ -73,8 +73,7 @@ export default function ContactForm() {
                             <input required type="email" value={email} placeholder="Email Address" onChange={(e) => setEmail(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full px-[24px] my-[24px] focus:outline-blue-500" />
                             <input required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full px-[24px] focus:outline-blue-500" />
                             <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="text-[14px] outline-primary-blue border rounded-xl px-[24px] pt-2 focus:outline-blue-500 h-[144px] my-[24px]" />
-                            <button type="submit" className="text-white bg-[#437C9D] transition hover:scale-105 h-[44px] rounded-full">{sent ? "Sent" : "Submit"}</button>
-                        </form>
+                            <button type="submit" className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white h-[44px] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center w-full">{sent ? "Sent" : "Submit"}</button>                        </form>
                     </div>
                 </div>
             </div>

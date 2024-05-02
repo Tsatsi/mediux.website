@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import GetStartedButton from "./GetStartedButton"
 
 export default function Header() {
     return (
@@ -11,7 +12,7 @@ export default function Header() {
                         We believe medical professionals and their patients deserve tools that
                         offer a better experience and are on a mission to build this tools.
                     </p>
-                    <h1 className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center"> <Link href="/contact-us" >Get started</Link></h1>
+                    <GetStartedButton />
                 </div>
                 <Image src="/img/doctor-1.png" className="hidden lg:block" width={400} height={500} alt="header-image" />
             </div>

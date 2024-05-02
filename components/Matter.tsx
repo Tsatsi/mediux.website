@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Card from "./Card"
 import data from 'data/matter.json'
+import GetStartedButton from "./GetStartedButton";
 
 interface Data {
     title: string;
@@ -22,7 +23,7 @@ export default function Matter() {
                 </div>
 
                 <div className="w-full flex justify-center mt-14">
-                    <Link href="/contact-us" ><h1 className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] bg-[#437C9D] text-white hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</h1></Link>
+                    <GetStartedButton />
                 </div>
             </div>
         </div>
