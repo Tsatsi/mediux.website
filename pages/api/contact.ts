@@ -6,6 +6,7 @@ export default function Contact(req: any, res: any) {
     const body = JSON.parse(req.body)
     const message = `
     Name: ${body.name}\r\n
+    Email: ${body.email}\r\n
     Phone number: ${body.phoneNumber}\r\n
     Message: ${body.message}
     `

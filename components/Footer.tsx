@@ -27,7 +27,7 @@ export default function Footer() {
                         <h1 className="font-medium">Contact us</h1>
                         <ul className="opacity-[0.8]">
                             <li className="my-[20px]">+27 10 492 6989</li>
-                            <li>hello@wisemind.co.za</li>
+                            <li>hello@mediux.co.za</li>
                             <li className="mt-[20px]">Pendoring Office Park 299, Blackheath 2195</li>
                         </ul>
                     </div>
@@ -35,14 +35,14 @@ export default function Footer() {
             </div>
             <div className="md:flex justify-center hidden w-full text-[14px]">
                 <div className="md:w-11/12 lg:w-[1240px] flex justify-between">
-                    <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2023 Wisemind. All rights reserved.</h1>
+                    <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2024 MediUX PTY Ltd. All rights reserved.</h1>
                     <div className="text-[#D7DEE5] opacity-[0.8]">
                         <Link className="mr-10" href="/privacy-policy">Privacy Policy</Link>
                         <Link href="/terms-and-conditions">Terms and Conditions</Link>
                     </div>
                 </div>
             </div>
-            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:hidden">© 2024 Wisemind. All rights reserved.</h1>
+            <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:hidden">© 2024 MediUX PTY Ltd. All rights reserved.</h1>
         </footer >
     )
 }
