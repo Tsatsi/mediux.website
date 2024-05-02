@@ -1,11 +1,13 @@
 import { useState } from "react";
+import { RefreshCcw } from 'lucide-react';
 
 export default function ContactForm() {
-    const [name, setName] = useState("")
-    const [phoneNumber, setPhoneNumber] = useState("")
-    const [message, setMessage] = useState("")
-    const [sent, setSent] = useState(false)
-    const [email, setEmail] = useState("")
+    const [name, setName] = useState("");
+    const [phoneNumber, setPhoneNumber] = useState("");
+    const [message, setMessage] = useState("");
+    const [sent, setSent] = useState(false);
+    const [email, setEmail] = useState("");
+    const [loader, setLoader] = useState(false);
 
     function handleSubmit(e: any) {
         e.preventDefault();
@@ -15,11 +17,13 @@ export default function ContactForm() {
             phoneNumber: phoneNumber,
             message: message
         }
+        setLoader(true)
         fetch('/api/contact', {
             method: "POST",
             body: JSON.stringify(data)
         }).then((res) => {
             if (res.status === 200) {
+                setLoader(false)
                 setSent(true);
                 setName("");
                 setEmail("");
@@ -55,7 +59,7 @@ export default function ContactForm() {
                             <label htmlFor="phoneNumber" className="text-[14px]">Phone number</label>
                             <input id="phoneNumber" required value={phoneNumber} placeholder="Phone number" onChange={(e) => setPhoneNumber(e.target.value)} className="text-[14px] outline-primary-blue h-[44px] border rounded-full px-[24px] focus:outline-blue-500 mb-[24px]" />
                             <textarea required value={message} placeholder="Message" onChange={(e) => setMessage(e.target.value)} className="text-[14px] outline-primary-blue border rounded-xl px-[24px] pt-2 focus:outline-blue-500 h-[144px] my-[24px]" />
-                            <button disabled={sent} type="submit" className={` text-white hover:text-white h-[44px] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center w-full ${sent ? "opacity-50 bg-[#19314E]" : "bg-[#437C9D] opacity-100"}`}>{sent ? "Submitted :) Thank you!" : "Submit"}</button>
+                            <button disabled={sent} type="submit" className={` text-white hover:text-white h-[44px] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center w-full ${sent ? "opacity-50 bg-[#19314E]" : "bg-[#437C9D] opacity-100"}`}>{!sent && !loader ? "Submit" : sent && !loader ? "Submitted :) Thank you!" : <RefreshCcw className="mr-2 h-4 w-4 animate-spin" />}</button>
                         </form>
                     </div>
                 </div>
