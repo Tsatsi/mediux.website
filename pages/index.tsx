@@ -21,6 +21,8 @@ const Home = () => {
       <section className="flex justify-center">
         <MainHeader />
       </section>
+      <div id="features">
+      </div>
       <section className="hidden md:flex flex-col items-center justify-end relative h-[1400px]">
         <Image className="absolute top-0 w-[1064px] hidden lg:block" src="/img/macbook-pro.png" width={500} height={500} alt="macbook" />
         <Image className="absolute top-0 w-[800px] hidden md:block lg:hidden" src="/img/ipad.png" width={500} height={500} alt="macbook" />
@@ -30,7 +32,7 @@ const Home = () => {
           </div>
         </div>
       </section >
-      <section id="features" className="md:hidden flex flex-col items-center relative h-[1580px]">
+      <section className="md:hidden flex flex-col items-center relative h-[1580px]">
         <div className="w-full h-[1400px] absolute bottom-0" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
         </div>
         <div className="w-11/12 flex flex-col items-center z-10 text-white">

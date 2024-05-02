@@ -9,7 +9,7 @@ interface Data {
 
 export default function Features() {
     return (
-        <div id="features" className="flex justify-center">
+        <div className="flex justify-center">
             <div className="flex justify-center">
                 <div className="lg:w-[1064px] flex justify-between">
                     <div className="mt-[10px]">

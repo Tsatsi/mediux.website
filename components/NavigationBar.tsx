@@ -50,12 +50,13 @@ export default function NavigationBar() {
                 <div className="lg:w-[1240px]">
                     <div className="flex justify-between items-center">
                         <div>
-                            <Link href="/"><Image src="/img/mediux-logo.png" width={120} height={120} alt="logo" /></Link>
+                            <Link href="/"><Image src="/img/logo-1.png" width={120} height={120} alt="logo" /></Link>
                         </div>
                         <ul className="flex items-center text-[14px]">
                             <li className="mr-10 hover:text-gray-500"><Link href="/#features">Features</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/#how-it-works">How it works</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
+                            <li className="mr-10 hover:text-gray-500"><Link href="/contact-us">Contact Us</Link></li>
                             <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</li></Link>
                         </ul>
                     </div>
