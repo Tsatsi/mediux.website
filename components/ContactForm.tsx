@@ -27,6 +27,9 @@ export default function ContactForm() {
                 setMessage("");
 
             }
+            else {
+                alert("Something went wrong, please try again")
+            }
         })
     }
 
@@ -39,7 +42,7 @@ export default function ContactForm() {
                         <h1 className="text-[#437C9D] text-[18px] mb-[40px]">Let's digitize your practice</h1>
                         <ul className="text-[#8597AC] text-[14px]">
                             <li>+27 10 492 6989</li>
-                            <li className="my-[20px]">hello@mediux.co.za</li>
+                            <li className="my-[20px]">hello@wisemind.co.za</li>
                             <li className="md:w-11/12 lg:w-full">Pendoring Office Park 299, Blackheath 2195</li>
                         </ul>
                     </div>

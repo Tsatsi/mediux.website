@@ -27,7 +27,7 @@ export default function Footer() {
                         <h1 className="font-medium">Contact us</h1>
                         <ul className="opacity-[0.8]">
                             <li className="my-[20px]">+27 10 492 6989</li>
-                            <li>hello@mediux.co.za</li>
+                            <li>hello@wisemind.co.za</li>
                             <li className="mt-[20px]">Pendoring Office Park 299, Blackheath 2195</li>
                         </ul>
                     </div>
