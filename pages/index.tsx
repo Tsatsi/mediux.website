@@ -12,7 +12,7 @@ import benefits from "data/benefits.json"
 import features from "data/features.json"
 import Modal from "components/Modal"
 import GetStartedButton from "components/GetStartedButton"
-import ModalContactForm from "components/ModalContactForm"
+import ModalForm from "components/ModalForm"
 
 const Home = () => {
   return (
@@ -72,7 +72,7 @@ const Home = () => {
         </div>
       </div>
       <Modal>
-        <ModalContactForm />
+        <ModalForm />
       </Modal>
       <HowItWorks />
       <section className="h-[398px] flex justify-center items-center">
@@ -80,7 +80,7 @@ const Home = () => {
           <div className="flex flex-col items-center text-center">
             <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
             <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold mb-[44px]"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
-            <GetStartedButton />
+            <GetStartedButton className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white" />
           </div>
         </div>
       </section >

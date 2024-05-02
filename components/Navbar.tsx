@@ -5,6 +5,7 @@ import { useState, useEffect, useRef } from "react"
 import BurgarMenu from "./icons/BurgarMenu"
 import MediuxDarkLogo from "./icons/MediuxDarkLogo"
 import { X } from "lucide-react"
+import GetStartedButton from "./GetStartedButton"
 
 export default function Navbar() {
     const menuRef = useRef<HTMLInputElement>(null);
@@ -28,7 +29,7 @@ export default function Navbar() {
                     <div className="flex justify-between w-11/12">
                         <Link href="/"><MediuxDarkLogo /></Link>
                         <div className="flex">
-                            <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</li></Link>
+                            <GetStartedButton className="hover:bg-[#437C9D] hover:text-white border-[#19314E] hover:border-none rounded-full border" />
                             <div onClick={() => { setIsOpen(!isOpen) }}>
                                 {!isOpen ? <BurgarMenu /> : <div className="w-[44px] h-[44px] rounded-full border flex justify-center items-center"><X /></div>}
                             </div>
@@ -58,7 +59,7 @@ export default function Navbar() {
                             <li className="mr-10 hover:text-gray-500 hover:cursor-pointer"><SmoothScroll to="how-it-works" spy={true} smooth={true} offset={0} duration={500}>How it works</SmoothScroll></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/about-us">About Us</Link></li>
                             <li className="mr-10 hover:text-gray-500"><Link href="/contact-us">Contact Us</Link></li>
-                            <Link href="/contact-us" ><li className="hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] border-[#19314E] hover:border-none rounded-full border text-[14px] mr-[13px] flex items-center justify-center">Get started</li></Link>
+                            <li ><GetStartedButton className="hover:bg-[#437C9D] hover:text-white border-[#19314E] hover:border-none rounded-full border" /></li>
                         </ul>
                     </div>
                 </div>

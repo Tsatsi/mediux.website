@@ -12,7 +12,7 @@ export default function Header() {
                         We believe medical professionals and their patients deserve tools that
                         offer a better experience and are on a mission to build this tools.
                     </p>
-                    <GetStartedButton />
+                    <GetStartedButton className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white" />
                 </div>
                 <Image src="/img/doctor-1.png" className="hidden lg:block" width={400} height={500} alt="header-image" />
             </div>

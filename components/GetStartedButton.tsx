@@ -1,4 +1,6 @@
-export default function GetStartedButton() {
+import { twMerge } from "tailwind-merge";
+
+export default function GetStartedButton({ className }: { className?: any }) {
     function openModal() {
         const dialog = document.getElementById("dialog");
         dialog?.classList.remove("hidden");
@@ -8,6 +10,6 @@ export default function GetStartedButton() {
         }, 200)
     }
     return (
-        <button type="button" onClick={openModal} className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white w-[128px] h-[44px] rounded-full text-[14px] mr-[13px] flex items-center justify-center"> Get started</button>
+        <button type="button" onClick={openModal} className={twMerge(" w-[128px] h-[44px] rounded-full text-[14px] mr-[13px] flex items-center justify-center", className)}> Get started</button>
     )
 }

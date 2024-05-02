@@ -18,7 +18,7 @@ export default function Features() {
                         <h1 className="text-[36px] font-semibold">features</h1>
                         <br className="" />
                         <p className="w-[277px] my-[30px]">Are you keeping track of your medical practice successfully? </p>
-                        <GetStartedButton />
+                        <GetStartedButton className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white" />
                     </div>
                     <div>
                         {
