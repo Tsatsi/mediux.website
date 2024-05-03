@@ -10,7 +10,7 @@ export default function Header() {
                     <h1 className="text-[40px] font-semibold text-[#19314E]">Why we exist</h1>
                     <p className="text-[#8597AC] my-[30px]">
                         We believe medical professionals and their patients deserve tools that
-                        offer a better experience and are on a mission to build this tools.
+                        offer a better experience and we are on a mission to build these tools.
                     </p>
                     <GetStartedButton className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white" />
                 </div>
