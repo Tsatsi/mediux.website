@@ -6,6 +6,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@hubspot/api-client": "^11.1.0",
     "@sendgrid/mail": "^7.7.0",
     "iron-session": "latest",
     "lucide-react": "^0.374.0",
