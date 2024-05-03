@@ -13,7 +13,6 @@ import features from "data/features.json"
 import Modal from "components/Modal"
 import GetStartedButton from "components/GetStartedButton"
 import ModalForm from "components/ModalForm"
-import SuccessMessage from "components/SuccessMessage"
 
 const Home = () => {
   return (
