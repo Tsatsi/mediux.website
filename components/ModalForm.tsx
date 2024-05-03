@@ -9,7 +9,7 @@ export default function ModalForm() {
     const [jobTitle, setJobTitle] = useState<string>("");
     const [email, setEmail] = useState<string>("");
     const [phoneNumber, setPhoneNumber] = useState<string>("");
-    const [sent, setSent] = useState<boolean>(true);
+    const [sent, setSent] = useState<boolean>(false);
     const [loader, setLoader] = useState<boolean>(false);
 
     function closeModal() {
