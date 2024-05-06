@@ -1,7 +1,9 @@
 'use client'
+import Modal from "components/Modal";
 import Footer from "../components/Footer";
 import NavigationBar from "components/NavigationBar";
 import { useState } from "react";
+import ModalForm from "components/ModalForm";
 
 const termsAndConditions = [
     "/01 General Terms",
@@ -499,6 +501,9 @@ export default function TermsAndConditions() {
                             </div>
                         </div>
                     </div>
+                    <Modal>
+                        <ModalForm />
+                    </Modal>
                     <div className="w-full">
                         <Footer />
                     </div>

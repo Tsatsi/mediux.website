@@ -1,6 +1,8 @@
 
 import NavigationBar from "components/NavigationBar";
 import Footer from "../components/Footer";
+import Modal from "components/Modal";
+import ModalForm from "components/ModalForm";
 
 const policyTitles = [
     "/01 Introduction",
@@ -614,6 +616,9 @@ export default function PrivacyPolicy() {
                             </div>
                         </div>
                     </div>
+                    <Modal>
+                        <ModalForm />
+                    </Modal>
                     <div className="w-full">
                         <Footer />
                     </div>
