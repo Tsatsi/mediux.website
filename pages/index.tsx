@@ -18,7 +18,7 @@ const Home = () => {
   return (
     <>
       <Head>
-        <title>Home</title>
+        <title>Mediux</title>
       </Head>
       <Navbar />
       <section className="flex justify-center">
