@@ -10,7 +10,7 @@ export default function Footer2() {
                     <Link href="/">
                         <MediuxLightLogo />
                     </Link>
-                    <p className="md:w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your practice forward.</p>
+                    <p className="md:w-[256px] text-[#F9FAFB] mt-[40px] text-[18px]">Practice management software that drives your clinic or practice forward.</p>
                 </div>
                 <div className="grid grid-cols-2 text-[14px] mt-[30px] md:mt-0">
                     <div className="text-[#F9FAFB] md:text-end">

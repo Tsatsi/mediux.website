@@ -43,7 +43,7 @@ export default function ContactForm() {
                 <div className="lg:w-[1240px] w-11/12 md:flex md:justify-between">
                     <div className="md:mt-[50px] mb-[24px] md:mb-0">
                         <h1 className="text-[40px] text-[#19314E] font-semibold mb-[20px]">Contact us</h1>
-                        <h1 className="text-[#437C9D] text-[18px] mb-[40px]">Let's digitize your practice</h1>
+                        <h1 className="text-[#437C9D] text-[18px] mb-[40px]">Let's digitize your clinic or practice</h1>
                         <ul className="text-[#8597AC] text-[14px]">
                             <li>+27 10 492 6989</li>
                             <li className="my-[20px]">hello@wisemind.co.za</li>

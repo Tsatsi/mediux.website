@@ -41,7 +41,7 @@ const Home = () => {
         <div className="w-11/12 flex flex-col items-center z-10 text-white">
           <Image src="/img/iphone.png" className="w-[250px]" width={120} height={120} alt="logo" />
           <h1 className="text-[24px] font-semibold mt-12">MediUX features</h1>
-          <p className="text-center w-[296px] my-4">Are you keeping track of your medical practice successfully? </p>
+          <p className="text-center w-[296px] my-4">Are you keeping track of your clinic and medical practice successfully? </p>
           {
             features.map((feature, index) => (
               <div key={index} className="flex items-center py-[20xp] mt-[18px] rounded-xl p-[12px]" style={{ backgroundColor: "rgba(249, 250, 251, 0.10)" }}>
@@ -60,7 +60,7 @@ const Home = () => {
         <div className="w-11/12 my-[40px]">
           <div className="text-center mb-8">
             <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">You can benefit from <span className="text-[#437C9D]">implementing MediUX</span></h1>
-            <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">in your medical practice in many ways</h1>
+            <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">in your clinic and medical practice in many ways</h1>
           </div>
           {
             benefits.map((benefit: any, index: number) => {
@@ -79,7 +79,7 @@ const Home = () => {
         <div className="w-11/12 lg:w-[1240px] flex justify-center">
           <div className="flex flex-col items-center text-center">
             <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold">Running an <span className="text-[#437C9D]">efficient &</span></h1>
-            <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold mb-[44px]"><span className="text-[#437C9D]">profitable</span> practice starts here</h1>
+            <h1 className="text-[28px] md:text-[40px] text-[#19314E] md:w-[646px] font-semibold mb-[44px]"><span className="text-[#437C9D]">profitable</span> clinic or practice starts here</h1>
             <GetStartedButton className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white" />
           </div>
         </div>
