@@ -12,7 +12,7 @@ export default function Features() {
     return (
         <div className="flex justify-center">
             <div className="flex justify-center">
-                <div className="lg:w-[1064px] flex justify-between">
+                <div className="xl:w-[1064px] flex justify-between w-11/12">
                     <div className="mt-[10px]">
                         <h1 className="text-[36px] font-semibold">MediUX</h1>
                         <h1 className="text-[36px] font-semibold">features</h1>
@@ -23,11 +23,11 @@ export default function Features() {
                     <div>
                         {
                             features.map((feature, index) => (
-                                <div key={index} className="flex items-center h-[100px] border-b py-[20xp]">
+                                <div key={index} className="w-11/12 flex items-center h-[100px] border-b py-[20xp]">
                                     <img src={feature.image} alt="feature" />
                                     <div className="ml-[20px]">
                                         <h1 className="font-semibold">{feature.title}</h1>
-                                        <p className="w-[475px] text-[12px]">{feature.description}</p>
+                                        <p className="xl:w-[475px] text-[12px]">{feature.description}</p>
                                     </div>
                                 </div>
                             ))

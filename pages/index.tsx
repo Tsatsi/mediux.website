@@ -27,9 +27,9 @@ const Home = () => {
       <div id="features">
       </div>
       <section className="hidden md:flex flex-col items-center justify-end relative h-[1400px]">
-        <Image className="absolute top-0 w-[1064px] hidden lg:block" src="/img/macbook-pro.png" width={500} height={500} alt="macbook" />
-        <Image className="absolute top-0 w-[800px] hidden md:block lg:hidden" src="/img/ipad.png" width={500} height={500} alt="macbook" />
-        <div className="w-full lg:w-[1240px] md:h-[1300px] rounded-xl flex justify-center" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
+        <Image className="absolute top-0 w-[1064px] hidden xl:block" src="/img/macbook-pro.png" width={500} height={500} alt="macbook" />
+        <Image className="absolute top-0 w-[800px] hidden sm:block xl:hidden" src="/img/ipad.png" width={500} height={500} alt="macbook" />
+        <div className="w-full xl:w-[1240px] md:h-[1300px] rounded-xl flex justify-center" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
           <div className="hidden md:block absolute bottom-[100px] text-white">
             <Features />
           </div>
@@ -56,11 +56,11 @@ const Home = () => {
         </div>
       </section>
       <Benefits />
-      <div className="flex justify-center md:hidden">
+      <div className="flex justify-center xl:hidden">
         <div className="w-11/12 my-[40px]">
           <div className="text-center mb-8">
-            <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">You can benefit from <span className="text-[#437C9D]">implementing MediUX</span></h1>
-            <h1 className="text-[24px] md:text-[40px] text-[#19314E] md:w-[646px] font-bold">in your clinic or medical practice in many ways</h1>
+            <h1 className="text-[24px] md:text-[40px] text-[#19314E] xl:w-[646px] font-bold">You can benefit from <span className="text-[#437C9D]">implementing MediUX</span></h1>
+            <h1 className="text-[24px] md:text-[40px] text-[#19314E] xl:w-[646px] font-bold">in your clinic or medical practice in many ways</h1>
           </div>
           {
             benefits.map((benefit: any, index: number) => {

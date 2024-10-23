@@ -6,7 +6,7 @@ export default function dMainHeader() {
 
     return (
         <div className="flex justify-center mt-8 mb-16 md:mb-20 mb:mt-0">
-            <header className="flex  w-11/12 lg:w-[1240px] md:h-[508px] md:items-center justify-between">
+            <header className="flex  w-11/12 xl:w-[1240px] md:h-[508px] md:items-center justify-between">
                 <div className="w-11/12 md:w-7/12 ">
                     <h1 className="text-[28px] md:text-[40px] text-[#19314E] font-semibold lg:w-full">Clinical and practice management software that drives <span className="text-[#437C9D]">efficiency</span> <span className="text-[#19314E]">and</span> </h1>
                     <h1 className="text-[28px] md:text-[40px] text-[#437C9D] font-semibold">profitability</h1>

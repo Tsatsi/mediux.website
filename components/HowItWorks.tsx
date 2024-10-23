@@ -18,7 +18,7 @@ export default function HowItWorks() {
                     <DisplayCard icon={<BulbIcon />} className="md:absolute bottom-[105px] my-4 md:my-0 flex items-center md:block" title="Onboarding" description="Get you and your staff easily onboarded on the platform." />
                     <DisplayCard icon={<PhoneIcon />} className="hidden md:invisible items-center md:block" title="Free support & consultation" description="Get free support and consultation from our team of experts." />
                     <DisplayCard icon={<PhoneIcon />} className="flex items-center md:block" title="Free support & consultation" description="Get free support and consultation from our team of experts." />
-                    <DisplayCard icon={<AvatorIcon />} className="md:absolute bottom-[95px] right-[270px] mt-4 md:my-0 flex items-center md:block" title="Free training for staff" description="Get free training for your staff on how to use the platform." />
+                    <DisplayCard icon={<AvatorIcon />} className="xl:absolute bottom-[95px] right-[270px] mt-4 md:my-0 flex items-center md:block" title="Free training for staff" description="Get free training for your staff on how to use the platform." />
                 </div>
             </div>
         </div>

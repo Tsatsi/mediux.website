@@ -49,7 +49,7 @@ export default function Navbar() {
                     </div>
                 </div>}
             <div className="hidden lg:flex justify-center lg:h-[90px] items-center">
-                <div className="lg:w-[1240px]">
+                <div className="xl:w-[1240px] sm:w-11/12">
                     <div className="flex justify-between items-center">
                         <div>
                             <Link href="/"><Image src="/img/logo-1.png" width={120} height={120} alt="logo" /></Link>

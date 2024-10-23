@@ -7,8 +7,8 @@ import { useState } from "react";
 export default function Benefits() {
     const [step, setStep] = useState<number>(1);
     return (
-        <div className="hidden md:flex justify-center items-center h-[900px]">
-            <div className="lg:w-[1240px] flex justify-center">
+        <div className="hidden xl:flex justify-center items-center h-[900px]">
+            <div className="xl:w-[1240px] flex justify-center">
                 <div className="flex justify-between w-11/12">
                     <Image src="/img/iphone.png" width={350} height={300} alt="phone" />
                     <div>

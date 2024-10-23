@@ -5,7 +5,7 @@ import MediuxLightLogo from "./icons/MediuxLightLogo"
 export default function Footer2() {
     return (
         <footer className="flex flex-col justify-center items-center md:h-[300px] lg:h-[398px] py-[40px] md:py-0" style={{ background: "linear-gradient(225deg, #4E7C96 0%, #19314E 100%)" }}>
-            <div className="lg:w-[1240px] w-11/12 lg:h-[230px] md:flex justify-between">
+            <div className="xl:w-[1240px] w-11/12 lg:h-[230px] md:flex justify-between">
                 <div className="lg:w-full">
                     <Link href="/">
                         <MediuxLightLogo />
@@ -35,7 +35,7 @@ export default function Footer2() {
                 </div>
             </div>
             <div className="md:flex justify-center hidden w-full text-[14px]">
-                <div className="md:w-11/12 lg:w-[1240px] flex justify-between">
+                <div className="sm:w-11/12 xl:w-[1240px] flex justify-between">
                     <h1 className="text-[#D7DEE5] opacity-[0.8] mt-[30px] md:mt-0">© 2024 MediUX PTY Ltd. All rights reserved.</h1>
                     <div className="text-[#D7DEE5] opacity-[0.8]">
                         <Link className="mr-10" href="/privacy-policy">Privacy Policy</Link>
