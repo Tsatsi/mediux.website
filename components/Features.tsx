@@ -17,7 +17,7 @@ export default function Features() {
                         <h1 className="text-[36px] font-semibold">MediUX</h1>
                         <h1 className="text-[36px] font-semibold">features</h1>
                         <br className="" />
-                        <p className="w-[277px] my-[30px]">Are you keeping track of your clinic and medical practice successfully? </p>
+                        <p className="w-[277px] my-[30px]">Are you keeping track of your clinic or medical practice successfully? </p>
                         <GetStartedButton className="bg-[#437C9D] text-white hover:bg-[#437C9D] hover:text-white" />
                     </div>
                     <div>

@@ -7,21 +7,21 @@
     {
         "itemNumber": "02",
         "title": "Enhance your patience experience",
-        "description": "Simplify insurance claims processing and billing for efficient reimbursement."
+        "description": "Provide online appointment booking, secure messaging for communication, access to medical records, and personalized care to improve satisfaction and engagement."
     },
     {
         "itemNumber": "03",
-        "title": "Get a good performance indication of your clinic and practice",
-        "description": "Simplify insurance claims processing and billing for efficient reimbursement."
+        "title": "Get a good performance indication of your clinic or practice",
+        "description": "Analyze key metrics, track financial performance and monitor patient satisfaction for informed decision-making and improvement."
     },
     {
         "itemNumber": "04",
         "title": "Never lose clinical notes with our notes application",
-        "description": "Simplify insurance claims processing and billing for efficient reimbursement."
+        "description": "Securely store and access comprehensive patient information, ensuring accurate documentation and continuity of care."
     },
     {
         "itemNumber": "05",
-        "title": "Generate Medical Documents",
-        "description": "Simplify insurance claims processing and billing for efficient reimbursement."
+        "title": "Optimise your appointment scheduling",
+        "description": "Streamline appointment scheduling, optimize staff and resource allocation, reduce no-shows, and improve patient satisfaction with efficient and user-friendly booking management tools."
     }
 ]

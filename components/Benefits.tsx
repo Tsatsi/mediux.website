@@ -13,7 +13,7 @@ export default function Benefits() {
                     <Image src="/img/iphone.png" width={350} height={300} alt="phone" />
                     <div>
                         <h1 className="text-[28px] font-semibold">You can benefit from <span className="text-[#437C9D]">implementing Mediux</span></h1>
-                        <h1 className=" text-[28px] mb-[33px] font-semibold">in your clinic and medical practice in many ways</h1>
+                        <h1 className=" text-[28px] mb-[33px] font-semibold">in your clinic or medical practice in many ways</h1>
                         <div className="w-[698px] mb-[12px] text-[#EBEEF2] flex " onMouseEnter={() => { setStep(1) }}>
                             <div className={`mr-[24px] p-[24px] w-[277px] rounded-xl flex cursor-pointer ${step === 1 ? "bg-gradient-to-r bg-[#4E7C96] from-[#19314E] " : "bg-[#EBEEF2] text-[#AEBED0]"}`}>
                                 <h1 className="text-[30px] font-semibold mr-[10px]">01</h1>
@@ -31,7 +31,7 @@ export default function Benefits() {
                         <div className="w-[698px] mb-[12px] text-[#EBEEF2] flex" onMouseEnter={() => { setStep(3) }}>
                             <div className={`mr-[24px] p-[24px] w-[277px] ${step === 3 ? "bg-gradient-to-r bg-[#4E7C96] from-[#19314E] " : "bg-[#EBEEF2] text-[#AEBED0]"} rounded-xl flex cursor-pointer`}>
                                 <h1 className="text-[30px] font-semibold mr-[10px]">03</h1>
-                                <p className="font-semibold">Get a good performance indication of your clinic and practice</p>
+                                <p className="font-semibold">Get a good performance indication of your clinic or practice</p>
                             </div>
                             {step === 3 && <p className="w-[385px] text-[#19314E]">Analyze key metrics, track financial performance and monitor patient satisfaction for informed decision-making and improvement.</p>}
                         </div>
@@ -45,7 +45,7 @@ export default function Benefits() {
                         <div className="w-[698px] mb-[12px] text-[#EBEEF2] flex" onMouseEnter={() => { setStep(5) }}>
                             <div className={`mr-[24px] p-[24px] w-[277px] ${step === 5 ? "bg-gradient-to-r bg-[#4E7C96] from-[#19314E] " : "bg-[#EBEEF2] text-[#AEBED0]"} rounded-xl flex cursor-pointer`}>
                                 <h1 className="text-[30px] font-semibold mr-[10px]">05</h1>
-                                <p className="font-semibold">Generate Medical Documents</p>
+                                <p className="font-semibold">Optimise your appointment scheduling</p>
                             </div>
                             {step === 5 && <p className="w-[385px] text-[#19314E]">Streamline appointment scheduling, optimize staff and resource allocation, reduce no-shows, and improve patient satisfaction with efficient and user-friendly booking management tools.</p>}
                         </div>
