@@ -4,7 +4,7 @@ import { ChevronUp, ChevronDown } from 'lucide-react';
 
 interface AccordionProps {
     title: string;
-    description: string;
+    description: string[];
 }
 
 export default function Accordion({ title, description }: AccordionProps) {
@@ -16,9 +16,11 @@ export default function Accordion({ title, description }: AccordionProps) {
             </button>
             <div className={`grid overflow-hidden transition-all ease-in-out duration-500 ${isAccordionOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
                 <div className="overflow-hidden">
-                    <p className="text-[12px]">
-                        {description}
-                    </p>
+                    {description.map((des: any) => {
+                        return (
+                            <p className="text-[12px]">{des}</p>
+                        )
+                    })}
                 </div>
             </div>
         </div>

@@ -1,27 +1,42 @@
 [
     {
         "itemNumber": "01",
-        "title": "Easily integrate with Medical Aid Systems",
-        "description": "Simplify insurance claims processing and billing for efficient reimbursement."
+        "title": "Turn complex healthcare data into actionable insights",
+        "description": [
+            "- Aggregate and analyze patient data from multiple sources",
+            "- Identify patterns and trends across your patient population",
+            "- Generate evidence-based treatment recommendations",
+            "- Monitor treatment effectiveness in real-time"
+        ]
     },
     {
         "itemNumber": "02",
-        "title": "Enhance your patience experience",
-        "description": "Provide online appointment booking, secure messaging for communication, access to medical records, and personalized care to improve satisfaction and engagement."
+        "title": "Maximize efficiency without compromising care quality",
+        "description": [
+            "- Optimize scheduling and resource allocation",
+            "- Track key performance indicators",
+            "- Identify operational bottlenecks",
+            "- Automate routine administrative tasks"
+        ]
     },
     {
         "itemNumber": "03",
-        "title": "Get a good performance indication of your clinic or practice",
-        "description": "Analyze key metrics, track financial performance and monitor patient satisfaction for informed decision-making and improvement."
+        "title": "Deliver personalized care at scale",
+        "description": [
+            "- Create individual patient risk profiles",
+            "- Predict potential health complications",
+            "- Generate customized care plans",
+            "- Track patient engagement and compliance"
+        ]
     },
     {
         "itemNumber": "04",
-        "title": "Never lose clinical notes with our notes application",
-        "description": "Securely store and access comprehensive patient information, ensuring accurate documentation and continuity of care."
-    },
-    {
-        "itemNumber": "05",
-        "title": "Optimise your appointment scheduling",
-        "description": "Streamline appointment scheduling, optimize staff and resource allocation, reduce no-shows, and improve patient satisfaction with efficient and user-friendly booking management tools."
+        "title": "Stay compliant while focusing on what matters most",
+        "description": [
+            "- Automated compliance monitoring",
+            "- Real-time alerts for potential issues",
+            "- Simplified reporting for quality measures",
+            "- HIPAA-compliant data management"
+        ]
     }
 ]
