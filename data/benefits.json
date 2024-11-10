@@ -3,40 +3,40 @@
         "itemNumber": "01",
         "title": "Turn complex healthcare data into actionable insights",
         "description": [
-            "- Aggregate and analyze patient data from multiple sources",
-            "- Identify patterns and trends across your patient population",
-            "- Generate evidence-based treatment recommendations",
-            "- Monitor treatment effectiveness in real-time"
+            " Aggregate and analyze patient data from multiple sources",
+            " Identify patterns and trends across your patient population",
+            " Generate evidence-based treatment recommendations",
+            " Monitor treatment effectiveness in real-time"
         ]
     },
     {
         "itemNumber": "02",
         "title": "Maximize efficiency without compromising care quality",
         "description": [
-            "- Optimize scheduling and resource allocation",
-            "- Track key performance indicators",
-            "- Identify operational bottlenecks",
-            "- Automate routine administrative tasks"
+            " Optimize scheduling and resource allocation",
+            " Track key performance indicators",
+            " Identify operational bottlenecks",
+            " Automate routine administrative tasks"
         ]
     },
     {
         "itemNumber": "03",
         "title": "Deliver personalized care at scale",
         "description": [
-            "- Create individual patient risk profiles",
-            "- Predict potential health complications",
-            "- Generate customized care plans",
-            "- Track patient engagement and compliance"
+            " Create individual patient risk profiles",
+            " Predict potential health complications",
+            " Generate customized care plans",
+            " Track patient engagement and compliance"
         ]
     },
     {
         "itemNumber": "04",
         "title": "Stay compliant while focusing on what matters most",
         "description": [
-            "- Automated compliance monitoring",
-            "- Real-time alerts for potential issues",
-            "- Simplified reporting for quality measures",
-            "- HIPAA-compliant data management"
+            " Automated compliance monitoring",
+            " Real-time alerts for potential issues",
+            " Simplified reporting for quality measures",
+            " HIPAA-compliant data management"
         ]
     }
 ]

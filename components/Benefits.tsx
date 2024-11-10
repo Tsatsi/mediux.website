@@ -19,80 +19,80 @@ export default function Benefits() {
                                 <h1 className="text-[30px] font-semibold mr-[10px]">01</h1>
                                 <p className="font-semibold">Turn complex healthcare data into actionable insights</p>
                             </div>
-                            {step === 1 && <ul className="w-[400px] text-[#19314E]">
+                            {step === 1 && <ol className="w-[400px] text-[#19314E] list-disc">
                                 <li>
-                                    - Aggregate and analyze patient data from multiple sources
+                                    Aggregate and analyze patient data from multiple sources
                                 </li>
                                 <li>
-                                    - Identify patterns and trends across your patient population
+                                    Identify patterns and trends across your patient population
                                 </li>
                                 <li>
-                                    - Generate evidence-based treatment recommendations
+                                    Generate evidence-based treatment recommendations
                                 </li>
                                 <li>
-                                    - Monitor treatment effectiveness in real-time
+                                    Monitor treatment effectiveness in real-time
                                 </li>
-                            </ul>}
+                            </ol>}
                         </div>
                         <div className="w-[698px] mb-[12px] text-[#EBEEF2] flex" onMouseEnter={() => { setStep(2) }}>
                             <div className={`mr-[24px] p-[24px] w-[277px] ${step === 2 ? "bg-gradient-to-r bg-[#4E7C96] from-[#19314E] " : "bg-[#EBEEF2] text-[#AEBED0]"} rounded-xl flex cursor-pointer`}>
                                 <h1 className="text-[30px] font-semibold mr-[10px]">02</h1>
                                 <p className="font-semibold">Maximize efficiency without compromising care quality</p>
                             </div>
-                            {step === 2 && <ul className="w-[385px] text-[#19314E]">
+                            {step === 2 && <ol className="w-[385px] text-[#19314E] list-disc">
                                 <li>
-                                    - Optimize scheduling and resource allocation
+                                    Optimize scheduling and resource allocation
                                 </li>
                                 <li>
-                                    - Track key performance indicators
+                                    Track key performance indicators
                                 </li>
                                 <li>
-                                    - Identify operational bottlenecks
+                                    Identify operational bottlenecks
                                 </li>
                                 <li>
-                                    - Automate routine administrative tasks
+                                    Automate routine administrative tasks
                                 </li>
-                            </ul>}
+                            </ol>}
                         </div>
                         <div className="w-[698px] mb-[12px] text-[#EBEEF2] flex" onMouseEnter={() => { setStep(3) }}>
                             <div className={`mr-[24px] p-[24px] w-[277px] ${step === 3 ? "bg-gradient-to-r bg-[#4E7C96] from-[#19314E] " : "bg-[#EBEEF2] text-[#AEBED0]"} rounded-xl flex cursor-pointer`}>
                                 <h1 className="text-[30px] font-semibold mr-[10px]">03</h1>
                                 <p className="font-semibold">Deliver personalized care at scale</p>
                             </div>
-                            {step === 3 && <ul className="w-[385px] text-[#19314E]">
+                            {step === 3 && <ol className="w-[385px] text-[#19314E] list-disc">
                                 <li>
-                                    - Create individual patient risk profiles
+                                    Create individual patient risk profiles
                                 </li>
                                 <li>
-                                    - Predict potential health complications
+                                    Predict potential health complications
                                 </li>
                                 <li>
-                                    - Generate customized care plans
+                                    Generate customized care plans
                                 </li>
                                 <li>
-                                    - Track patient engagement and compliance
+                                    Track patient engagement and compliance
                                 </li>
-                            </ul>}
+                            </ol>}
                         </div>
                         <div className="w-[698px] mb-[12px] text-[#EBEEF2] flex" onMouseEnter={() => { setStep(4) }}>
                             <div className={`mr-[24px] p-[24px] w-[277px] ${step === 4 ? "bg-gradient-to-r bg-[#4E7C96] from-[#19314E] " : "bg-[#EBEEF2] text-[#AEBED0]"} rounded-xl flex cursor-pointer`}>
                                 <h1 className="text-[30px] font-semibold mr-[10px]">04</h1>
                                 <p className="font-semibold">Stay compliant while focusing on what matters most</p>
                             </div>
-                            {step === 4 && <ul className="w-[385px] text-[#19314E]">
+                            {step === 4 && <ol className="w-[385px] text-[#19314E] list-disc">
                                 <li>
-                                    - Automated compliance monitoring
+                                    Automated compliance monitoring
                                 </li>
                                 <li>
-                                    - Real-time alerts for potential issues
+                                    Real-time alerts for potential issues
                                 </li>
                                 <li>
-                                    - Simplified reporting for quality measures
+                                    Simplified reporting for quality measures
                                 </li>
                                 <li>
-                                    - HIPAA-compliant data management
+                                    HIPAA-compliant data management
                                 </li>
-                            </ul>}
+                            </ol>}
                         </div>
                     </div>
                 </div>
