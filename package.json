@@ -8,7 +8,6 @@
   "dependencies": {
     "@hubspot/api-client": "^11.1.0",
     "@sendgrid/mail": "^8.1.4",
-    "iron-session": "latest",
     "lucide-react": "^0.374.0",
     "next": "latest",
     "next-mdx-remote": "^4.4.1",
