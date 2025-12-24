@@ -9,7 +9,7 @@
     "@hubspot/api-client": "^11.1.0",
     "@sendgrid/mail": "^8.1.4",
     "lucide-react": "^0.374.0",
-    "next": "latest",
+    "next": "15.0.7",
     "next-mdx-remote": "^4.4.1",
     "octokit": "^4.0.2",
     "react": "^18.2.0",
